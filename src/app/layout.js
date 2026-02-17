@@ -15,7 +15,10 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`${geistSans.className}`}>
-        <ReducProvider>{children}</ReducProvider>
+        <ReducProvider>
+          <div className=" absolute left-4 right-4 md:left-20 md:right-20 border-x-2 border-dashed min-h-screen border-black/30"></div>
+          {children}
+        </ReducProvider>
       </body>
     </html>
   );
