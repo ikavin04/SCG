@@ -1,6 +1,7 @@
 "use client";
 import { useSelector, useDispatch } from "react-redux";
 import { incrementByAmount } from "@/redux/slice/counterSlice";
+import PrimaryButton from "@/components/PrimaryButton";
 
 export default function Home() {
   const count = useSelector((state) => state.counter.value);
@@ -10,7 +11,7 @@ export default function Home() {
   return (
     <div>
       student
-      <button onClick={() => dispatch(incrementByAmount(20))}>fff</button>
+      <PrimaryButton text="test" />
     </div>
   );
 }
