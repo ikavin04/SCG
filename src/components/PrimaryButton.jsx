@@ -38,7 +38,7 @@ const PrimaryButton = ({
         flex
         items-center
         justify-center
-
+        cursor-pointer
       `}
     >
       {text}
