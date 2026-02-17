@@ -11,7 +11,7 @@ const PrimaryButton = ({
       text: "text-[14px]",
     },
     medium: {
-      width: "w-[220px]",
+      width: "w-[220px]",  // 167 + padding calculation
       text: "text-[16px]",
     },
     large: {
@@ -27,11 +27,13 @@ const PrimaryButton = ({
       onClick={onClick}
       className={`
         ${styles.width}
-        h-15
+        h-[60px]                 /* FIXED height */
         bg-[#1F1753]
-        border-4
+        border-[4px]
         border-[#C2C3DB]
-        rounded-md
+        rounded-[5px]
+        px-[26.5px]
+        py-[10px]
         text-white
         ${styles.text}
         font-bold
