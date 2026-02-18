@@ -9,7 +9,7 @@ const PartnerCard = ({
   return (
     <div
       className="
-        w-full
+        w-[350px]
         h-[100px]
         bg-[#ECECEC]
         rounded-[16px]
