@@ -4,7 +4,7 @@ function InputField({ label, type = "text", id, placeholder = "", ...props }) {
   
   return (
     <>
-      <div className="w-full relative mt-12">
+      <div className="w-full relative mt-5">
         {label && (
           <label
             htmlFor={id}
