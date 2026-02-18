@@ -10,9 +10,20 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body className={`${geistSans.className}`}>
-        <ReducProvider>{children}</ReducProvider>
+    <html lang="en" className={`${spaceGrotesk.variable} ${poppins.variable}`}>
+      <body className={`${spaceGrotesk.className}`}>
+        <ReducProvider>
+          <div
+            className="
+              absolute left-4 right-4 md:left-20 md:right-20
+              min-h-screen
+              border-x border-transparent
+              [border-image:repeating-linear-gradient(to_bottom,gray_0_5px,transparent_2px_10px)_1]
+            "
+          >
+            {children}
+          </div>
+        </ReducProvider>
       </body>
     </html>
   );

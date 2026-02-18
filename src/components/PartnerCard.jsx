@@ -1,24 +1,31 @@
 import React from "react";
 
-const PartnerCard = ({ logo, alt = "Partner Logo" }) => {
+const PartnerCard = ({
+  logo,
+  alt = "Partner Logo",
+  logoWidth = "auto",
+  logoHeight = "40px",
+}) => {
   return (
     <div
       className="
-        w-55
-        h-20
-        bg-[#FAFAFA]
-        border
-        border-[#D9D9D9]
-        rounded-[5px]
+        w-full
+        h-[100px]
+        bg-[#ECECEC]
+        rounded-[16px]
         flex
         items-center
         justify-center
-        hover:shadow-md
         transition
         duration-200
       "
     >
-      <img src={logo} alt={alt} className="max-h-15 object-contain" />
+      <img
+        src={logo}
+        alt={alt}
+        style={{ width: logoWidth, height: logoHeight }}
+        className="object-contain"
+      />
     </div>
   );
 };
