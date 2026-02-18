@@ -1,10 +1,7 @@
 import { Space_Grotesk } from "next/font/google";
 import ReducProvider from "@/redux/ReducProvider";
 import "./globals.css";
-
-const geistSans = Space_Grotesk({
-  subsets: ["latin"],
-});
+import { spaceGrotesk, poppins } from "./font";
 
 export const metadata = {
   title: "Create Next App",

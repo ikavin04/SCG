@@ -1,17 +1,17 @@
-"use client";
-import { useSelector, useDispatch } from "react-redux";
-import { incrementByAmount } from "@/redux/slice/counterSlice";
-import PrimaryButton from "@/components/PrimaryButton";
+import BlogCard from "@/components/BlogCard";
+import DashedLayout from "@/components/DashedLayout";
+import InputField from "@/components/InputField";
+import Img from "@/assets/blog/blogImg.png";
+import Navbar from "@/components/Navbar";
 
 export default function Home() {
-  const count = useSelector((state) => state.counter.value);
-  const dispatch = useDispatch();
-
   console.log(count);
   return (
-    <div>
-      student
-      <PrimaryButton text="test" />
-    </div>
+    <>
+      <Navbar />
+      <DashedLayout>
+        <div className="h-[200vh] bg-amber-300">dddd</div>
+      </DashedLayout>
+    </>
   );
 }
