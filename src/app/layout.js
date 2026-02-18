@@ -1,10 +1,9 @@
 import { Space_Grotesk } from "next/font/google";
 import ReducProvider from "@/redux/ReducProvider";
 import "./globals.css";
+import { spaceGrotesk,poppins } from "./font";
 
-const geistSans = Space_Grotesk({
-  subsets: ["latin"],
-});
+
 
 export const metadata = {
   title: "Create Next App",
@@ -13,10 +12,18 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body className={`${geistSans.className}`}>
+    <html lang="en" className={`${spaceGrotesk.variable} ${poppins.variable}`}>
+      <body className={`${spaceGrotesk.className}`}>
         <ReducProvider>
-          <div className=" absolute left-4 right-4 md:left-20 md:right-20 border-x-2 border-dashed min-h-screen border-black/30"></div>
+          <div
+            className="
+              absolute left-4 right-4 md:left-20 md:right-20
+              min-h-screen
+              border-x border-transparent
+              [border-image:repeating-linear-gradient(to_bottom,gray_0_5px,transparent_2px_10px)_1]
+            "
+          />
+
           {children}
         </ReducProvider>
       </body>
