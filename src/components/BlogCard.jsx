@@ -1,34 +1,43 @@
+import React from "react";
 import Image from "next/image";
 import Img from "@/assets/blog/blogImg.png";
+import Link from "next/link";
 
-function BlogCard() {
+export default function Blog({
+  source,
+  month,
+  mintius,
+  date,
+  title,
+  href = "",
+}) {
   return (
-    <>
+    <Link href={href}>
       <section className="w-full">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           <article
             className="
               w-full
-              max-w-110
-              min-h-121
+              max-w-97.5
+              min-h-97.5
               bg-white
-              rounded-lg
+              rounded-md
               overflow-hidden
               flex flex-col
               cursor-pointer
             "
           >
+            {/* Image */}
             <div className="relative">
               <Image
-                src={Img}
-                alt=""
+                src={source}
+                alt="Image loading.."
                 className="
-                  w-full
-                  h-78.5
+                  w-97.5
+                  h-74.75
                   object-cover
                   rounded-t-lg
                 "
-                priority
               />
 
               {/* Date Card */}
@@ -48,31 +57,33 @@ function BlogCard() {
                   shadow-sm
                 "
               >
-                <span className="text-lg font-semibold leading-none">25</span>
+                <span className="text-lg font-semibold leading-none">
+                  {date}
+                </span>
                 <span className="text-xs mt-1 text-gray-500 uppercase">
-                  Jan
+                  {month}
                 </span>
               </div>
-              <div className="p-6 flex flex-col flex-1">
-                <div className="flex items-center gap-2 font-light text-sm text-[#666666] mb-3">
-                  <span>5 min read</span>
-                </div>
+            </div>
 
-                <h3 className="text-lg font-medium leading-snug mb-6 text-gray-900 flex-1">
-                  Why Vietnam Is the Smartest Choice for MBBS in 2026
-                </h3>
-
-                <button className="inline-flex items-center gap-2 text-[#00B207] font-medium cursor-pointer">
-                  Read More
-                  <span className="text-lg">→</span>
-                </button>
+            {/* Content */}
+            <div className="mt-5 flex flex-col">
+              <div className="flex items-center gap-2 font-light text-[12px] text-[#666666] mb-2">
+                <span>{mintius} min read</span>
               </div>
+
+              <h3 className="text-[20px] font-medium leading-snug mb-4.5 text-[#1F1753] flex-1 max-w-87.5">
+                {title}
+              </h3>
+
+              <button className="inline-flex items-center gap-2 text-[14px]  text-[#1F1753] font-bold cursor-pointer">
+                Read More
+                <span className="text-lg">→</span>
+              </button>
             </div>
           </article>
         </div>
       </section>
-    </>
+    </Link>
   );
 }
-
-export default BlogCard;
