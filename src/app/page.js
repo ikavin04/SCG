@@ -9,7 +9,7 @@ export default function Home() {
     <>
       <Navbar />
       <DashedLayout>
-        <div className="h-[200vh] bg-amber-300">dddd</div>
+        <div className="h-[200vh] ">dddd</div>
       </DashedLayout>
     </>
   );

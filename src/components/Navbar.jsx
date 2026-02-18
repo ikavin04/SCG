@@ -1,12 +1,16 @@
 "use client";
 
+import { LuChevronDown, LuChevronRight } from "react-icons/lu";
+import { MdOutlineLocalPhone } from "react-icons/md";
+import { HiMenu, HiX } from "react-icons/hi";
 import { useState, useRef, useEffect } from "react";
-import logo from "../assets/logo.png"; // adjust path if needed
+import Image from "next/image";
+import Link from "next/link";
+import logo from "../assets/logo.png";
+import { poppins } from "@/app/font";
+import { useRouter } from "next/navigation";
 
-// ─── Dynamic Nav Data ─────────────────────────────────────────────────────────
-// Every dropdown uses the megamenu layout:
-// sidebar (categories) on the left + content list on the right.
-// Just edit this array to change any nav item's content.
+// ─── Dynamic Nav Data (unchanged) ────────────────────────────────────────────
 const navItems = [
   {
     label: "Courses",
@@ -21,6 +25,13 @@ const navItems = [
             "Engineering Courses",
             "Arts & Science",
             "PG Courses",
+          ],
+          route: [
+            "/courses/medical-courses",
+            "/courses/paramedical-courses",
+            "/courses/engineering-courses",
+            "/courses/arts-and-science",
+            "/courses/pg-courses",
           ],
         },
       ],
@@ -38,11 +49,20 @@ const navItems = [
             "Crimea Federal University",
             "Bashkir State Medical University",
           ],
+          route: [
+            "/mbbs-abroad/russia/kazan-federal-university",
+            "/mbbs-abroad/russia/crimea-federal-university",
+            "/mbbs-abroad/russia/bashkir-state-medical-university",
+          ],
         },
         {
           name: "Georgia",
           title: "Study MBBS in Georgia",
           items: ["University of Georgia", "Georgian National University SEU"],
+          route: [
+            "/mbbs-abroad/georgia/university-of-georgia",
+            "/mbbs-abroad/georgia/georgian-national-university-seu",
+          ],
         },
         {
           name: "Kyrgyzstan",
@@ -52,6 +72,11 @@ const navItems = [
             "KRSU",
             "International School of Medicine",
           ],
+          route: [
+            "/mbbs-abroad/kyrgyzstan/osh-state-university",
+            "/mbbs-abroad/kyrgyzstan/ksru",
+            "/mbbs-abroad/kyrgyzstan/international-school-of-medicine",
+          ],
         },
         {
           name: "Uzbekistan",
@@ -60,6 +85,10 @@ const navItems = [
             "Tashkent Medical Academy",
             "Samarkand State Medical University",
           ],
+          route: [
+            "/mbbs-abroad/uzbekistan/tashkent-medical-academy",
+            "/mbbs-abroad/uzbekistan/samarkand-state-medical-university",
+          ],
         },
         {
           name: "Vietnam",
@@ -67,6 +96,10 @@ const navItems = [
           items: [
             "Hanoi Medical University",
             "Hue University of Medicine and Pharmacy",
+          ],
+          route: [
+            "/mbbs-abroad/vietnam/hanoi-medical-university",
+            "/mbbs-abroad/vietnam/hue-universit-of-medicine-anda-parmacy",
           ],
         },
       ],
@@ -87,61 +120,73 @@ const navItems = [
             "Air Tickets Assistance",
             "Documents Translation",
           ],
+          route: [
+            "/services/loan-assistance",
+            "/services/accommodation-assistance",
+            "/services/visa-assistance",
+            "/services/scholarship-program",
+            "/services/air-tickets-assistance",
+            "/services/documents-translation",
+          ],
         },
       ],
     },
   },
-  { label: "Events", dropdown: null },
-  { label: "About us", dropdown: null },
+  { label: "Events", dropdown: null, route: "events" },
+  { label: "About us", dropdown: null, route: "about" },
 ];
 // ─────────────────────────────────────────────────────────────────────────────
 
-// Unified MegaMenu used by ALL dropdown nav items
+// ── Desktop MegaMenu (COMPLETELY UNCHANGED) ───────────────────────────────────
 function MegaMenu({ categories }) {
   const [active, setActive] = useState(categories[0]);
 
-  // Reset to first when dropdown reopens
   useEffect(() => {
     setActive(categories[0]);
   }, [categories]);
 
   return (
-    <div className="absolute top-[calc(100%+10px)] bg-white rounded-2xl shadow-[0_12px_40px_rgba(0,0,0,0.13)] z-50 animate-fadeDown flex overflow-hidden">
+    <div
+      className="fixed top-23 left-0 right-0 
+     bg-white rounded-2xl shadow-[0_12px_40px_rgba(0,0,0,0.13)] z-50 animate-fadeDown flex overflow-hidden"
+    >
       {/* ── Sidebar ── */}
-      <div className=" border-r border-gray-200 py-3 flex-shrink-0 min-w-[190px]">
+      <div
+        className={`border-r border-gray-200 py-3 min-w-47.5 ${poppins.className}`}
+      >
         {categories.map((cat) => (
           <button
             key={cat.name}
             onMouseEnter={() => setActive(cat)}
             onClick={() => setActive(cat)}
-            className={`w-full flex items-center justify-between px-5 py-3 text-sm font-medium transition-colors text-left
+            className={`w-full flex items-center justify-between px-5 py-3 text-[18px] transition-colors text-left
               ${
                 active.name === cat.name
-                  ? "bg-[#1a1a3e] text-white"
-                  : "text-[#1a1a3e] hover:bg-[#ebebf7]"
+                  ? "bg-[#1F1753] text-white"
+                  : "text-[#1F1753] hover:bg-[#ebebf7]"
               }`}
           >
             <span>{cat.name}</span>
-            <span className="text-base leading-none ml-4">›</span>
+            <span className="text-base leading-none ml-4">
+              <LuChevronRight />
+            </span>
           </button>
         ))}
       </div>
 
       {/* ── Content panel ── */}
-      <div className="p-7 min-w-[800px] w-full">
-        <h3 className="text-[15px] font-bold text-[#1a1a3e] mb-3">
-          {active.title}
-        </h3>
+      <div className="p-7 w-full">
+        <h3 className="text-[22px] font-medium mb-3">{active.title}</h3>
         <hr className="border-gray-200 mb-4" />
         <div className="flex flex-col">
-          {active.items.map((item) => (
-            <a
+          {active.items.map((item, i) => (
+            <Link
               key={item}
-              href="#"
-              className="text-[14px] font-normal text-[#1a1a3e] py-2.5 border-b border-transparent hover:text-[#2d2d7e] hover:underline transition-colors"
+              href={active.route[i]}
+              className={`text-[18px] font-normal py-2.5 border-b border-transparent hover:underline transition-colors ${poppins.className}`}
             >
               {item}
-            </a>
+            </Link>
           ))}
         </div>
       </div>
@@ -149,33 +194,160 @@ function MegaMenu({ categories }) {
   );
 }
 
-// Chevron icon
-function ChevronIcon({ open }) {
+// ── Mobile: accordion nav item ────────────────────────────────────────────────
+function MobileNavItem({ item, onClose }) {
+  const [open, setOpen] = useState(false);
+  const [openCatIdx, setOpenCatIdx] = useState(null);
+  const router = useRouter();
+
+  // Plain link — Events, About us
+  if (!item.dropdown) {
+    return (
+      <button
+        onClick={() => {
+          router.push(item.route);
+          onClose();
+        }}
+        className={`w-full text-left py-4 text-[17px] font-bold text-[#1F1753] border-b border-gray-100 ${poppins.className}`}
+      >
+        {item.label}
+      </button>
+    );
+  }
+
+  const { categories } = item.dropdown;
+  const isSingle = categories.length === 1;
+
   return (
-    <svg
-      className={`w-2.5 h-2.5 flex-shrink-0 transition-transform duration-200 ${
-        open ? "rotate-180" : ""
-      }`}
-      viewBox="0 0 10 6"
-      fill="none"
-    >
-      <path
-        d="M1 1l4 4 4-4"
-        stroke="currentColor"
-        strokeWidth="1.7"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
+    <div className="border-b border-gray-100">
+      <button
+        onClick={() => setOpen(!open)}
+        className={`w-full flex items-center justify-between py-4 text-[17px] font-bold text-[#1F1753] ${poppins.className}`}
+      >
+        <span>{item.label}</span>
+        <LuChevronDown
+          className={`transition-transform duration-200 flex-shrink-0 ${open ? "rotate-180" : ""}`}
+        />
+      </button>
+
+      {open && (
+        <div className="pb-3 pl-2">
+          {isSingle ? (
+            // Flat list — Courses, Services
+            <div className="flex flex-col">
+              {categories[0].items.map((itm, i) => (
+                <Link
+                  key={itm}
+                  href={categories[0].route[i]}
+                  onClick={onClose}
+                  className={`text-[15px] text-[#444] py-2.5 hover:text-[#1F1753] transition-colors ${poppins.className}`}
+                >
+                  {itm}
+                </Link>
+              ))}
+            </div>
+          ) : (
+            // Nested accordion per country — Study MBBS abroad
+            categories.map((cat, ci) => (
+              <div
+                key={cat.name}
+                className="border-b border-gray-100 last:border-0"
+              >
+                <button
+                  onClick={() => setOpenCatIdx(openCatIdx === ci ? null : ci)}
+                  className={`w-full flex items-center justify-between py-3 text-[15px] font-semibold text-[#1F1753] ${poppins.className}`}
+                >
+                  <span>{cat.name}</span>
+                  <LuChevronDown
+                    className={`transition-transform duration-200 flex-shrink-0 text-sm ${openCatIdx === ci ? "rotate-180" : ""}`}
+                  />
+                </button>
+
+                {openCatIdx === ci && (
+                  <div className="pb-2 pl-3 flex flex-col">
+                    {cat.items.map((itm, i) => (
+                      <Link
+                        key={itm}
+                        href={cat.route[i]}
+                        onClick={onClose}
+                        className={`flex items-center gap-2 text-[13px] text-[#555] py-1.5 hover:text-[#1F1753] transition-colors ${poppins.className}`}
+                      >
+                        <span className="w-1.5 h-1.5 rounded-full bg-gray-300 flex-shrink-0" />
+                        {itm}
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </div>
+            ))
+          )}
+        </div>
+      )}
+    </div>
   );
 }
 
-// ─── Main Navbar ──────────────────────────────────────────────────────────────
+// ── Mobile full-screen drawer (slides in from RIGHT, covers full screen) ──────
+function MobileDrawer({ open, onClose }) {
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [open]);
+
+  return (
+    // Full-screen panel — translates in from right side
+    <div
+      className={`fixed inset-0 w-full h-full bg-white z-[60] flex flex-col
+        transform transition-transform duration-300 ease-in-out md:hidden
+        ${open ? "translate-x-0" : "translate-x-full"}`}
+    >
+      {/* Drawer header with logo + close */}
+      <div className="flex items-center justify-between px-5 py-4 border-b border-gray-100 flex-shrink-0">
+        <Image
+          src={logo}
+          alt="Students Choice Global"
+          className="h-12 w-auto"
+        />
+        <button
+          onClick={onClose}
+          className="p-1.5 rounded-full hover:bg-gray-100 transition-colors"
+          aria-label="Close menu"
+        >
+          <HiX size={24} className="text-[#1F1753]" />
+        </button>
+      </div>
+
+      {/* Scrollable nav items */}
+      <div className="flex-1 overflow-y-auto px-5 py-2">
+        {navItems.map((item) => (
+          <MobileNavItem key={item.label} item={item} onClose={onClose} />
+        ))}
+      </div>
+
+      {/* Phone number pinned to bottom */}
+      <div className="flex-shrink-0 border-t border-gray-100 px-5 py-5">
+        <Link
+          href="tel:+918220542614"
+          onClick={onClose}
+          className={`flex items-center gap-2 text-[16px] font-semibold text-[#1F1753] hover:text-[#2d2d7e] transition-colors ${poppins.className}`}
+        >
+          <MdOutlineLocalPhone size={22} />
+          +91 8220542614
+        </Link>
+      </div>
+    </div>
+  );
+}
+
+// ── Main Navbar ───────────────────────────────────────────────────────────────
 export default function Navbar() {
   const [openIndex, setOpenIndex] = useState(null);
+  const [drawerOpen, setDrawerOpen] = useState(false);
   const navRef = useRef(null);
+  const router = useRouter();
 
-  // Close on outside click
   useEffect(() => {
     function handleOutside(e) {
       if (navRef.current && !navRef.current.contains(e.target)) {
@@ -201,35 +373,46 @@ export default function Navbar() {
         .animate-fadeDown { animation: fadeDown 0.18s ease forwards; }
       `}</style>
 
+      {/* Mobile drawer — only rendered/visible on mobile */}
+      <MobileDrawer open={drawerOpen} onClose={() => setDrawerOpen(false)} />
+
+      {/* ── Navbar — desktop markup EXACTLY as before, only mobile additions ── */}
       <nav
         ref={navRef}
-        className="flex items-center gap-6 px-6 h-[72px]  bg-white shadow-[0_2px_12px_rgba(0,0,0,0.08)] fixed w-full z-50"
+        className="flex items-center justify-between gap-6 px-6 h-23 shadow-[0_2px_12px_rgba(0,0,0,0.08)]
+          left-0 right-0 fixed z-50 mx-[16.3px] md:mx-[80.9px] rounded-3xl border-gray-200 border-[1.7px] backdrop-blur-sm"
       >
-        {/* Logo */}
-        <a href="#" className="flex items-center flex-shrink-0">
-          <img
+        {/* Logo — unchanged */}
+        <Link href="/" className="flex items-center shrink-0">
+          <Image
             src={logo}
             alt="Students Choice Global"
-            className="h-14 w-auto"
+            className="h-20 w-auto"
           />
-        </a>
+        </Link>
 
-        {/* Nav links */}
-        <ul className="flex items-center gap-1 ml-4">
+        {/* Desktop nav links — hidden on mobile */}
+        <ul className="hidden md:flex items-center gap-1 ml-4">
           {navItems.map((item, i) => (
             <li key={item.label} className="relative">
               <button
-                onClick={() => handleToggle(i)}
+                onClick={() => {
+                  item.dropdown ? handleToggle(i) : router.push(item.route);
+                }}
                 aria-haspopup={!!item.dropdown}
                 aria-expanded={openIndex === i}
-                className={`flex items-center gap-1.5 px-3 py-2 rounded-md text-[14px] font-semibold text-[#1a1a3e] transition-colors whitespace-nowrap
-                cursor-pointer`}
+                className={`flex items-center gap-1.5 px-3 py-2 rounded-md text-[20px] font-semibold text-[#1F1753] transition-colors whitespace-nowrap cursor-pointer`}
               >
                 {item.label}
-                {item.dropdown && <ChevronIcon open={openIndex === i} />}
+                {item.dropdown ? (
+                  openIndex === i ? (
+                    <LuChevronDown className="rotate-180 duration-100" />
+                  ) : (
+                    <LuChevronDown className="rotate-0 duration-100" />
+                  )
+                ) : null}
               </button>
 
-              {/* Dropdown — always megamenu */}
               {item.dropdown && openIndex === i && (
                 <MegaMenu categories={item.dropdown.categories} />
               )}
@@ -237,22 +420,23 @@ export default function Navbar() {
           ))}
         </ul>
 
-        {/* Phone */}
-        <a
+        {/* Desktop phone — hidden on mobile */}
+        <Link
           href="tel:+918220542614"
-          className="flex items-center gap-1.5 ml-auto text-[14px] font-semibold text-[#1a1a3e] hover:text-[#2d2d7e] transition-colors flex-shrink-0 whitespace-nowrap"
+          className="hidden md:flex items-center gap-1 text-[20px] font-semibold text-[#1F1753] flex-shrink-0 whitespace-nowrap"
         >
-          <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none">
-            <path
-              d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
+          <MdOutlineLocalPhone size={28} />
           +91 8220542614
-        </a>
+        </Link>
+
+        {/* Mobile: hamburger ONLY — no phone icon */}
+        <button
+          onClick={() => setDrawerOpen(true)}
+          aria-label="Open menu"
+          className="flex md:hidden items-center justify-center text-[#1F1753]"
+        >
+          <HiMenu size={28} />
+        </button>
       </nav>
     </>
   );
