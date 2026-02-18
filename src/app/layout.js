@@ -22,9 +22,10 @@ export default function RootLayout({ children }) {
               border-x border-transparent
               [border-image:repeating-linear-gradient(to_bottom,gray_0_5px,transparent_2px_10px)_1]
             "
-          />
+          >
 
           {children}
+       </div>
         </ReducProvider>
       </body>
     </html>
