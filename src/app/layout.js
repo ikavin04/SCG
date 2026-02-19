@@ -3,6 +3,7 @@ import ReducProvider from "@/redux/ReducProvider";
 import "./globals.css";
 import { spaceGrotesk, poppins } from "./font";
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "Create Next App",
@@ -21,6 +22,7 @@ export default function RootLayout({ children }) {
           >
             <Navbar />
             {children}
+            <Footer />
           </div>
         </ReducProvider>
       </body>
