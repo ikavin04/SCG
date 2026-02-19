@@ -6,32 +6,22 @@ import Img from "@/assets/blog/blogImg.png";
 import BreadCrumd from "@/components/BreadCrumd";
 import SelecteInputField from "@/components/SelecteInputField";
 import { useState } from "react";
+import Hero from "@/components/Hero";
 
 export default function Home() {
-    const [selectedService, setSelectedService] = useState("");
-    const Data = [
-  "Study Abroad - MBBS",
-  "Medical Courses - India",
-  "Paramedical Courses - India",
-  "Engineering Courses - India",
-  "Arts & Science - India",
-  "PG Courses - India",
-];
+  const [selectedService, setSelectedService] = useState("");
+  const Data = [
+    "Study Abroad - MBBS",
+    "Medical Courses - India",
+    "Paramedical Courses - India",
+    "Engineering Courses - India",
+    "Arts & Science - India",
+    "PG Courses - India",
+  ];
   return (
     <>
-      <BreadCrumd />
       <DashedLayout>
-        <div>dddd</div>
-        <InputField
-          label="Name"
-          placeholder="Enter your name"
-          id="Name"
-          required
-        />
-        <SelecteInputField value={selectedService}
-        onChange={(val) => setSelectedService(val)}
-        options={Data}
-        />
+      <Hero/>
       </DashedLayout>
     </>
   );

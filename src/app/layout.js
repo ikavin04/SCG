@@ -1,7 +1,7 @@
 import { Space_Grotesk } from "next/font/google";
 import ReducProvider from "@/redux/ReducProvider";
 import "./globals.css";
-import { spaceGrotesk,poppins } from "./font";
+import { spaceGrotesk,poppins,sueEllenFrancisco } from "./font";
 
 
 
@@ -12,7 +12,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${poppins.variable}`}>
+    <html lang="en" className={`${spaceGrotesk.variable} ${poppins.variable} ${sueEllenFrancisco.variable}`}>
       <body className={`${spaceGrotesk.className}`}>
         <ReducProvider>
           <div
