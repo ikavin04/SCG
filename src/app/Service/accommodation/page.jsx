@@ -19,7 +19,7 @@ export default function AccommodationPage() {
         font-space
         text-[36px]
         font-semibold
-        leading-[46px]
+        leading-11.5
         text-[#1F1753]
         max-w-[504px]
       ">
