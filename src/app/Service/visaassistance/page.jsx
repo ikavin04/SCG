@@ -9,7 +9,7 @@ export default function VisaAssistancePage() {
 
       {/* ================= HERO SECTION ================= */}
 <section className="w-full bg-white flex justify-center py-16 px-4">
-  <div className="w-full max-w-[1300px] bg-[#ECECF2] rounded-[20px] px-[80px] pt-[90px] pb-[80px] flex flex-col lg:flex-row justify-between">
+  <div className="w-full max-w-325 bg-[#ECECF2] rounded-[20px] px-[80px] pt-[90px] pb-[80px] flex flex-col lg:flex-row justify-between">
 
     {/* LEFT CONTENT */}
     <div className="w-full lg:w-[60%]">
@@ -56,7 +56,7 @@ export default function VisaAssistancePage() {
 
     <div className="mt-[40px] flex flex-col gap-[16px]">
       {["Student Document Checklist", "Verification of Student Documents", "Application Process for Study Abroad", "Preparing for a Study Abroad Interview"].map((item, index) => (
-        <p key={index} className="font-space text-[20px] text-[#1F1753] leading-[26px]">
+        <p key={index} className="font-space text-[20px] text-[#1F1753] leading-6.5">
           {index + 1}. {item}
         </p>
       ))}
