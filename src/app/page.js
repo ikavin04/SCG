@@ -20,10 +20,10 @@ export default function Home() {
   ];
   return (
     <>
-      <Navbar />
+      {/* <Navbar /> */}
       <BreadCrumd />
       <DashedLayout>
-        <div>dddd</div>
+        <div className="h-[200vh]">dddd</div>
         <InputField
           label="Name"
           placeholder="Enter your name"
