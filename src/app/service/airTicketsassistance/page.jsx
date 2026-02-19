@@ -75,7 +75,7 @@ export default function AirTicketsPage() {
                     {/* Image Container */}
                     <div className="absolute top-[26px] bottom-[26px] right-0 left-[650px]">
                         <Image
-                            src="/airticketservice.png"
+                            src="/service/airticketservice.png"
                             alt="Air Ticket"
                             fill
                             className="object-contain object-center"
@@ -129,23 +129,23 @@ export default function AirTicketsPage() {
 
                                 {/* Video Card 1 */}
                                 <div
-                                    className="flex w-[373px] h-[296px] justify-center items-center rounded-[10px] cursor-pointer bg-[url('/Frame%20315.png')] bg-[lightgray] bg-center bg-cover bg-no-repeat"
+                                    className="flex w-[373px] h-[296px] justify-center items-center rounded-[10px] cursor-pointer bg-[url('/students/video1.png')] bg-[lightgray] bg-center bg-cover bg-no-repeat"
                                 >
-                                    <Image src="/play_circle.png" alt="Play" width={60} height={60} className="cursor-pointer" />
+                                    <Image src="/service/play_circle.png" alt="Play" width={60} height={60} className="cursor-pointer" />
                                 </div>
 
                                 {/* Video Card 2 */}
                                 <div
-                                    className="flex w-[373px] h-[296px] justify-center items-center rounded-[10px] cursor-pointer bg-[url('/Frame%20317.png')] bg-[lightgray] bg-center bg-cover bg-no-repeat"
+                                    className="flex w-[373px] h-[296px] justify-center items-center rounded-[10px] cursor-pointer bg-[url('/students/video2.png')] bg-[lightgray] bg-center bg-cover bg-no-repeat"
                                 >
-                                    <Image src="/play_circle.png" alt="Play" width={60} height={60} className="cursor-pointer" />
+                                    <Image src="/service/play_circle.png" alt="Play" width={60} height={60} className="cursor-pointer" />
                                 </div>
 
                                 {/* Video Card 3 */}
                                 <div
-                                    className="flex w-[373px] h-[296px] justify-center items-center rounded-[10px] cursor-pointer bg-[url('/Frame%20318.png')] bg-[lightgray] bg-center bg-cover bg-no-repeat"
+                                    className="flex w-[373px] h-[296px] justify-center items-center rounded-[10px] cursor-pointer bg-[url('/students/video3.png')] bg-[lightgray] bg-center bg-cover bg-no-repeat"
                                 >
-                                    <Image src="/play_circle.png" alt="Play" width={60} height={60} className="cursor-pointer" />
+                                    <Image src="/service/play_circle.png" alt="Play" width={60} height={60} className="cursor-pointer" />
                                 </div>
 
                             </div>

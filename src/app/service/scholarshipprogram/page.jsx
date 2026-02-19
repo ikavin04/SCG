@@ -70,9 +70,9 @@ export default function ScholarshipPage() {
                     </div>
 
                     {/* Image Container */}
-                    <div className="absolute left-[637px] bottom-[13px] w-[653px] h-[475px]">
+                    <div className="absolute left-[592.3px] bottom-[13px] w-[653px] h-[475px]">
                         <Image
-                            src="/scholarshipservice.png"
+                            src="/service/scholarship_hand.png"
                             alt="Scholarship Hand with Graduation Cap"
                             width={653}
                             height={475}
@@ -121,7 +121,7 @@ export default function ScholarshipPage() {
                         {/* Image Container */}
                         <div className="w-[590px] h-[831px] rounded-[10px] overflow-hidden shrink-0">
                             <Image
-                                src="/Frame 362.png"
+                                src="/service/scholarshipeligibility.png"
                                 alt="Student in Graduation Gown"
                                 width={590}
                                 height={831}
@@ -182,23 +182,23 @@ export default function ScholarshipPage() {
 
                                 {/* Video Card 1 */}
                                 <div
-                                    className="flex w-[373px] h-[296px] justify-center items-center rounded-[10px] cursor-pointer bg-[url('/Frame%20315.png')] bg-[lightgray] bg-center bg-cover bg-no-repeat"
+                                    className="flex w-[373px] h-[296px] justify-center items-center rounded-[10px] cursor-pointer bg-[url('/students/video1.png')] bg-[lightgray] bg-center bg-cover bg-no-repeat"
                                 >
-                                    <Image src="/play_circle.png" alt="Play" width={60} height={60} className="cursor-pointer" />
+                                    <Image src="/service/play_circle.png" alt="Play" width={60} height={60} className="cursor-pointer" />
                                 </div>
 
                                 {/* Video Card 2 */}
                                 <div
-                                    className="flex w-[373px] h-[296px] justify-center items-center rounded-[10px] cursor-pointer bg-[url('/Frame%20317.png')] bg-[lightgray] bg-center bg-cover bg-no-repeat"
+                                    className="flex w-[373px] h-[296px] justify-center items-center rounded-[10px] cursor-pointer bg-[url('/students/video2.png')] bg-[lightgray] bg-center bg-cover bg-no-repeat"
                                 >
-                                    <Image src="/play_circle.png" alt="Play" width={60} height={60} className="cursor-pointer" />
+                                    <Image src="/service/play_circle.png" alt="Play" width={60} height={60} className="cursor-pointer" />
                                 </div>
 
                                 {/* Video Card 3 */}
                                 <div
-                                    className="flex w-[373px] h-[296px] justify-center items-center rounded-[10px] cursor-pointer bg-[url('/Frame%20318.png')] bg-[lightgray] bg-center bg-cover bg-no-repeat"
+                                    className="flex w-[373px] h-[296px] justify-center items-center rounded-[10px] cursor-pointer bg-[url('/students/video3.png')] bg-[lightgray] bg-center bg-cover bg-no-repeat"
                                 >
-                                    <Image src="/play_circle.png" alt="Play" width={60} height={60} className="cursor-pointer" />
+                                    <Image src="/service/play_circle.png" alt="Play" width={60} height={60} className="cursor-pointer" />
                                 </div>
 
                             </div>
