@@ -37,7 +37,7 @@ function Partners() {
 
   return (
     <>
-      <section className="w-full pt-28 md:pt-12 pb-17 max-w-360 2xl:mx-auto md:px-10 px-2.75">
+      <section className="w-full pt-8 md:pt-12 pb-17 max-w-360 2xl:mx-auto md:px-10 px-2.75">
         <div className="md:pb-16 pb-4">
           <HeadingComponent text="Our Trusted Partners" className="w-100" />
         </div>

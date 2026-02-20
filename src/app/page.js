@@ -12,6 +12,7 @@ import Hero from "@/components/Hero";
 import DashedLayout from "@/components/DashedLayout";
 import Blogs from "@/components/Blogs";
 import Partners from "@/components/Partners";
+import Faq from "@/components/Faq";
 
 export default function Home() {
 
@@ -36,6 +37,7 @@ export default function Home() {
     <Blogs/>
         <HorizondalDashed />
      <Partners/>
+     {/* <Faq/> */}
      
     </>
   );
