@@ -8,6 +8,7 @@ import { useState } from "react";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import Hero from "@/components/Hero";
 import DashedLayout from "@/components/DashedLayout";
+import Testimonialssection from "@/components/Testimonialssection";
 
 export default function Home() {
   const [selectedService, setSelectedService] = useState("");
@@ -26,6 +27,7 @@ export default function Home() {
 
       <Hero />
       <HorizondalDashed />
+      {/* <Testimonialssection /> */}
     </>
   );
 }
