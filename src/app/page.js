@@ -2,8 +2,6 @@
 import BlogCard from "@/components/BlogCard";
 
 import InputField from "@/components/InputField";
-import Img from "@/assets/blog/blogImg.png";
-import Navbar from "@/components/Navbar";
 import BreadCrumd from "@/components/BreadCrumd";
 import SelecteInputField from "@/components/SelecteInputField";
 import { useState } from "react";
@@ -12,9 +10,9 @@ import Hero from "@/components/Hero";
 import DashedLayout from "@/components/DashedLayout";
 import Blogs from "@/components/Blogs";
 import Partners from "@/components/Partners";
+import Testimonialssection from "@/components/Testimonialssection";
 
 export default function Home() {
-
   const [selectedService, setSelectedService] = useState("");
   const Data = [
     "Study Abroad - MBBS",
@@ -29,14 +27,12 @@ export default function Home() {
       {/* <Navbar /> */}
       <BreadCrumd />
 
-     
-      <Hero/>
+      <Hero />
       <HorizondalDashed />
-      
-    <Blogs/>
-        <HorizondalDashed />
-     <Partners/>
-     
+
+      <Blogs />
+      <HorizondalDashed />
+      <Partners />
     </>
   );
 }

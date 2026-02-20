@@ -1,9 +1,10 @@
 import { Space_Grotesk } from "next/font/google";
 import ReducProvider from "@/redux/ReducProvider";
 import "./globals.css";
-import { spaceGrotesk, poppins,sueEllenFrancisco } from "./font";
+import { spaceGrotesk, poppins, sueEllenFrancisco } from "./font";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import VeritcalDashed from "@/components/VeritcalDashed";
 
 export const metadata = {
   title: "Create Next App",
@@ -12,14 +13,14 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${poppins.variable} ${sueEllenFrancisco.variable}`}>
+    <html
+      lang="en"
+      className={`${spaceGrotesk.variable} ${poppins.variable} ${sueEllenFrancisco.variable}`}
+    >
       <body className={`${spaceGrotesk.className}`}>
         <ReducProvider>
-          <div
-            className="
-               mx-4 md:mx-20 min-h-full border-x border-transparent
-              [border-image:repeating-linear-gradient(to_bottom,#B9B9B9_0_5px,transparent_2px_10px)_1]"
-          >
+          <div className="z-0  min-h-full border-x border-transparent">
+            <VeritcalDashed />
             <Navbar />
             {children}
             <Footer />
