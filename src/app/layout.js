@@ -17,7 +17,7 @@ export default function RootLayout({ children }) {
         <ReducProvider>
           <div
             className="
-               mx-4 md:mx-20 min-h-full border-x border-transparent
+               z-0 mx-4 md:mx-20 min-h-full border-x border-transparent
               [border-image:repeating-linear-gradient(to_bottom,#B9B9B9_0_5px,transparent_2px_10px)_1]"
           >
             <Navbar />
