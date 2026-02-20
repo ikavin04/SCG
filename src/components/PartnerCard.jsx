@@ -1,21 +1,20 @@
-import React from "react";
+import Image from "next/image";
 
 const PartnerCard = ({
   logo,
   alt = "Partner Logo",
-  logoWidth = "auto",
-  logoHeight = "40px",
 }) => {
   return (
     <div
       className="
-        w-full
-        max-w-[350px]
-        h-[80px]
-        sm:h-[90px]
-        lg:h-[100px]
-        bg-[#ECECEC]
-        rounded-[16px]
+        md:w-55
+        w-25
+        h-10
+        md:h-20
+        bg-[#FAFAFA]
+        md:border 
+        border-gray-300
+        rounded
         flex
         items-center
         justify-center
@@ -24,11 +23,10 @@ const PartnerCard = ({
         duration-200
       "
     >
-      <img
+      <Image
         src={logo}
         alt={alt}
-        style={{ width: logoWidth, height: logoHeight }}
-        className="object-contain max-w-[80%] h-auto"
+        className="object-contain md:w-24  md:h-16 w-15 h-8"
       />
     </div>
   );

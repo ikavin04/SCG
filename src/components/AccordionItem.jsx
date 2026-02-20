@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import { FaPlus } from "react-icons/fa6";
+import { FaMinus } from "react-icons/fa6";
 
 const AccordionItem = ({ question, answer }) => {
   const [isOpen, setIsOpen] = useState(false);
@@ -11,7 +13,12 @@ const AccordionItem = ({ question, answer }) => {
       <div
         onClick={() => setIsOpen(!isOpen)}
         className="
-          h-22.5
+
+            w-[320px]
+            h-15
+          md:w-145.75
+
+          md:h-25
           bg-white
           border
           border-[#BBBBBB]
@@ -25,7 +32,13 @@ const AccordionItem = ({ question, answer }) => {
       >
         <p className="text-[17px] font-medium text-black">{question}</p>
 
-        <span className="text-[22px] font-semibold">{isOpen ? "−" : "+"}</span>
+        <span className="text-[22px] font-semibold">
+          {isOpen ? (
+            <FaMinus size={18} className="text-black" />
+          ) : (
+            <FaPlus size={18} className="text-black" />
+          )}
+        </span>
       </div>
       {/* Answer Box */}
       {isOpen && (
@@ -33,6 +46,8 @@ const AccordionItem = ({ question, answer }) => {
           className="
             mt-3
             border
+           w-[320px]
+              md:w-145.75
             border-[#BBBBBB]
             rounded-[10px]
             bg-white

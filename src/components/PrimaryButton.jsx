@@ -11,8 +11,13 @@ const PrimaryButton = ({
       text: "text-[14px]",
     },
     medium: {
+<<<<<<< HEAD
       desktopWidth: "lg:w-[220px]",
       text: "text-[16px]",
+=======
+      width: "w-[220px]", // 167 + padding calculation
+      text: "text-[14px]",
+>>>>>>> cd77400a35ce9c2bec2dde65e618317bbc334bf6
     },
     large: {
       desktopWidth: "lg:w-[350px]",
@@ -26,19 +31,26 @@ const PrimaryButton = ({
     <button
       onClick={onClick}
       className={`
+<<<<<<< HEAD
         w-full                 /* Mobile full width */
         sm:w-[70%]             /* Small tablet */
         md:w-[50%]             /* Tablet */
         ${styles.desktopWidth} /* Desktop exact size */
         h-[60px]
+=======
+        sm:w-45
+        sm:text-[14px]
+         md:w-55
+         md:text-[14px]
+        h-15                 
+>>>>>>> cd77400a35ce9c2bec2dde65e618317bbc334bf6
         bg-[#1F1753]
-        border-[4px]
+        border-4
         border-[#C2C3DB]
         rounded-[5px]
         px-[26.5px]
-        py-[10px]
+        py-2.5
         text-white
-        ${styles.text}
         font-bold
         flex
         items-center

@@ -356,7 +356,7 @@ export default function Navbar() {
       <nav
         ref={navRef}
         className="flex items-center justify-between gap-6 px-6 h-23 shadow-[0_2px_12px_rgba(0,0,0,0.08)]
-          left-0 right-0 fixed z-50 mx-[16.3px] md:mx-[80.9px] rounded-3xl border-gray-200 border-[1.7px] backdrop-blur-sm"
+          left-0 right-0 fixed z-50 mx-[16.3px] md:mx-[80.9px] rounded-3xl border-gray-200 border-[1.7px] backdrop-blur-lg"
       >
         {/* Logo */}
         <Link href="/" className="flex items-center shrink-0">

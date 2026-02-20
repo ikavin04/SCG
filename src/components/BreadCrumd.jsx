@@ -6,6 +6,7 @@ import { IoIosArrowForward } from "react-icons/io";
 function BreadCrumd() {
   const pathName = usePathname();
   const location = pathName.split("/").filter((x) => x);
+  console.log(location,"kkkkk")
   let breadCrumb = "";
   return (
     <>
@@ -15,7 +16,7 @@ function BreadCrumd() {
             Home
           </Link>
         )}
-        {location?.map((value, index) => {
+        {location.splice(1,1)?.map((value, index) => {
           breadCrumb += `/${value}`;
           const isLast = index === location.length - 1;
           return isLast ? (
