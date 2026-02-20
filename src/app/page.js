@@ -29,10 +29,10 @@ export default function Home() {
 
       <Hero />
       <HorizondalDashed />
-
       <Blogs />
       <HorizondalDashed />
       <Partners />
+      <Testimonialssection />
     </>
   );
 }

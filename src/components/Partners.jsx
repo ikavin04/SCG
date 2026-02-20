@@ -41,7 +41,7 @@ function Partners() {
         <div className="md:pb-16 pb-4">
           <HeadingComponent text="Our Trusted Partners" className="w-100" />
         </div>
-        <div className="grid grid-cols-3 md:grid-cols-2 lg:grid-cols-5 gap-4 md:gap-x-8 md:gap-y-16 ">
+        <div className="grid grid-cols-3 md:grid-cols-2 lg:grid-cols-5 gap-4 md:gap-x-8 md:gap-y-16  mx-4 md:mx-20">
           {img.map((value, i) => {
             return <PartnerCard logo={value} key={i + 1} />;
           })}

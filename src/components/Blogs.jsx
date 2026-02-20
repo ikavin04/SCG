@@ -35,9 +35,9 @@ function Blogs() {
     <>
       <section className="w-full pt-8 md:pt-18 pb-32 max-w-360 2xl:mx-auto md:px-10 px-2.75">
         <div className="md:pb-10 pb-4">
-            <HeadingComponent text = "BLOGS"/>
+          <HeadingComponent text="BLOGS" />
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8  mx-4 md:mx-20">
           {data?.map((value, index) => (
             <Blog
               key={index + 1}
