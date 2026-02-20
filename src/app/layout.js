@@ -1,9 +1,9 @@
 import { Space_Grotesk } from "next/font/google";
 import ReducProvider from "@/redux/ReducProvider";
 import "./globals.css";
-import { spaceGrotesk,poppins,sueEllenFrancisco } from "./font";
-
-
+import { spaceGrotesk, poppins,sueEllenFrancisco } from "./font";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 export const metadata = {
   title: "Create Next App",
@@ -17,15 +17,13 @@ export default function RootLayout({ children }) {
         <ReducProvider>
           <div
             className="
-              absolute left-4 right-4 md:left-20 md:right-20
-              min-h-screen
-              border-x border-transparent
-              [border-image:repeating-linear-gradient(to_bottom,gray_0_5px,transparent_2px_10px)_1]
-            "
+               mx-4 md:mx-20 min-h-full border-x border-transparent
+              [border-image:repeating-linear-gradient(to_bottom,#B9B9B9_0_5px,transparent_2px_10px)_1]"
           >
-
-          {children}
-       </div>
+            <Navbar />
+            {children}
+            <Footer />
+          </div>
         </ReducProvider>
       </body>
     </html>

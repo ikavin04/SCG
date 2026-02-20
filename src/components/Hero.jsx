@@ -10,7 +10,7 @@ import { MdOutlineLocalPhone } from "react-icons/md";
 function Hero() {
   return (
     <>
-      <section className="w-full min-h-screen pt-16">
+      <section className="w-full  py-16 max-w-[1440px] 2xl:mx-auto">
         <div className={`grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-12 `}>
           <div className="flex flex-col md:gap-5 gap-2.5">
             <div className="relative w-fit">
@@ -52,19 +52,20 @@ function Hero() {
                   className="object-contain w-9.75 md:w-28 mt-6"
                 />
               </div>
-              <div
-                className={` flex justify-between md:justify-end md:pr-22`}
-              >
+              <div className={` flex justify-between md:justify-end md:pr-22`}>
                 <p className="md:hidden text-[16px] text-[#1F1753] flex items-center mt-3.5 gap-1 font-semibold">
-                  <MdOutlineLocalPhone className="text-[#1F1753]" size={22} />+91 8220542614
+                  <MdOutlineLocalPhone className="text-[#1F1753]" size={22} />
+                  +91 8220542614
                 </p>
-                <p className={`w-30 md:w-38 text-[16px] md:text-[26px] text-center pl-6 -mt-2 md:mt-0 md:pl-0 ${sueEllenFrancisco.className} `}>
+                <p
+                  className={`w-30 md:w-38 text-[16px] md:text-[26px] text-center pl-6 -mt-2 md:mt-0 md:pl-0 text-[#1F1753] ${sueEllenFrancisco.className} `}
+                >
                   Your dream college in a click of a button
                 </p>
               </div>
             </div>
           </div>
-          <div className=" w-78.5 h-55 md:w-135 md:h-94.5">
+          <div className=" w-fit h-55 md:w-135 md:h-94.5">
             <Image src={heroImg} alt="Hero Image..." />
           </div>
         </div>
