@@ -8,8 +8,11 @@ import BreadCrumd from "@/components/BreadCrumd";
 import SelecteInputField from "@/components/SelecteInputField";
 import { useState } from "react";
 import HorizondalDashed from "@/components/HorizondalDashed";
+import Hero from "@/components/Hero";
+import DashedLayout from "@/components/DashedLayout";
 
 export default function Home() {
+
   const [selectedService, setSelectedService] = useState("");
   const Data = [
     "Study Abroad - MBBS",
@@ -24,22 +27,13 @@ export default function Home() {
       {/* <Navbar /> */}
       <BreadCrumd />
 
-      <div className="h-[50vh]"></div>
+     
+      <Hero/>
       <HorizondalDashed />
-      <div>kAGSKasgka</div>
-      <HorizondalDashed />
-      <div className="h-[200vh]"></div>
-      <InputField
-        label="Name"
-        placeholder="Enter your name"
-        id="Name"
-        required
-      />
-      <SelecteInputField
-        value={selectedService}
-        onChange={(val) => setSelectedService(val)}
-        options={Data}
-      />
+      
+    
+     
+     
     </>
   );
 }
