@@ -44,10 +44,7 @@ function Hero() {
             </p>
             <div className={`${poppins.className} mt-2 `}>
               <div className="flex gap-6 md:gap-12 items-center h-fit">
-                <PrimaryButton
-                  className={`${poppins.className}`}
-                  size="medium"
-                />
+                <PrimaryButton className={`${poppins.className}`} />
                 <Image
                   src={arrow}
                   alt="loading...."

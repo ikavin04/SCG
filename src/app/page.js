@@ -8,6 +8,8 @@ import { useState } from "react";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import Hero from "@/components/Hero";
 import DashedLayout from "@/components/DashedLayout";
+import Blogs from "@/components/Blogs";
+import Partners from "@/components/Partners";
 import Testimonialssection from "@/components/Testimonialssection";
 
 export default function Home() {
@@ -27,7 +29,10 @@ export default function Home() {
 
       <Hero />
       <HorizondalDashed />
-      {/* <Testimonialssection /> */}
+
+      <Blogs />
+      <HorizondalDashed />
+      <Partners />
     </>
   );
 }
