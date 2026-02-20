@@ -10,7 +10,7 @@ import { MdOutlineLocalPhone } from "react-icons/md";
 function Hero() {
   return (
     <>
-      <section className="w-full  py-16 max-w-[1440px] 2xl:mx-auto">
+      <section className="w-full pt-28 md:pt-36 pb-16 max-w-[1440px] 2xl:mx-auto md:px-10 px-2.75">
         <div className={`grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-12 `}>
           <div className="flex flex-col md:gap-5 gap-2.5">
             <div className="relative w-fit">

@@ -27,25 +27,13 @@ export default function Home() {
       {/* <Navbar /> */}
       <BreadCrumd />
 
-      <div className="h-[50vh]"></div>
-      <HorizondalDashed />
-      <div>kAGSKasgka</div>
-      <HorizondalDashed />
-      <div className="h-[200vh]"></div>
-      <InputField
-        label="Name"
-        placeholder="Enter your name"
-        id="Name"
-        required
-      />
-      <SelecteInputField
-        value={selectedService}
-        onChange={(val) => setSelectedService(val)}
-        options={Data}
-      />
-      <DashedLayout>
+     
       <Hero/>
-      </DashedLayout>
+      <HorizondalDashed />
+      
+    
+     
+     
     </>
   );
 }
