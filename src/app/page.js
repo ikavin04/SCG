@@ -11,6 +11,7 @@ import DashedLayout from "@/components/DashedLayout";
 import Blogs from "@/components/Blogs";
 import Partners from "@/components/Partners";
 import Testimonialssection from "@/components/Testimonialssection";
+import Faq from "@/components/Faq";
 
 export default function Home() {
   const [selectedService, setSelectedService] = useState("");
@@ -32,6 +33,7 @@ export default function Home() {
       <Blogs />
       <HorizondalDashed />
       <Partners />
+     {/* <Faq/> */}
       <Testimonialssection />
     </>
   );
