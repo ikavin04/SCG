@@ -7,6 +7,7 @@ import Navbar from "@/components/Navbar";
 import BreadCrumd from "@/components/BreadCrumd";
 import SelecteInputField from "@/components/SelecteInputField";
 import { useState } from "react";
+import TestimonialSlider from "@/components/testimonial";
 
 export default function Home() {
   const [selectedService, setSelectedService] = useState("");
@@ -35,7 +36,9 @@ export default function Home() {
           onChange={(val) => setSelectedService(val)}
           options={Data}
         />
+        
       </DashedLayout>
+      
     </>
   );
 }

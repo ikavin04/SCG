@@ -27,7 +27,7 @@ const navItems = [
             "PG Courses",
           ],
           route: [
-            "/courses/medical-courses",
+            "/medical-courses",
             "/courses/paramedical-courses",
             "/courses/engineering-courses",
             "/courses/arts-and-science",
