@@ -6,10 +6,12 @@ import arrow from "@/assets/hero/Arrow.png";
 import PrimaryButton from "./PrimaryButton";
 import { poppins, sueEllenFrancisco } from "@/app/font";
 import { MdOutlineLocalPhone } from "react-icons/md";
+import HorizondalDashed from "./HorizondalDashed";
 
 function Hero() {
   return (
-    <>
+    <div className="pt-23">
+      <HorizondalDashed />
       <section className="w-full pt-28 md:pt-36 pb-16 max-w-[1440px] 2xl:mx-auto md:px-10 px-2.75">
         <div
           className={`grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-12 mx-4 md:mx-20`}
@@ -69,7 +71,7 @@ function Hero() {
           </div>
         </div>
       </section>
-    </>
+    </div>
   );
 }
 
