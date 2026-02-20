@@ -1,16 +1,12 @@
 const HeadingComponent = ({
   text = "Our Trusted Partners",
-  size = "medium", // small | medium | large
+  className=""
 }) => {
-  const sizeStyles = {
-    small: "px-[35px] py-[8px] text-[16px]",
-  };
-
   return (
     <div className="flex justify-center my-8">
       <div
         className={`
-          inline-flex
+          flex
           items-center
           justify-center
           bg-[#E7E7F0]
@@ -18,7 +14,11 @@ const HeadingComponent = ({
           border-dashed
           border-gray-400
           rounded-full
-          ${sizeStyles[size]}
+          px-8.75 
+          py-2
+          text-[16px]
+          md:h-14
+          md:text-[20px]
         `}
       >
         <h2 className="text-[#1F1753] font-semibold">{text}</h2>
