@@ -164,7 +164,7 @@ function MegaMenu({ categories }) {
                 active.name === cat.name
                   ? "bg-[#1F1753] text-white"
                   : "text-[#1F1753] hover:bg-[#ebebf7]"
-              } mt-[10px]`}
+              } mt-2.5`}
           >
             <span>{cat.name}</span>
             <span className="text-base leading-none ml-4">
@@ -223,7 +223,7 @@ function MobileDrawerContent({ onClose }) {
         return (
           <div key={item.label} className=" py-5">
             {/* Section header — bold, colored like Figma */}
-            <p className="text-[20px] font-bold text-[#1F1753] mb-[11px]">
+            <p className="text-[20px] font-bold text-[#1F1753] mb-2.75">
               {item.label}
             </p>
 
@@ -291,19 +291,19 @@ function MobileDrawer({ open, onClose }) {
       {/* Backdrop */}
       <div
         onClick={onClose}
-        className={`fixed inset-0 bg-black/40 z-[59] md:hidden transition-opacity duration-300
+        className={`fixed inset-0 bg-black/40 z-59 md:hidden transition-opacity duration-300
           ${open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"}`}
       />
 
       {/* Drawer panel — partial width from right */}
       <div
-        className={`fixed top-0 right-0 h-full w-[85%] pl-[25px] max-w-sm bg-white z-[60] overflow-y-scroll
+        className={`fixed top-0 right-0 h-full w-[85%] pl-6.25 max-w-sm bg-white z-60 overflow-y-scroll
           transform transition-transform duration-300 ease-in-out md:hidden
           ${open ? "translate-x-0" : "translate-x-full"}`}
       >
         <button
           onClick={onClose}
-          className="p-2 mt-[20px]  rounded-full bg-[#F2F2F2] transition-colors"
+          className="p-2 mt-5  rounded-full bg-[#F2F2F2] transition-colors"
           aria-label="Close menu"
         >
           <HiX size={24} className="text-[#1F1753]" />
@@ -399,7 +399,7 @@ export default function Navbar() {
         {/* Desktop phone */}
         <Link
           href="tel:+918220542614"
-          className="hidden md:flex items-center gap-1 text-[20px] font-semibold text-[#1F1753] flex-shrink-0 whitespace-nowrap"
+          className="hidden md:flex items-center gap-1 text-[20px] font-semibold text-[#1F1753] shrink-0 whitespace-nowrap"
         >
           <MdOutlineLocalPhone size={28} />
           +91 8220542614

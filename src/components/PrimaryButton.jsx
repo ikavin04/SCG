@@ -4,38 +4,36 @@ const PrimaryButton = ({
   text = "Get Free Counselling",
   size = "medium",
   onClick,
+  className
 }) => {
-  const sizeStyles = {
-    small: {
-      width: "w-[180px]",
-      text: "text-[14px]",
-    },
-    medium: {
-      width: "w-[220px]", // 167 + padding calculation
-      text: "text-[14px]",
-    },
-    large: {
-      width: "w-[350px]",
-      text: "text-[20px]",
-    },
-  };
+  // const sizeStyles = {
+  //   small: {
+  //     width: "w-[180px]",
+  //     text: "text-[14px]",
+  //   },
+  //   medium: {
+  //     width: "w-[220px]", // 167 + padding calculation
+  //     text: "text-[14px]",
+  //   },
+  //   large: {
+  //     width: "w-[350px]",
+  //     text: "text-[20px]",
+  //   },
+  // };
 
-  const styles = sizeStyles[size];
+  // const styles = sizeStyles[size];
 
   return (
     <button
       onClick={onClick}
       className={`
-        sm:w-45
         sm:text-[14px]
-         md:w-55
          md:text-[14px]
-        h-15                 
         bg-[#1F1753]
         border-4
         border-[#C2C3DB]
         rounded-[5px]
-        px-[26.5px]
+        px-[2.5px]
         py-2.5
         text-white
         font-bold
@@ -43,6 +41,7 @@ const PrimaryButton = ({
         items-center
         justify-center
         cursor-pointer
+        ${className}
       `}
     >
       {text}

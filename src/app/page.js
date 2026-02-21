@@ -12,6 +12,8 @@ import Blogs from "@/components/Blogs";
 import Partners from "@/components/Partners";
 import Testimonialssection from "@/components/Testimonialssection";
 import Faq from "@/components/Faq";
+import ContactUS from "@/components/ContactUs";
+import EventsCard from "@/components/EventsCard";
 
 export default function Home() {
   const [selectedService, setSelectedService] = useState("");
@@ -30,11 +32,15 @@ export default function Home() {
 
       <Hero />
       <HorizondalDashed />
-      <Blogs />
-      <HorizondalDashed />
       <Partners />
-     {/* <Faq/> */}
       <Testimonialssection />
+      <EventsCard/>
+      <HorizondalDashed />
+      <ContactUS/>
+      <HorizondalDashed />
+      <Faq />
+      <HorizondalDashed />
+      <Blogs />
     </>
   );
 }

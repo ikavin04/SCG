@@ -37,9 +37,9 @@ function Partners() {
 
   return (
     <>
-      <section className="w-full pt-8 md:pt-12 pb-17 max-w-360 2xl:mx-auto md:px-10 px-2.75">
-        <div className="md:pb-16 pb-4">
-          <HeadingComponent text="Our Trusted Partners" className="w-100" />
+      <section className="w-full py-10 md:pt-20 md:pb-17 max-w-360 2xl:mx-auto md:px-10 px-2.75">
+        <div className="md:pb-25 pb-10">
+          <HeadingComponent text="Our Trusted Partners" className="w-60 md:w-100" />
         </div>
         <div className="grid grid-cols-3 md:grid-cols-2 lg:grid-cols-5 gap-4 md:gap-x-8 md:gap-y-16  mx-4 md:mx-20">
           {img.map((value, i) => {
