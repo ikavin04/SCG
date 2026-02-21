@@ -5,6 +5,8 @@ import InputField from "@/components/InputField";
 import BreadCrumd from "@/components/BreadCrumd";
 import SelecteInputField from "@/components/SelecteInputField";
 import { useState } from "react";
+import ContactUS from "@/components/ContactUs";
+import EventsCard from "@/components/EventsCard";
 
 export default function Home() {
   const [selectedService, setSelectedService] = useState("");
@@ -19,21 +21,18 @@ export default function Home() {
   return (
     <>
       {/* <Navbar /> */}
-      <BreadCrumd />
-      <DashedLayout>
-        <div className="h-[200vh]">dddd</div>
-        <InputField
-          label="Name"
-          placeholder="Enter your name"
-          id="Name"
-          required
-        />
-        <SelecteInputField
-          value={selectedService}
-          onChange={(val) => setSelectedService(val)}
-          options={Data}
-        />
-      </DashedLayout>
+
+      <Hero />
+      <HorizondalDashed />
+      <Partners />
+      <Testimonialssection />
+      <EventsCard/>
+      <HorizondalDashed />
+      <ContactUS/>
+      <HorizondalDashed />
+      <Faq />
+      <HorizondalDashed />
+      <Blogs />
     </>
   );
 }

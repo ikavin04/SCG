@@ -3,7 +3,7 @@ const HeadingComponent = ({
   className=""
 }) => {
   return (
-    <div className="flex justify-center my-8">
+    <div className="flex justify-center ">
       <div
         className={`
           flex
@@ -19,6 +19,7 @@ const HeadingComponent = ({
           text-[16px]
           md:h-14
           md:text-[20px]
+          ${className}
         `}
       >
         <h2 className="text-[#1F1753] font-semibold">{text}</h2>

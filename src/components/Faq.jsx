@@ -1,5 +1,6 @@
 import React from "react";
 import AccordionItem from "./AccordionItem";
+import HeadingComponent from "./HeadingComponent";
 
 function Faq() {
   const data = [
@@ -36,8 +37,11 @@ function Faq() {
   ];
   return (
     <>
-      <section className="w-full pt-28 md:pt-12 pb-17 max-w-360 2xl:mx-auto md:px-10 px-2.75">
-        <div className="flex gap-12 md:gap-24 flex-col md:flex-row">
+      <section className="w-full py-10 md:pt-30 md:pb-30 max-w-360 2xl:mx-auto md:px-10 px-2.75">
+        <div className="md:pb-25 pb-10">
+          <HeadingComponent text="FAQ" className="w-34" />
+        </div>
+        <div className="flex gap-12 md:gap-10 flex-col md:flex-row mx-4 md:mx-20">
           <div className="flex flex-col gap-10">
             {data.slice(0, 3).map((value, index) => (
               <AccordionItem

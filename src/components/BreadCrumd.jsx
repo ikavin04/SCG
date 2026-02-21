@@ -6,19 +6,21 @@ import { IoIosArrowForward } from "react-icons/io";
 function BreadCrumd() {
   const pathName = usePathname();
   const location = pathName.split("/").filter((x) => x);
-  console.log(location,"kkkkk")
   let breadCrumb = "";
+
+  const newLocation = location.length >= 2 ? location.slice(1) : location;
+
   return (
     <>
       <div className={`flex items-start gap-1 ${poppins.className}`}>
-        {location.length > 0 && (
+        {newLocation.length > 0 && (
           <Link href="/" className="text-[#9C9C9C] text-[16px] font-normal">
             Home
           </Link>
         )}
-        {location.splice(1,1)?.map((value, index) => {
+        {newLocation?.map((value, index) => {
           breadCrumb += `/${value}`;
-          const isLast = index === location.length - 1;
+          const isLast = index === newLocation.length - 1;
           return isLast ? (
             <div
               key={breadCrumb}
