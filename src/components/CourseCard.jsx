@@ -13,12 +13,12 @@ export default function CourseInfoCard({
       <div
         className="
           w-full
-          max-w-[319px]                 /* Mobile width */
-          lg:max-w-[1198px]             /* Desktop width */
+          max-w-[319px]                 
+          lg:max-w-[1198px]             
           bg-[#ECECF2]
           rounded-[12px]
-          px-[20px] py-[32px]           /* Mobile padding */
-          lg:px-[60px] lg:py-[50px]     /* Desktop padding */
+          px-[20px] py-[32px]           
+          lg:px-[60px] lg:py-[50px]     
         "
       >
         {/* ================= TITLE ================= */}
@@ -36,8 +36,8 @@ export default function CourseInfoCard({
         <div
           className="
             grid
-            grid-cols-1                 /* Mobile */
-            lg:grid-cols-2              /* Desktop */
+            grid-cols-1                 
+            lg:grid-cols-2              
             gap-y-[24px]
             lg:gap-y-[40px]
             lg:gap-x-[140px]
@@ -45,7 +45,7 @@ export default function CourseInfoCard({
         >
           {items?.map((item, index) => (
             <div key={index} className="flex items-start gap-[16px]">
-              
+
               {/* Icon */}
               <div className="relative w-[40px] h-[40px] lg:w-[36px] lg:h-[36px]">
                 <Image
@@ -58,6 +58,7 @@ export default function CourseInfoCard({
 
               {/* Text */}
               <div>
+
                 {/* Label */}
                 <p className="font-poppins text-[16px] font-normal text-black leading-normal">
                   {item.label}
@@ -66,7 +67,18 @@ export default function CourseInfoCard({
                 {/* Value */}
                 <p className="mt-[6px] font-space text-[20px] font-bold text-black leading-normal">
                   {item.value}
+                  {item.note && (
+                    <span className="text-red-500 ml-1">*</span>
+                  )}
                 </p>
+
+                {/* Optional Note (Subject to change) */}
+                {item.note && (
+                  <p className="mt-[4px] text-[14px] text-black font-normal">
+                    * ({item.note})
+                  </p>
+                )}
+
               </div>
             </div>
           ))}

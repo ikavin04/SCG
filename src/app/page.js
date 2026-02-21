@@ -5,13 +5,6 @@ import InputField from "@/components/InputField";
 import BreadCrumd from "@/components/BreadCrumd";
 import SelecteInputField from "@/components/SelecteInputField";
 import { useState } from "react";
-import HorizondalDashed from "@/components/HorizondalDashed";
-import Hero from "@/components/Hero";
-import DashedLayout from "@/components/DashedLayout";
-import Blogs from "@/components/Blogs";
-import Partners from "@/components/Partners";
-import Testimonialssection from "@/components/Testimonialssection";
-import Faq from "@/components/Faq";
 import ContactUS from "@/components/ContactUs";
 import EventsCard from "@/components/EventsCard";
 
@@ -28,7 +21,6 @@ export default function Home() {
   return (
     <>
       {/* <Navbar /> */}
-      <BreadCrumd />
 
       <Hero />
       <HorizondalDashed />
