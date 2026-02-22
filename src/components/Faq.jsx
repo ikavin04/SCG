@@ -41,8 +41,8 @@ function Faq() {
         <div className="md:pb-25 pb-10">
           <HeadingComponent text="FAQ" className="w-34" />
         </div>
-        <div className="flex gap-12 md:gap-10 flex-col md:flex-row mx-4 md:mx-20">
-          <div className="flex flex-col gap-10">
+        <div className="flex gap-6 md:gap-10 flex-col md:flex-row mx-4 md:mx-20">
+          <div className="flex flex-col gap-6 md:gap-10">
             {data.slice(0, 3).map((value, index) => (
               <AccordionItem
                 key={index}
@@ -51,7 +51,7 @@ function Faq() {
               />
             ))}
           </div>
-          <div className="flex flex-col gap-10">
+          <div className="flex flex-col gap-6 md:gap-10">
             {data.slice(3, 6).map((value, index) => (
               <AccordionItem
                 key={index}

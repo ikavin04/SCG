@@ -13,6 +13,7 @@ import Partners from "@/components/Partners";
 import Testimonialssection from "@/components/Testimonialssection";
 import Faq from "@/components/Faq";
 import Blogs from "@/components/Blogs";
+import WebinarEvents from "@/components/WebinarEvents";
 
 export default function Home() {
   const [selectedService, setSelectedService] = useState("");
@@ -32,7 +33,8 @@ export default function Home() {
       <HorizondalDashed />
       <Partners />
       <Testimonialssection />
-      <EventsCard/>
+       <HorizondalDashed />
+      <WebinarEvents/>
       <HorizondalDashed />
       <ContactUS/>
       <HorizondalDashed />
