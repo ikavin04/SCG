@@ -13,6 +13,7 @@ import Partners from "@/components/Partners";
 import Testimonialssection from "@/components/Testimonialssection";
 import Faq from "@/components/Faq";
 import Blogs from "@/components/Blogs";
+import WebinarEvents from "@/components/WebinarEvents";
 import YellowCTA from "@/components/YellowCTA";
 
 export default function Home() {
@@ -31,6 +32,8 @@ export default function Home() {
       <HorizondalDashed />
       <Partners />
       <Testimonialssection />
+       <HorizondalDashed />
+      <WebinarEvents/>
       <EventsCard />
       <HorizondalDashed />
       <ContactUS />
