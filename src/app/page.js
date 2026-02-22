@@ -13,6 +13,7 @@ import Partners from "@/components/Partners";
 import Testimonialssection from "@/components/Testimonialssection";
 import Faq from "@/components/Faq";
 import Blogs from "@/components/Blogs";
+import YellowCTA from "@/components/YellowCTA";
 
 export default function Home() {
   const [selectedService, setSelectedService] = useState("");
@@ -26,15 +27,14 @@ export default function Home() {
   ];
   return (
     <>
-      {/* <Navbar /> */}
-
       <Hero />
       <HorizondalDashed />
       <Partners />
       <Testimonialssection />
-      <EventsCard/>
+      <EventsCard />
       <HorizondalDashed />
-      <ContactUS/>
+      <ContactUS />
+      <HorizondalDashed />
       <HorizondalDashed />
       <Faq />
       <HorizondalDashed />
