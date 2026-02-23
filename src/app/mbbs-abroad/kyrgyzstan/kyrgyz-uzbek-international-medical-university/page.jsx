@@ -7,7 +7,7 @@ import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
 import kuimgImg from "@/assets/university/kyrgyzstan/kyrgyzstan.png";
 
-const whyFirstLine = "KUIMU provides undergraduate and postgraduate programs in medicine and related fields, attracting students from India and other countries. The MBBS degree is equivalent to MD and recognized by bodies like WHO, NMC (for Indian students), and others for practice in India, USA, and CIS countries after exams.";
+const whyFirstLine = "KUIMU provides undergraduate and postgraduate programs in medicine and related fields, attracting students from India and other countries. The program offers Medicine (MD equivalent to MBBS in India). The university is listed in the World Directory of Medical Schools (WDOMS) and is subject to NMC regulations for Indian students. Graduates are eligible to appear for licensing examinations subject to respective country regulations.";
 
 const whyPoints = [
     "Recognized by WHO, NMC & eligible for FMGE/NExT for Indian graduates.",
@@ -79,7 +79,7 @@ export default function KUIMUPage() {
 
                         {/* MAIN TITLE */}
                         <h1 className="mt-5 text-[18px] md:text-[28px] lg:text-[36px] font-bold text-[#1F1753] leading-6.5 md:leading-9 lg:leading-11">
-                            Kyrgyz-Uzbek International Medical University
+                            Kyrgyz–Uzbek International Medical University
                         </h1>
 
                         {/* WHY SECTION */}
@@ -108,12 +108,12 @@ export default function KUIMUPage() {
                         {/* COURSE DETAILS */}
                         <div className="mt-7.5 space-y-6">
                             {[
-                                { title: "Course Duration", text: "5 years of academic studies + 1 year clinical internship." },
+                                { title: "Course Duration", text: "5 years of academic study + 1 year of clinical internship." },
                                 { title: "Medium of Instruction", text: "Entirely English." },
-                                { title: "Intake", text: "September intake is the main one, and some sources also list a February/March intake." },
-                                { title: "NEET Requirement", text: "Requires 50% in 10+2 (Physics, Chemistry, Biology, English), minimum age 17, and qualifying NEET score for Indian students." },
-                                { title: "Hostel & Facilities", text: "Modern hostels separate by gender with amenities like dining, laundry, and internet." },
-                                { title: "Food", text: "Indian meal options available; multicultural environment with 500+ Indian students." },
+                                { title: "Intake", text: "September intake is the primary intake. February/March intake subject to university confirmation." },
+                                { title: "NEET Requirement", text: "Applicants must have 50% in 10th Std and +2 (Physics, Chemistry, Biology, English), be at least 17 years old, and qualify for NEET." },
+                                { title: "Hostel & Facilities", text: "Modern hostels are available, separated by gender, with amenities like dining, laundry, and internet." },
+                                { title: "Food", text: "Indian meal options are available. The university has a multicultural environment with over 500 Indian students." },
                             ].map((item, index) => (
                                 <div key={index}>
                                     <h3 className="text-[16px] md:text-[20px] lg:text-[22px] font-semibold text-black leading-6 md:leading-7">

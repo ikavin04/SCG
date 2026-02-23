@@ -7,7 +7,7 @@ import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
 import uniImg from "@/assets/university/uzbekistan/tashkent.png";
 
-const whyFirstLine = "TSMU provides high-quality education with experienced faculty, modern labs, and extensive clinical exposure in affiliated hospitals. Its low fees, English-medium teaching, and capital city location offer safety, infrastructure, and cultural integration for international students.";
+const whyFirstLine = "TSMU provides high-quality education with experienced faculty, modern labs, and extensive clinical exposure in affiliated hospitals. Its affordable tuition, English-medium instruction, and capital city location provide safety, modern infrastructure, and cultural integration for international students.";
 
 const whyPoints = [
     "Experienced faculty and modern laboratory facilities.",
@@ -99,12 +99,12 @@ export default function TSMUPage() {
 
                         <div className="mt-7.5 space-y-6">
                             {[
-                                { title: "Course Duration", text: "5 years of academic studies + 1 year clinical internship." },
-                                { title: "Medium of Instruction", text: "Entirely English." },
-                                { title: "Intake", text: "Two sessions: February and September." },
-                                { title: "NEET Requirement", text: "Requires 50% in 10+2 (Physics, Chemistry, Biology), minimum age 17, and qualifying NEET score for Indian students." },
-                                { title: "Hostel & Facilities", text: "Modern hostels separate by gender with amenities like dining, laundry, and internet." },
-                                { title: "Food", text: "Indian meal options available; multicultural environment with 500+ Indian students." },
+                                { title: "Course Duration", text: "5 years of academic study + 1 year of clinical internship." },
+                                { title: "Medium of Instruction", text: "The medium of instruction is entirely in English." },
+                                { title: "Intake", text: "The university has two main intakes: February and September." },
+                                { title: "NEET Requirement", text: "Applicants must have 50% in 10+2 (Physics, Chemistry, Biology), be at least 17 years old, and qualify for NEET (for Indian students)." },
+                                { title: "Hostel & Facilities", text: "Modern hostels are available, separated by gender, with amenities such as dining, laundry, and internet." },
+                                { title: "Food", text: "Indian meal options are available. The university has a multicultural environment with over 500 Indian students." },
                             ].map((item, index) => (
                                 <div key={index}>
                                     <h3 className="text-[16px] md:text-[20px] lg:text-[22px] font-semibold text-black leading-6 md:leading-7">
@@ -119,6 +119,7 @@ export default function TSMUPage() {
 
                     </div>
 
+                    {/* ================= RIGHT SECTION ================= */}
                     <div ref={rightColRef} className="hidden lg:block relative">
                         <div
                             ref={cardRef}

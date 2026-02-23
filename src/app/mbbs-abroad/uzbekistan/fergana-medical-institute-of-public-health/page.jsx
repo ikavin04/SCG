@@ -7,7 +7,7 @@ import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
 import uniImg from "@/assets/university/uzbekistan/fergana.png";
 
-const whyFirstLine = "FMIPH provides globally recognized MBBS education with NMC and WHO approval, enabling practice in India after exams. It features experienced faculty, practical training via hospital links, scholarships for meritorious students, and a welcoming environment with many Indian students.";
+const whyFirstLine = "FMIPH provides programs in medicine and related fields, offering Medicine (MD equivalent to MBBS in India). The university is listed in the World Directory of Medical Schools (WDOMS) and is subject to NMC regulations for Indian students. Graduates are eligible to appear for FMGE/NExT subject to NMC regulations and NEET qualification. It features experienced faculty, practical training via hospital links, and scholarships for meritorious students.";
 
 const whyPoints = [
     "NMC & WHO approved — graduates eligible for FMGE/NExT in India.",
@@ -99,12 +99,12 @@ export default function FMIPHPage() {
 
                         <div className="mt-7.5 space-y-6">
                             {[
-                                { title: "Course Duration", text: "5 years of academic studies + 1 year clinical internship." },
+                                { title: "Course Duration", text: "5 years of academic study + 1 year of clinical internship." },
                                 { title: "Medium of Instruction", text: "Entirely English." },
-                                { title: "Intake", text: "Two main intakes: September and January." },
-                                { title: "NEET Requirement", text: "Requires 50% in 10th std and +2 (Physics, Chemistry, Biology, English), minimum age 17, and qualifying NEET score for Indian students." },
-                                { title: "Hostel & Facilities", text: "Modern hostels separate by gender with amenities like dining, laundry, and internet." },
-                                { title: "Food", text: "Indian mess facilities available with vegetarian/non-vegetarian options, compulsory in first year; celebrates Indian festivals like Diwali and Holi." },
+                                { title: "Intake", text: "The university has two main intakes: September and January." },
+                                { title: "NEET Requirement", text: "Applicants must have 50% in 10+2 (Physics, Chemistry, Biology, English), be at least 17 years old, and qualify for NEET (for Indian students)." },
+                                { title: "Hostel & Facilities", text: "Modern hostels are available, separated by gender, with amenities such as dining, laundry, and internet." },
+                                { title: "Food", text: "Indian mess facilities are available with vegetarian and non-vegetarian options. The university celebrates Indian festivals such as Diwali and Holi." },
                             ].map((item, index) => (
                                 <div key={index}>
                                     <h3 className="text-[16px] md:text-[20px] lg:text-[22px] font-semibold text-black leading-6 md:leading-7">
