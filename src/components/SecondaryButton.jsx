@@ -17,23 +17,24 @@ export default function SecondaryButton({
   return (
     <button
       onClick={onClick}
-      className={`                          
-        flex
+      className={`
+        inline-flex
         items-center
         justify-center
-        rounded-[5px]
+        rounded-[3px]
         bg-white
         text-[#7899CF]
-        border-2
+        border-[2px]
         border-[#7899CF]
         font-poppins
         font-bold
         leading-normal
-        transition-colors
+        transition-all
         duration-300
         hover:bg-[#1F1753]
         hover:text-white
         hover:border-[#1F1753]
+        ${sizeStyles[size] || sizeStyles.medium}
         ${className}
       `}
     >
