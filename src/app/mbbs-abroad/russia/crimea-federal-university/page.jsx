@@ -54,7 +54,7 @@ export default function crimeaUniversityPage() {
       <HorizondalDashed />
 
       {/* BREADCRUMB - hidden on mobile */}
-      <div className="hidden md:block px-4 pt-[60px]">
+      <div className="hidden md:block px-4 pt-15">
         <div className="max-w-330 mx-auto">
           <BreadCrumd />
         </div>
