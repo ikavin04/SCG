@@ -1,47 +1,51 @@
 "use client";
 
+import Image from "next/image";
 import CourseInfoCard from "@/components/CourseCard";
 import SearchBar from "@/components/SearchBar";
 import BreadCrumd from "@/components/BreadCrumd";
+import HorizondalDashed from "@/components/HorizondalDashed";
 
 export default function ParamedicalCoursesPage() {
   return (
-    <div className="bg-white">
+    <div className="pt-23">
+      <HorizondalDashed />
 
-      {/* ================= MAIN CONTAINER ================= */}
-      <div className="max-w-[1300px] mx-auto px-4 lg:px-0">
+      {/* ================= TOP SECTION ================= */}
+      <div className="pt-[40px] flex justify-center">
+        <div className="w-full max-w-[1300px]">
 
-        {/* ================= TOP SECTION ================= */}
-        <div className="pt-[140px]">
+          <div className="px-[12px] lg:px-0">
+            <SearchBar placeholder="Search your Paramedical Course" />
+          </div>
 
-          {/* SEARCH BAR */}
-          <SearchBar placeholder="Search your Paramedical Course" />
-
-          {/* 40px spacing */}
-          <div className="mt-[40px]">
+          {/* BreadCrumb — hidden on mobile */}
+          <div className="hidden md:block mt-[40px] px-[12px] lg:px-0">
             <BreadCrumd />
           </div>
 
-          {/* 32px spacing */}
-          <h1
-            className="
-              mt-[32px]
-              text-[20px]
-              md:text-[24px]
-              lg:text-[36px]
-              font-semibold
-              text-[#1F1753]
-              leading-[28px]
-              md:leading-[32px]
-              lg:leading-[44px]
-            "
-          >
-            Paramedical Courses
-          </h1>
-        </div>
+          {/* Heading — own div with 12px padding on mobile */}
+          <div className="px-[28px] lg:px-0">
+            <h1
+              className="
+                mt-[24px] md:mt-[32px]
+                mb-[20px] md:mb-[32px]
+                text-[20px] md:text-[24px] lg:text-[36px]
+                font-semibold
+                text-[#1F1753]
+                leading-[28px] md:leading-[32px] lg:leading-[44px]
+              "
+            >
+              Paramedical Courses
+            </h1>
+          </div>
 
-        {/* ================= COURSE CARDS ================= */}
-        <div className="pt-[60px] space-y-[40px] lg:space-y-[60px]">
+        </div>
+      </div>
+
+      {/* ================= COURSE CARDS ================= */}
+      <div className="pb-[40px] lg:pb-[120px] px-[12px] lg:px-0 flex justify-center">
+        <div className="w-full max-w-[1300px] flex flex-col gap-[12px] lg:gap-[60px]">
 
           <CourseInfoCard
             title="B.Sc. Operation Theatre and Anaesthesia Technology"
@@ -52,6 +56,7 @@ export default function ParamedicalCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.OTT Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -63,6 +68,7 @@ export default function ParamedicalCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.CPPT Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -74,6 +80,7 @@ export default function ParamedicalCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.CT Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -85,6 +92,7 @@ export default function ParamedicalCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.PA Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -96,6 +104,7 @@ export default function ParamedicalCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.RIT Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -107,6 +116,7 @@ export default function ParamedicalCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.OPTM Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -118,6 +128,7 @@ export default function ParamedicalCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.RT Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -129,73 +140,61 @@ export default function ParamedicalCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.DT Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
         </div>
+      </div>
 
-        {/* ================= TESTIMONIAL SECTION ================= */}
-        <section className="w-full flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
-          <div className="w-full max-w-[1300px]">
+      {/* ================= TESTIMONIAL SECTION ================= */}
+      <section className="w-full bg-white flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
+        <div className="w-full max-w-[1300px] px-[12px] lg:px-0">
 
-            <h2
-              className="
-                text-center
-                text-[20px]
-                md:text-[24px]
-                lg:text-[36px]
-                font-semibold
-                text-[#1F1753]
-                leading-[28px]
-                md:leading-[32px]
-                lg:leading-[40px]
-              "
-            >
-              Hear From Our Students
-            </h2>
+          <h2
+            className="
+              text-center
+              text-[20px] md:text-[24px] lg:text-[36px]
+              font-semibold
+              text-[#1F1753]
+              leading-[28px] md:leading-[32px] lg:leading-[40px]
+            "
+          >
+            Hear From Our Students
+          </h2>
 
-            <div
-              className="
-                mt-10 lg:mt-14
-                grid
-                grid-cols-1
-                sm:grid-cols-2
-                lg:grid-cols-3
-                gap-[24px] lg:gap-[32px]
-              "
-            >
-              {[1, 2, 3].map((num) => (
-                <div
-                  key={num}
-                  className="
-                    relative
-                    w-full
-                    h-[220px]
-                    sm:h-[240px]
-                    md:h-[260px]
-                    lg:h-[296px]
-                    rounded-[16px]
-                    overflow-hidden
-                  "
-                >
-                  <img
-                    src={`/students/video${num}.jpg`}
-                    alt={`Student ${num}`}
-                    className="w-full h-full object-cover"
-                  />
-
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="w-[60px] h-[60px] lg:w-[70px] lg:h-[70px] bg-white rounded-full flex items-center justify-center shadow-md">
-                      <div className="w-0 h-0 border-l-[14px] lg:border-l-[16px] border-l-[#1F1753] border-y-[9px] lg:border-y-[10px] border-y-transparent ml-1"></div>
-                    </div>
+          <div
+            className="
+              mt-10 lg:mt-14
+              grid
+              grid-cols-1 sm:grid-cols-2 lg:grid-cols-3
+              gap-[12px] lg:gap-[32px]
+            "
+          >
+            {[1, 2, 3].map((num) => (
+              <div
+                key={num}
+                className="relative mx-auto w-full max-w-[300px] sm:max-w-full rounded-[16px] overflow-hidden"
+                style={{ aspectRatio: "300 / 238.06" }}
+              >
+                <Image
+                  src={`/students/video${num}.jpg`}
+                  alt={`Student ${num}`}
+                  fill
+                  sizes="(max-width: 640px) 300px, (max-width: 1024px) 50vw, 33vw"
+                  className="object-cover"
+                />
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <div className="w-[60px] h-[60px] lg:w-[70px] lg:h-[70px] bg-white rounded-full flex items-center justify-center shadow-md">
+                    <div className="w-0 h-0 border-l-[14px] lg:border-l-[16px] border-l-[#1F1753] border-y-[9px] lg:border-y-[10px] border-y-transparent ml-1" />
                   </div>
                 </div>
-              ))}
-            </div>
-
+              </div>
+            ))}
           </div>
-        </section>
 
-      </div>
+        </div>
+      </section>
+
     </div>
   );
 }

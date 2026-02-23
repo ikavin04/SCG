@@ -2,8 +2,6 @@ import React from "react";
 import Image from "next/image";
 import Img from "@/assets/blog/blogImg.png";
 import Link from "next/link";
-import { GoArrowRight } from "react-icons/go";
-
 
 export default function Blog({
   source,
@@ -80,7 +78,7 @@ export default function Blog({
 
               <button className="inline-flex items-center gap-2 text-[14px]  text-[#1F1753] font-bold cursor-pointer">
                 Read More
-                <span className="text-lg"><GoArrowRight size={21} className="text-[#1F1753]"/></span>
+                <span className="text-lg">→</span>
               </button>
             </div>
           </article>

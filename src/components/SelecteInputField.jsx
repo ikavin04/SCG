@@ -58,7 +58,7 @@ function SelecteInputField({
           <span className="font-light text-[#49454F] text-[16px]">
             {value || placeholder}
           </span>
-          <IoIosArrowDown size={18} className="font-light text-black" />
+          <IoIosArrowDown size={18} className="font-light" />
         </div>
         {isOpen && (
           <div className="absolute z-10 flex flex-col w-70 md:w-103 h-fit  border-[#79747E] bg-white shadow-[0_4px_10px_rgba(0,0,0,0.25)] rounded">

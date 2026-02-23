@@ -7,17 +7,17 @@ export default function SecondaryButton({
   className = "",
 }) {
   const sizeStyles = {
-    tiny: "text-[14px] px-[20px] py-[6px] h-[32px]",
-    small: "text-[14px] px-[24px] py-[8px] h-[40px]",
-    medium: "text-[16px] px-[32px] py-[10px] h-[50px]",
-    large: "text-[18px] px-[36px] py-[12px] h-[60px]",
-    xlarge: "text-[20px] px-[40px] py-[14px] h-[70px]",
+    tiny:   "text-[12px] px-[10px] h-[40px] lg:text-[14px] lg:px-[20px] lg:h-[32px]",
+    small:  "text-[12px] px-[10px] h-[40px] lg:text-[14px] lg:px-[24px] lg:h-[40px]",
+    medium: "text-[12px] px-[10px] h-[40px] lg:text-[16px] lg:px-[32px] lg:h-[50px]",
+    large:  "text-[12px] px-[10px] h-[40px] lg:text-[18px] lg:px-[36px] lg:h-[60px]",
+    xlarge: "text-[12px] px-[10px] h-[40px] lg:text-[20px] lg:px-[40px] lg:h-[70px]",
   };
 
   return (
     <button
       onClick={onClick}
-      className={`                          
+      className={`
         flex
         items-center
         justify-center
@@ -34,6 +34,7 @@ export default function SecondaryButton({
         hover:bg-[#1F1753]
         hover:text-white
         hover:border-[#1F1753]
+        ${sizeStyles[size] ?? sizeStyles.medium}
         ${className}
       `}
     >

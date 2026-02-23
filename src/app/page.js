@@ -16,6 +16,7 @@ import Blogs from "@/components/Blogs";
 import WebinarEvents from "@/components/WebinarEvents";
 import YellowCTA from "@/components/YellowCTA";
 import TimeLine from "@/components/TimeLine";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   const [selectedService, setSelectedService] = useState("");
@@ -29,22 +30,18 @@ export default function Home() {
   ];
   return (
     <>
-      <Hero />
+      {/* <Navbar /> */}
+     <Hero />
       <HorizondalDashed />
       <Partners />
-      <HorizondalDashed />
-      <TimeLine />
       <Testimonialssection />
-      <HorizondalDashed />
-      <WebinarEvents />
-      <EventsCard />
-      <HorizondalDashed />
-      <ContactUS />
-      <HorizondalDashed />
-      <HorizondalDashed />
       <Faq />
-      <HorizondalDashed />
       <Blogs />
+      <WebinarEvents />
+      <YellowCTA />
+      <TimeLine />
+      <ContactUS />
+      
     </>
   );
 }
