@@ -15,6 +15,7 @@ import Faq from "@/components/Faq";
 import Blogs from "@/components/Blogs";
 import WebinarEvents from "@/components/WebinarEvents";
 import YellowCTA from "@/components/YellowCTA";
+import TimeLine from "@/components/TimeLine";
 
 export default function Home() {
   const [selectedService, setSelectedService] = useState("");
@@ -31,9 +32,11 @@ export default function Home() {
       <Hero />
       <HorizondalDashed />
       <Partners />
+      <HorizondalDashed />
+      <TimeLine />
       <Testimonialssection />
-       <HorizondalDashed />
-      <WebinarEvents/>
+      <HorizondalDashed />
+      <WebinarEvents />
       <EventsCard />
       <HorizondalDashed />
       <ContactUS />
