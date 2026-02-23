@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-const IndiaAbroadToggle = ({ size = "medium", defaultValue = "india" }) => {
+const IndiaAbroadToggle = ({ size = "medium", defaultValue = "india", onChange,value}) => {
   const [active, setActive] = useState(defaultValue);
 
   const sizeStyles = {
@@ -53,13 +53,13 @@ const IndiaAbroadToggle = ({ size = "medium", defaultValue = "india" }) => {
             transition-all
             duration-300
             ease-in-out
-            ${active === "abroad" ? "translate-x-full" : ""}
+            ${value === "abroad" ? "translate-x-full" : ""}
           `}
         />
 
         {/* India */}
         <button
-          onClick={() => setActive("india")}
+          onClick={() => onChange("india")}
           className={`
             flex-1
             z-10
@@ -67,7 +67,7 @@ const IndiaAbroadToggle = ({ size = "medium", defaultValue = "india" }) => {
             ${styles.text}
             transition-colors
             duration-300
-            ${active === "india" ? "text-white" : "text-gray-500"}
+            ${value === "india" ? "text-white" : "text-gray-500"}
           `}
         >
           India
@@ -75,7 +75,7 @@ const IndiaAbroadToggle = ({ size = "medium", defaultValue = "india" }) => {
 
         {/* Abroad */}
         <button
-          onClick={() => setActive("abroad")}
+          onClick={() => onChange("abroad")}
           className={`
             flex-1
             z-10
@@ -83,7 +83,7 @@ const IndiaAbroadToggle = ({ size = "medium", defaultValue = "india" }) => {
             ${styles.text}
             transition-colors
             duration-300
-            ${active === "abroad" ? "text-white" : "text-gray-500"}
+            ${value === "abroad" ? "text-white" : "text-gray-500"}
           `}
         >
           Abroad

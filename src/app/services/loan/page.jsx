@@ -64,6 +64,7 @@ export default function LoansHero() {
           {/* RIGHT IMAGE */}
           <div className="relative w-full h-[260px] lg:hidden">
             <Image
+            
               src="/service/loan-hero.png"
               alt="Loan Illustration"
               fill

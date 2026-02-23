@@ -24,6 +24,8 @@ const PartnerCard = ({
       "
     >
       <Image
+        width={100}
+        height={100}
         src={logo}
         alt={alt}
         className="object-contain md:w-24  md:h-16 w-15 h-8"

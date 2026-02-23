@@ -9,6 +9,7 @@ import leftTest from "@/assets/left-test.png";
 import Image from "next/image";
 import flags from "@/assets/flag.svg";
 import { poppins } from "@/app/font";
+import HeadingComponent from "./HeadingComponent";
 
 const testimonials = [
   {
@@ -44,6 +45,11 @@ function Testimonialssection() {
 
   return (
     <>
+    <div>
+      <HeadingComponent text="Wall of love" className="px-12.5 text-[20px]"/>
+      <p className="text-center text-[18px] md:text-[20px] md:text-[56px] md:w-[879px] mx-auto
+       text-[#1F1753] font-bold mt-[40px] mb-[24px] w-[314px] md:mt-[60px] md:mb-[80px]">We helped over 10,000 Students select right course & college</p>
+    </div>
       <div
         className={`relative bg-[#003D89] h-[252px] md:h-[968px] overflow-hidden `}
       >
@@ -113,11 +119,13 @@ function Testimonialssection() {
                   aria-label="Previous"
                   src={leftTest}
                   className="w-[14px] md:w-10"
+                  alt="loading..."
                 />
                 <Image
                   onClick={prev}
                   aria-label="Previous"
                   src={leftTest}
+                   alt="loading..."
                   className="w-[14px] md:w-10 rotate-180"
                 />
               </div>
