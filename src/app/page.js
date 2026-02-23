@@ -5,8 +5,18 @@ import InputField from "@/components/InputField";
 import BreadCrumd from "@/components/BreadCrumd";
 import SelecteInputField from "@/components/SelecteInputField";
 import { useState } from "react";
-import DashedLayout from "@/components/DashedLayout";
-import ExpertCounsellingCard from "@/components/ExpertCounsellingCard";
+import ContactUS from "@/components/ContactUs";
+import EventsCard from "@/components/EventsCard";
+import Hero from "@/components/Hero";
+import HorizondalDashed from "@/components/HorizondalDashed";
+import Partners from "@/components/Partners";
+import Testimonialssection from "@/components/Testimonialssection";
+import Faq from "@/components/Faq";
+import Blogs from "@/components/Blogs";
+import WebinarEvents from "@/components/WebinarEvents";
+import YellowCTA from "@/components/YellowCTA";
+import TimeLine from "@/components/TimeLine";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   const [selectedService, setSelectedService] = useState("");
@@ -21,22 +31,17 @@ export default function Home() {
   return (
     <>
       {/* <Navbar /> */}
-      <BreadCrumd />
-      <DashedLayout>
-        <div className="h-[200vh]">dddd</div>
-        <InputField
-          label="Name"
-          placeholder="Enter your name"
-          id="Name"
-          required
-        />
-        <SelecteInputField
-          value={selectedService}
-          onChange={(val) => setSelectedService(val)}
-          options={Data}
-        />
-        <ExpertCounsellingCard />
-      </DashedLayout>
+     <Hero />
+      <HorizondalDashed />
+      <Partners />
+      <Testimonialssection />
+      <Faq />
+      <Blogs />
+      <WebinarEvents />
+      <YellowCTA />
+      <TimeLine />
+      <ContactUS />
+      
     </>
   );
 }

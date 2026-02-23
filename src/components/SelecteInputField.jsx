@@ -41,17 +41,17 @@ function SelecteInputField({
 
   return (
     <>
-      <div className="w-full relative mt-5" ref={wrapperRef}>
+      <div className=" relative mt-5" ref={wrapperRef}>
         {label && (
           <label
             htmlFor={id}
-            className={`${poppins.className} text-[13px] border-[#79747E] absolute -top-2.5 left-3 px-0.5  bg-white`}
+            className={`${poppins.className} text-[13px] border-[#79747E] text-[#49454F] absolute -top-2.5 left-3 px-0.5  bg-white`}
           >
             {label}
           </label>
         )}
         <div
-          className={`border ${poppins.className} w-full md:w-103 h-14 border-[#79747E] flex justify-between items-center rounded px-3 `}
+          className={`border ${poppins.className} w-70 h-10 md:w-103 md:h-14 border-[#79747E] flex justify-between items-center rounded px-3 `}
           {...props}
           onClick={() => setIsOpen(!isOpen)}
         >
@@ -61,11 +61,11 @@ function SelecteInputField({
           <IoIosArrowDown size={18} className="font-light" />
         </div>
         {isOpen && (
-          <div className="absolute z-10 flex flex-col w-full md:w-103 h-fit  border-[#79747E] bg-white shadow-[0_4px_10px_rgba(0,0,0,0.25)] rounded">
+          <div className="absolute z-10 flex flex-col w-70 md:w-103 h-fit  border-[#79747E] bg-white shadow-[0_4px_10px_rgba(0,0,0,0.25)] rounded">
             {options?.map((value, index) => (
               <span
                 key={index}
-                className={`py-2 p-1.5 hover:bg-[#EDEDED]  transition-all ${poppins.className}`}
+                className={`py-2 p-1.5 hover:bg-[#EDEDED] text-[#49454F]  transition-all ${poppins.className}`}
                 onClick={() => {
                   if (onChange) onChange(value);
                   setIsOpen(false);

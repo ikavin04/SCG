@@ -38,7 +38,7 @@ export default function ExpertCounsellingCard({
         </p>
 
         <div className="mt-[24px]">
-          <PrimaryButton text={buttonText} size="medium" />
+          <PrimaryButton text={buttonText} className="w-[220px] h-[60px]" />
         </div>
 
       </div>

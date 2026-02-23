@@ -99,7 +99,7 @@ export default function CourseInfoCard({
             <span className="hidden md:block">
               <SecondaryButton
                 text={buttonText}
-                size="medium"
+                className="md:w-[270px] h-[60px]"
               />
             </span>
           </div>

@@ -18,10 +18,12 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${spaceGrotesk.variable} ${poppins.variable} ${sueEllenFrancisco.variable}`}
     >
-      <body className={`${spaceGrotesk.className}`}>
+      <body className={`${spaceGrotesk.className} relative`}>
         <ReducProvider>
-          <div className="z-0  min-h-full border-x border-transparent">
-            <VeritcalDashed />
+          {/* Dashed Lines at body level */}
+          <VeritcalDashed />
+
+          <div className="relative z-10 border-x border-transparent">
             <Navbar />
             {children}
             <Footer />

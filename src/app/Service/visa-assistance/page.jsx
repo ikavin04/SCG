@@ -10,11 +10,15 @@ export default function VisaAssistancePage() {
       {/* ================= HERO SECTION ================= */}
       <section className="w-full bg-white flex flex-col items-center pt-[150px] pb-10 lg:pb-16 px-[12px] lg:px-4">
 
-        {/* BREADCRUMB — hidden on mobile */}
+        {/* BREADCRUMB — hidden on mobile, visible on desktop */}
         <div className="hidden lg:block w-full max-w-325 mb-[60px]">
           <BreadCrumd />
         </div>
 
+        {/* HERO CARD
+            Mobile:  319×auto, stacks vertically
+            Desktop: full width up to max-w-325, side-by-side
+        */}
         <div className="
           w-full max-w-[319px]
           lg:max-w-325
@@ -37,6 +41,7 @@ export default function VisaAssistancePage() {
               the complexities of visas and immigration requirements.
             </p>
 
+            {/* Button — full width on mobile, auto on desktop */}
             <div className="mt-[16px] lg:mt-[32px] w-full lg:w-auto">
               <SecondaryButton
                 text="Get Visa Services"
@@ -45,7 +50,7 @@ export default function VisaAssistancePage() {
               />
             </div>
 
-            {/* IMAGE — mobile only */}
+            {/* IMAGE — mobile only, below button */}
             <div className="relative w-full h-[220px] mt-[20px] lg:hidden">
               <Image
                 src="/service/visa-hero.png"
@@ -73,12 +78,17 @@ export default function VisaAssistancePage() {
 
       {/* ================= HOW IT WORKS ================= */}
       <section className="w-full bg-white pt-[40px] lg:pt-[80px] pb-[60px] lg:pb-[120px]">
-        <div className="max-w-325 mx-auto px-[28px] lg:px-[80px]">
+
+        {/* Heading */}
+        <div className="max-w-325 mx-auto pl-[40px] pr-[12px] lg:px-[80px]">
           <h2 className="font-space text-[20px] lg:text-[24px] font-semibold text-[#1F1753]">
             How it Works?
           </h2>
+        </div>
 
-          <div className="mt-[20px] lg:mt-[40px] flex flex-col gap-[12px] lg:gap-[16px]">
+        {/* Content */}
+        <div className="max-w-325 mx-auto mt-[20px] lg:mt-[40px] pl-[40px] pr-[12px] lg:px-[80px]">
+          <div className="flex flex-col gap-[12px] lg:gap-[16px]">
             {[
               "Student Document Checklist",
               "Verification of Student Documents",
@@ -91,19 +101,22 @@ export default function VisaAssistancePage() {
             ))}
           </div>
         </div>
+
       </section>
 
       {/* ================= STUDENT VISA SERVICES ================= */}
-      <section className="w-full bg-white flex justify-center pb-[60px] lg:pb-[120px]">
-        <div className="w-full max-w-325 px-[12px] lg:px-4">
-        <div className="w-full max-w-325 px-[20px] lg:px-4">
+      <section className="w-full bg-white pb-[60px] lg:pb-[120px]">
+
+        {/* Heading — same spacing as How it Works */}
+        <div className="max-w-325 mx-auto pl-[40px] pr-[12px] lg:px-[80px]">
           <h2 className="font-space text-[20px] lg:text-[24px] font-semibold text-[#1F1753]">
             Student Visa Services
           </h2>
         </div>
-          
 
-          <div className="mt-[20px] lg:mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[12px] lg:gap-[24px] place-items-center lg:place-items-start">
+        {/* Cards — centered on mobile, grid on desktop */}
+        <div className="max-w-325 mx-auto mt-[20px] lg:mt-10 px-[12px] lg:px-[80px]">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[12px] lg:gap-[24px] place-items-center lg:place-items-start">
             {[
               {
                 title: "Student Visa Application",
@@ -152,14 +165,18 @@ export default function VisaAssistancePage() {
       </section>
 
       {/* ================= TYPES OF VISA ASSISTANCE ================= */}
-      <section className="w-full bg-white flex justify-center pb-[60px] lg:pb-[120px]">
-        <div className="w-full max-w-325 px-[28px] lg:px-4">
+      <section className="w-full bg-white pb-[60px] lg:pb-[120px]">
 
+        {/* Heading — same spacing as How it Works */}
+        <div className="max-w-325 mx-auto pl-[40px] pr-[12px] lg:px-[80px]">
           <h2 className="font-space text-[20px] lg:text-[24px] font-semibold text-[#1F1753]">
             Types of Visa Assistance
           </h2>
+        </div>
 
-          <div className="mt-[20px] lg:mt-[40px] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[20px] lg:gap-[30px] place-items-center lg:place-items-start">
+        {/* Cards — centered on mobile, grid on desktop */}
+        <div className="max-w-325 mx-auto mt-[20px] lg:mt-[40px] px-[12px] lg:px-[80px]">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[20px] lg:gap-[30px] place-items-center lg:place-items-start">
             {[
               {
                 src: "/service/visitor-visa.png",
@@ -180,14 +197,16 @@ export default function VisaAssistancePage() {
                 body: "A graduation ceremony is a memorable event for all students. Do you want your parents or siblings to be near you when you graduate from Canada? Our firm can help you apply for this visa on behalf of your parents/siblings.",
               },
             ].map((card, i) => (
-              <div key={i} className="flex flex-col gap-[12px]">
+              <div key={i} className="flex flex-col gap-[12px] w-full max-w-[300px] lg:max-w-full">
+                {/* Image — 300×238.06px ratio */}
                 <div
-                  className="relative w-full max-w-[300px] lg:max-w-full mx-auto lg:mx-0 rounded-[12px] overflow-hidden flex-shrink-0"
+                  className="relative w-full rounded-[12px] overflow-hidden"
                   style={{ aspectRatio: "300 / 238.06" }}
                 >
                   <Image src={card.src} alt={card.alt} fill className="object-cover" />
                 </div>
-                <div className="w-full max-w-[300px] lg:max-w-full mx-auto lg:mx-0">
+                {/* Content */}
+                <div>
                   <h3 className="font-space text-[20px] font-semibold text-[#1F1753]">
                     {card.title}
                   </h3>

@@ -12,21 +12,21 @@ function Hero() {
   return (
     <div className="pt-23">
       <HorizondalDashed />
-      <section className="w-full pt-28 md:pt-36 pb-16 max-w-[1440px] 2xl:mx-auto md:px-10 px-2.75">
+      <section className="w-full py-6 md:pt-25 md:pb-16 max-w-360 2xl:mx-auto md:px-10 px-2.75">
         <div
-          className={`grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-12 mx-4 md:mx-20`}
+          className={`grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 mx-4 md:mx-20`}
         >
-          <div className="flex flex-col md:gap-5 gap-2.5">
+          <div className="flex flex-col md:gap-5 ">
             <div className="relative w-fit">
               {/* Background Circle */}
               <Image
                 src={criclrImg}
                 alt="design"
-                className="absolute top-1 -left-4 -z-10 w-66 hidden md:block "
+                className="absolute md:top-1 md:-left-4 -z-10 md:w-66 w-36.25 -left-2.5 -top-1"
               />
 
               {/* Heading */}
-              <h1 className="text-[34px] leading-10 md:text-[65px] font-medium text-[#1F1753] md:leading-21 max-w-2xl relative z-10">
+              <h1 className="text-[34px] leading-10 md:text-[65px] font-medium text-black md:text-[#1F1753] md:leading-21 max-w-2xl relative z-10">
                 Guiding your Best College choices in India &{" "}
                 <span className="inline-flex items-center ">
                   Abr
@@ -40,21 +40,21 @@ function Hero() {
               </h1>
             </div>
 
-            <p className="text-[14px] md:text-[22px] text-[#1F1753] max-w-lg leading-5 md:leading-10 font-light">
+            <p className="text-[14px] mt-3 md:mt-0 md:text-[22px] text-[#1F1753] max-w-lg leading-5 md:leading-10 font-light">
               We help you choose right course, admissions in Top Indian
               Colleges, pursue medicine in Leading Global Universities
             </p>
-            <div className={`${poppins.className} mt-2 `}>
+            <div className={`${poppins.className} mt-6 md:mt-2 `}>
               <div className="flex gap-6 md:gap-12 items-center h-fit">
-                <PrimaryButton className={`${poppins.className}`} />
+                <PrimaryButton className={`${poppins.className} w-48 h-12.5 md:w-55 md:h-15 text-[14px] font-semibold`} />
                 <Image
                   src={arrow}
                   alt="loading...."
-                  className="object-contain w-9.75 md:w-28 mt-6"
+                  className="object-contain  w-16 md:w-28 mt-6"
                 />
               </div>
               <div className={` flex justify-between md:justify-end md:pr-22`}>
-                <p className="md:hidden text-[16px] text-[#1F1753] flex items-center mt-3.5 gap-1 font-semibold">
+                <p className="md:hidden text-[16px] text-[#1F1753] flex items-center mt-4 gap-1 font-semibold">
                   <MdOutlineLocalPhone className="text-[#1F1753]" size={22} />
                   +91 8220542614
                 </p>

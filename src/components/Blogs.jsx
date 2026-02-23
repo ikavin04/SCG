@@ -33,8 +33,8 @@ function Blogs() {
   ];
   return (
     <>
-      <section className="w-full pt-8 md:pt-18 pb-32 max-w-360 2xl:mx-auto md:px-10 px-2.75">
-        <div className="md:pb-10 pb-4">
+      <section className="w-full py-10 md:pt-30 md:pb-32 max-w-360 2xl:mx-auto md:px-10 px-2.75">
+        <div className="md:pb-25 pb-10">
           <HeadingComponent text="BLOGS" />
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8  mx-4 md:mx-20">

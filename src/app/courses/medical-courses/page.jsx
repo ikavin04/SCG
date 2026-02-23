@@ -130,20 +130,70 @@ export default function MedicalCoursesPage() {
           <h2
             className="
               text-center
-              text-[20px] md:text-[24px] lg:text-[36px]
-              font-semibold text-[#1F1753]
-              leading-[28px] md:leading-[32px] lg:leading-[40px]
+              text-[20px]
+              md:text-[24px]
+              lg:text-[36px]
+              font-semibold
+              text-[#1F1753]
+              leading-[28px]
+              md:leading-[32px]
+=======
+              text-center 
+              text-[20px] 
+              md:text-[24px] 
+              lg:text-[36px] 
+              font-semibold 
+              text-[#1F1753] 
+              leading-[28px] 
+              md:leading-[32px] 
+>>>>>>> cd77400a35ce9c2bec2dde65e618317bbc334bf6
+              lg:leading-[40px]
             "
           >
             Hear From Our Students
           </h2>
 
-          <div className="mt-10 lg:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[12px] lg:gap-[32px]">
+          <div
+            className="
+<<<<<<< HEAD
+              mt-10 lg:mt-14
+              grid
+              grid-cols-1
+              sm:grid-cols-2
+              lg:grid-cols-3
+=======
+              mt-10 lg:mt-14 
+              grid 
+              grid-cols-1 
+              sm:grid-cols-2 
+              lg:grid-cols-3 
+>>>>>>> cd77400a35ce9c2bec2dde65e618317bbc334bf6
+              gap-[24px] lg:gap-[32px]
+            "
+          >
             {[1, 2, 3].map((num) => (
               <div
                 key={num}
-                className="relative mx-auto w-full max-w-[300px] sm:max-w-full rounded-[16px] overflow-hidden"
-                style={{ aspectRatio: "300 / 238.06" }}
+                className="
+<<<<<<< HEAD
+                  relative
+                  w-full
+                  h-[220px]
+                  sm:h-[240px]
+                  md:h-[260px]
+                  lg:h-[296px]
+                  rounded-[16px]
+=======
+                  relative 
+                  w-full 
+                  h-[220px] 
+                  sm:h-[240px] 
+                  md:h-[260px] 
+                  lg:h-[296px] 
+                  rounded-[16px] 
+>>>>>>> cd77400a35ce9c2bec2dde65e618317bbc334bf6
+                  overflow-hidden
+                "
               >
                 <Image
                   src={`/students/video${num}.jpg`}

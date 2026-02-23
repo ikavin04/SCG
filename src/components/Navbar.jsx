@@ -45,14 +45,18 @@ const navItems = [
           name: "Russia",
           title: "Study MBBS in Russia",
           items: [
+            "N.P. Ogarev Mordovia State University",
+            "Izhevsk State Medical Academy",
             "Kazan Federal University",
             "Crimea Federal University",
-            "Bashkir State Medical University",
+            "OMSK State Medical University",
           ],
           route: [
+            "/mbbs-abroad/russia/np-ogare-mordovia-state-university",
+            "/mbbs-abroad/russia/izhevsk-state-medical-academy",
             "/mbbs-abroad/russia/kazan-federal-university",
             "/mbbs-abroad/russia/crimea-federal-university",
-            "/mbbs-abroad/russia/bashkir-state-medical-university",
+            "/mbbs-abroad/russia/omsk-state-medical-university",
           ],
         },
         {
@@ -67,39 +71,39 @@ const navItems = [
         {
           name: "Kyrgyzstan",
           title: "Study MBBS in Kyrgyzstan",
-          items: [
-            "Osh State University",
-            "KRSU",
-            "International School of Medicine",
-          ],
+          items: ["Kyrgyz- Uzbek International medical University"],
           route: [
-            "/mbbs-abroad/kyrgyzstan/osh-state-university",
-            "/mbbs-abroad/kyrgyzstan/ksru",
-            "/mbbs-abroad/kyrgyzstan/international-school-of-medicine",
+            "/mbbs-abroad/kyrgyzstan/kyrgyz-uzbek-international-medical-university",
           ],
         },
         {
           name: "Uzbekistan",
           title: "Study MBBS in Uzbekistan",
           items: [
+            "Fergana Medical Institute of Public Health",
             "Tashkent Medical Academy",
-            "Samarkand State Medical University",
           ],
           route: [
+            "/mbbs-abroad/uzbekistan/fergana-medical-institute-of-public-health",
             "/mbbs-abroad/uzbekistan/tashkent-medical-academy",
-            "/mbbs-abroad/uzbekistan/samarkand-state-medical-university",
           ],
         },
         {
           name: "Vietnam",
           title: "Study MBBS in Vietnam",
           items: [
-            "Hanoi Medical University",
-            "Hue University of Medicine and Pharmacy",
+            "Dai Nam University",
+            "Pham Ngoc Thach University of Medicine",
+            "Can Tho University of Medicine and Pharmacy",
+            "Buon Ma Thuot Medical University",
+            "The University of Danang",
           ],
           route: [
-            "/mbbs-abroad/vietnam/hanoi-medical-university",
-            "/mbbs-abroad/vietnam/hue-universit-of-medicine-anda-parmacy",
+            "/mbbs-abroad/vietnam/dai-nam-university",
+            "/mbbs-abroad/vietnam/pham-ngoc-thach-university-of-medicine",
+            "/mbbs-abroad/vietnam/can-tho-university-of-medicine-and-pharmacy",
+            "/mbbs-abroad/vietnam/buon-ma-thuo-medical-university",
+            "/mbbs-abroad/vietnam/the-university-of-danang",
           ],
         },
       ],
@@ -164,7 +168,7 @@ function MegaMenu({ categories }) {
                 active.name === cat.name
                   ? "bg-[#1F1753] text-white"
                   : "text-[#1F1753] hover:bg-[#ebebf7]"
-              } mt-[10px]`}
+              } mt-2.5`}
           >
             <span>{cat.name}</span>
             <span className="text-base leading-none ml-4">
@@ -223,7 +227,7 @@ function MobileDrawerContent({ onClose }) {
         return (
           <div key={item.label} className=" py-5">
             {/* Section header — bold, colored like Figma */}
-            <p className="text-[20px] font-bold text-[#1F1753] mb-[11px]">
+            <p className="text-[20px] font-bold text-[#1F1753] mb-2.75">
               {item.label}
             </p>
 
@@ -291,19 +295,19 @@ function MobileDrawer({ open, onClose }) {
       {/* Backdrop */}
       <div
         onClick={onClose}
-        className={`fixed inset-0 bg-black/40 z-[59] md:hidden transition-opacity duration-300
+        className={`fixed inset-0 bg-black/40 z-59 md:hidden transition-opacity duration-300
           ${open ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"}`}
       />
 
       {/* Drawer panel — partial width from right */}
       <div
-        className={`fixed top-0 right-0 h-full w-[85%] pl-[25px] max-w-sm bg-white z-[60] overflow-y-scroll
+        className={`fixed top-0 right-0 h-full w-[85%] pl-6.25 max-w-sm bg-white z-60 overflow-y-scroll
           transform transition-transform duration-300 ease-in-out md:hidden
           ${open ? "translate-x-0" : "translate-x-full"}`}
       >
         <button
           onClick={onClose}
-          className="p-2 mt-[20px]  rounded-full bg-[#F2F2F2] transition-colors"
+          className="p-2 mt-5  rounded-full bg-[#F2F2F2] transition-colors"
           aria-label="Close menu"
         >
           <HiX size={24} className="text-[#1F1753]" />
@@ -356,7 +360,7 @@ export default function Navbar() {
       <nav
         ref={navRef}
         className="flex items-center justify-between gap-6 px-6 h-23 shadow-[0_2px_12px_rgba(0,0,0,0.08)]
-          left-0 right-0 fixed z-50 mx-[16.3px] md:mx-[80.9px] rounded-3xl border-gray-200 border-[1.7px] backdrop-blur-lg"
+          left-0 right-0 fixed z-50 mx-[16.3px] md:mx-[80.9px] rounded-3xl border-gray-200 border-[1.7px] backdrop-blur-xl"
       >
         {/* Logo */}
         <Link href="/" className="flex items-center shrink-0">
@@ -399,7 +403,7 @@ export default function Navbar() {
         {/* Desktop phone */}
         <Link
           href="tel:+918220542614"
-          className="hidden md:flex items-center gap-1 text-[20px] font-semibold text-[#1F1753] flex-shrink-0 whitespace-nowrap"
+          className="hidden md:flex items-center gap-1 text-[20px] font-semibold text-[#1F1753] shrink-0 whitespace-nowrap"
         >
           <MdOutlineLocalPhone size={28} />
           +91 8220542614
