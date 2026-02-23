@@ -2,7 +2,8 @@ import React from "react";
 
 function DashedLayout({ children }) {
   return (
-    <div className="border-t-2 border-dashed  border-black/30 px-25">
+    <div className=" border-t border-transparent
+              [border-image:repeating-linear-gradient(to_right,gray_0_5px,transparent_2px_10px)_1] md:px-10 px-2.75">
       {children}
     </div>
   );

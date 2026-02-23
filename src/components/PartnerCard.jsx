@@ -1,24 +1,35 @@
-import React from "react";
+import Image from "next/image";
 
-const PartnerCard = ({ logo, alt = "Partner Logo" }) => {
+const PartnerCard = ({
+  logo,
+  alt = "Partner Logo",
+}) => {
   return (
     <div
       className="
-        w-55
-        h-20
+        md:w-55
+        w-25
+        h-10
+        md:h-20
         bg-[#FAFAFA]
-        border
-        border-[#D9D9D9]
-        rounded-[5px]
+        md:border 
+        border-gray-300
+        rounded
         flex
         items-center
         justify-center
-        hover:shadow-md
+        mx-auto
         transition
         duration-200
       "
     >
-      <img src={logo} alt={alt} className="max-h-15 object-contain" />
+      <Image
+        width={100}
+        height={100}
+        src={logo}
+        alt={alt}
+        className="object-contain md:w-24  md:h-16 w-15 h-8"
+      />
     </div>
   );
 };

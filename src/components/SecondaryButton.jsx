@@ -1,54 +1,43 @@
 "use client";
 
-const SecondaryButton = ({
-  text = "Let's discuss",
-  size = "small",
+export default function SecondaryButton({
+  text = "Button Text",
+  size = "medium", // tiny | small | medium | large | xlarge
   onClick,
-}) => {
+  className = "",
+}) {
   const sizeStyles = {
-    small: {
-      width: "w-[120px]",
-
-      text: "text-[14px]",
-    },
-    medium: {
-      width: "w-[150px]",
-      text: "text-[16px]",
-    },
-    large: {
-      width: "w-[200px]",
-      text: "text-[18px]",
-    },
+    tiny: "text-[14px] px-[20px] py-[6px] h-[32px]",
+    small: "text-[14px] px-[24px] py-[8px] h-[40px]",
+    medium: "text-[16px] px-[32px] py-[10px] h-[50px]",
+    large: "text-[18px] px-[36px] py-[12px] h-[60px]",
+    xlarge: "text-[20px] px-[40px] py-[14px] h-[70px]",
   };
-
-  const styles = sizeStyles[size];
 
   return (
     <button
       onClick={onClick}
-      className={`
-        ${styles.width}
-        h-10
-        rounded-[5px]
+      className={`                          
         flex
         items-center
         justify-center
-        ${styles.text}
-        font-medium
+        rounded-[5px]
         bg-white
         text-[#7899CF]
         border-2
         border-[#7899CF]
-        transition-all
-        duration-200
+        font-poppins
+        font-bold
+        leading-normal
+        transition-colors
+        duration-300
         hover:bg-[#1F1753]
         hover:text-white
         hover:border-[#1F1753]
+        ${className}
       `}
     >
       {text}
     </button>
   );
-};
-
-export default SecondaryButton;
+}
