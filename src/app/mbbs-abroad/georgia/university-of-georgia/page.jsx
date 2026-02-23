@@ -7,7 +7,7 @@ import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
 import seuImg from "@/assets/university/georgia/univer-of-geogria.png";
 
-const whyFirstLine = "The University of Georgia is a private university located in Tbilisi, Georgia, established in 2004. It offers a wide range of programs, including a 6-year Medicine (MD/MBBS equivalent) program recognized internationally.";
+const whyFirstLine = "The University of Georgia is a private institution located in Tbilisi, established in 2004. It offers a wide range of programs, including a 6-year Medicine (MD/MBBS equivalent) program. Recognition subject to NMC and WDOMS listing.";
 
 const whyPoints = [
     "High-quality medical education following international standards.",
@@ -108,12 +108,12 @@ export default function UniversityOfGeorgiaPage() {
                         {/* COURSE DETAILS */}
                         <div className="mt-7.5 space-y-6">
                             {[
-                                { title: "Course Duration", text: "5 years of academic studies +1 year clinical internship." },
-                                { title: "Medium of Instruction", text: "Entirely English. No classes in Georgian required for the MBBS program." },
-                                { title: "Intake", text: "September intake is the main one, and some sources also list a February/March intake." },
-                                { title: "NEET Requirement", text: "YES, NEET qualification is required to be eligible for MBBS admission at University of Georgia." },
-                                { title: "Hostel & Facilities", text: "Furnished, separate by gender, modern amenities." },
-                                { title: "Food", text: "Indian & international meal options available." },
+                                { title: "Course Duration", text: "5 years of academic study + 1 year of clinical internship." },
+                                { title: "Medium of Instruction", text: "Entirely in English. No Georgian language classes are required for the MBBS program." },
+                                { title: "Intake", text: "September intake is the primary intake. February/March intake subject to university confirmation." },
+                                { title: "NEET Requirement", text: "Indian students must qualify for NEET to be eligible for MBBS admission at the University of Georgia." },
+                                { title: "Hostel & Facilities", text: "On-campus hostel accommodation is available, furnished, separated by gender, and equipped with modern amenities." },
+                                { title: "Food", text: "Indian and international meal options are available." },
                             ].map((item, index) => (
                                 <div key={index}>
                                     <h3 className="text-[16px] md:text-[20px] lg:text-[22px] font-semibold text-black leading-6 md:leading-7">

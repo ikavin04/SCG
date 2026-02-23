@@ -6,8 +6,9 @@ import ExpertCounsellingCard from "@/components/ExpertCounsellingCard";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
 import seuImg from "@/assets/university/georgia/SEU University - Desktop (2).png";
+import seuLogo from "@/assets/university/georgia/SEU svg 2.png";
 
-const whyFirstLine = "Georgian National University SEU is a private university in Tbilisi, Georgia, established in 2001. It offers a wide range of programs, including MBBS (Medical Doctor), business, law, social sciences, and more. SEU has developed into a recognized institution with international accreditations and a significant international student community.";
+const whyFirstLine = "Georgian National University SEU is a private university in Tbilisi, Georgia, established in 2001. It offers a wide range of programs, including Medicine (MD equivalent to MBBS in India), business, law, social sciences, and more. SEU is recognized by the relevant Georgian education authority and is listed in the World Directory of Medical Schools (WDOMS), with a significant international student community.";
 
 const whyPoints = [
     "Internationally accredited MBBS program recognized by NMC & WHO.",
@@ -75,6 +76,16 @@ export default function SEUUniversityPage() {
                                 className="object-cover"
                                 priority
                             />
+                            {/* SEU Logo overlay — top-left */}
+                            <div className="absolute -top-4 left-0 w-[100px] md:w-[155px] lg:w-[170px]">
+                                <Image
+                                    src={seuLogo}
+                                    alt="SEU Logo"
+                                    width={170}
+                                    height={90}
+                                    className="object-contain"
+                                />
+                            </div>
                         </div>
 
                         {/* MAIN TITLE */}
@@ -108,12 +119,12 @@ export default function SEUUniversityPage() {
                         {/* COURSE DETAILS */}
                         <div className="mt-7.5 space-y-6">
                             {[
-                                { title: "Course Duration", text: "5 years of academic studies +1 year clinical internship." },
-                                { title: "Medium of Instruction", text: "Entirely English. No classes in Georgian required for the MBBS program." },
-                                { title: "Intake", text: "September intake is the main one, and some sources also list a February/March intake." },
-                                { title: "NEET Requirement", text: "YES, NEET qualification is required to be eligible for MBBS admission at SEU." },
-                                { title: "Hostel & Facilities", text: "Furnished, separate by gender, modern amenities." },
-                                { title: "Food", text: "Indian & international meal options available." },
+                                { title: "Course Duration", text: "5 years of academic study + 1 year of clinical internship." },
+                                { title: "Medium of Instruction", text: "Entirely in English. No Georgian language classes are required for the MBBS program." },
+                                { title: "Intake", text: "September intake is the primary intake. February/March intake subject to university confirmation." },
+                                { title: "NEET Requirement", text: "Indian students must qualify for NEET to be eligible for MBBS admission at SEU." },
+                                { title: "Hostel & Facilities", text: "On-campus hostel accommodation is available, furnished, separated by gender, and equipped with modern amenities." },
+                                { title: "Food", text: "Indian and international meal options are available." },
                             ].map((item, index) => (
                                 <div key={index}>
                                     <h3 className="text-[16px] md:text-[20px] lg:text-[22px] font-semibold text-black leading-6 md:leading-7">
