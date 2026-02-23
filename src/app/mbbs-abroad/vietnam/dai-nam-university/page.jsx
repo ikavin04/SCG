@@ -3,7 +3,10 @@
 import Image from "next/image";
 import { useEffect, useRef } from "react";
 import ExpertCounsellingCard from "@/components/ExpertCounsellingCard";
-import seuImg from "@/assets/university/mordovia.png";
+import seuImg from "@/assets/university/Vietnam/Dai Nam University.png";
+import HorizondalDashed from "@/components/HorizondalDashed";
+import BreadCrumd from "@/components/BreadCrumd";
+import YellowCTA from "@/components/YellowCTA";
 
 const whyFirstLine = "DNU delivers NMC-compliant MBBS with Indian faculty, global accreditation for exams like NEXT/USMLE/PLAB, and clinical practice at top Hanoi hospitals. Affordable fees, 100% English curriculum, and rapid growth (208 Indian students in first batch) make it ideal for quality education in Asia.";
 
@@ -40,11 +43,19 @@ export default function daiUniversityPage() {
   }, []);
 
   return (
-    <div className="bg-white min-h-screen">
+    <div className="min-h-screen pt-23">
+      <HorizondalDashed />
+
+      {/* BREADCRUMB - hidden on mobile */}
+      <div className="hidden md:block px-4 pt-[60px]">
+        <div className="max-w-330 mx-auto">
+          <BreadCrumd />
+        </div>
+      </div>
 
       {/* ================= MAIN CONTENT ================= */}
       <div className="px-4">
-        <div className="max-w-330 mx-auto pt-25 md:pt-35 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-10">
+        <div className="max-w-330 mx-auto pt-25 md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-10">
 
           {/* ================= LEFT SECTION ================= */}
           <div className="px-3 md:px-0" ref={leftColRef}>
@@ -78,30 +89,12 @@ export default function daiUniversityPage() {
             {/* COURSE DETAILS */}
             <div className="mt-7.5 space-y-6">
               {[
-                {
-                  title: "Course Duration",
-                  text: "6 years: 2 years basic theory, 4 years clinical practice including 1-year internship."
-                },
-                {
-                  title: "Medium of Instruction",
-                  text: "100% English, with Vietnamese for local integration."
-                },
-                {
-                  title: "Intake",
-                  text: "September (main intake for international MBBS)."
-                },
-                {
-                  title: "NEET Requirement",
-                  text: "NEET qualification required for Indian students."
-                },
-                {
-                  title: "Hostel & Facilities",
-                  text: "Separate safe hostels for boys/girls with AC rooms, Wi-Fi, laundry, study areas, 24/7 security. Comfortable for Indians, near campus."
-                },
-                {
-                  title: "Food",
-                  text: "Daily hygienic Indian meals (veg/non-veg) by Indian chefs in hostel kitchens."
-                }
+                { title: "Course Duration", text: "6 years: 2 years basic theory, 4 years clinical practice including 1-year internship." },
+                { title: "Medium of Instruction", text: "100% English, with Vietnamese for local integration." },
+                { title: "Intake", text: "September (main intake for international MBBS)." },
+                { title: "NEET Requirement", text: "NEET qualification required for Indian students." },
+                { title: "Hostel & Facilities", text: "Separate safe hostels for boys/girls with AC rooms, Wi-Fi, laundry, study areas, 24/7 security. Comfortable for Indians, near campus." },
+                { title: "Food", text: "Daily hygienic Indian meals (veg/non-veg) by Indian chefs in hostel kitchens." },
               ].map((item, index) => (
                 <div key={index}>
                   <h3 className="text-[16px] md:text-[20px] lg:text-[22px] font-semibold text-black leading-6 md:leading-7">
@@ -129,57 +122,19 @@ export default function daiUniversityPage() {
 
         </div>
       </div>
-                 
+
       {/* ================= TESTIMONIAL SECTION ================= */}
       <section className="w-full flex justify-center pt-15 lg:pt-22.5 pb-20 lg:pb-30">
         <div className="w-full max-w-325 px-4">
 
-          <h2
-            className="
-              text-center
-              text-[20px]
-              md:text-[24px]
-              lg:text-[36px]
-              font-semibold
-              text-[#1F1753]
-              leading-7
-              md:leading-8
-              lg:leading-10
-            "
-          >
+          <h2 className="text-center text-[20px] md:text-[24px] lg:text-[36px] font-semibold text-[#1F1753] leading-7 md:leading-8 lg:leading-10">
             Hear From Our Students
           </h2>
 
-          <div
-            className="
-              mt-10 lg:mt-14
-              grid
-              grid-cols-1
-              sm:grid-cols-2
-              lg:grid-cols-3
-              gap-6 lg:gap-8
-              place-items-center
-              sm:place-items-stretch
-            "
-          >
+          <div className="mt-10 lg:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 place-items-center sm:place-items-stretch">
             {[1, 2, 3].map((num) => (
-              <div
-                key={num}
-                className="
-                  relative
-                  w-75 h-59.5
-                  sm:w-full sm:h-60
-                  md:h-65
-                  lg:w-full lg:h-74
-                  rounded-2xl
-                  overflow-hidden
-                "
-              >
-                <img
-                  src={`/students/video${num}.jpg`}
-                  alt={`Student ${num}`}
-                  className="w-full h-full object-cover"
-                />
+              <div key={num} className="relative w-75 h-59.5 sm:w-full sm:h-60 md:h-65 lg:w-full lg:h-74 rounded-2xl overflow-hidden">
+                <img src={`/students/video${num}.jpg`} alt={`Student ${num}`} className="w-full h-full object-cover" />
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="w-15 h-15 lg:w-17.5 lg:h-17.5 bg-white rounded-full flex items-center justify-center shadow-md">
                     <div className="w-0 h-0 border-l-14 lg:border-l-16 border-l-[#1F1753] border-y-[9px] lg:border-y-10 border-y-transparent ml-1"></div>
@@ -191,6 +146,14 @@ export default function daiUniversityPage() {
 
         </div>
       </section>
+
+       {/* ================= HORIZONTAL DIVIDER ================= */}
+      <HorizondalDashed />
+
+      {/* ================= YELLOW CTA SECTION ================= */}
+      <div className="px-full">
+          <YellowCTA />
+      </div>
 
     </div>
   );

@@ -3,10 +3,12 @@
 import Image from "next/image";
 import { useEffect, useRef } from "react";
 import ExpertCounsellingCard from "@/components/ExpertCounsellingCard";
-import seuImg from "@/assets/university/mordovia.png";
+import seuImg from "@/assets/university/Russia/Izhevsk State Medical Academy.png";
+import HorizondalDashed from "@/components/HorizondalDashed";
+import BreadCrumd from "@/components/BreadCrumd";
+import YellowCTA from "@/components/YellowCTA";
 
 const whyFirstLine = " NMC (National Medical Commission, India) & WHO approved medical degree, listed in the World Directory of Medical Schools (WDOMS)";
-
 
 const whyPoints = [
   "English-medium MBBS course",
@@ -48,11 +50,19 @@ export default function IzhevskUniversityPage() {
   }, []);
 
   return (
-    <div className="bg-white min-h-screen">
+    <div className="min-h-screen pt-23">
+      <HorizondalDashed />
+
+      {/* BREADCRUMB - hidden on mobile */}
+      <div className="hidden md:block px-4 pt-[60px]">
+        <div className="max-w-[1320px] mx-auto">
+          <BreadCrumd />
+        </div>
+      </div>
 
       {/* ================= MAIN CONTENT ================= */}
       <div className="px-4">
-        <div className="max-w-[1320px] mx-auto pt-[100px] md:pt-[140px] grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-[40px]">
+        <div className="max-w-[1320px] mx-auto pt-[100px] md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-[40px]">
 
           {/* ================= LEFT SECTION ================= */}
           <div className="px-[12px] md:px-0" ref={leftColRef}>
@@ -83,7 +93,7 @@ export default function IzhevskUniversityPage() {
               {whyFirstLine}
             </p>
 
-            {/* BULLET POINTS — from English-medium onwards */}
+            {/* BULLET POINTS */}
             <ul className="mt-[4px] space-y-[4px]">
               {whyPoints.map((point, index) => (
                 <li
@@ -95,35 +105,16 @@ export default function IzhevskUniversityPage() {
                 </li>
               ))}
             </ul>
-        
 
             {/* COURSE DETAILS */}
             <div className="mt-[30px] space-y-[24px]">
               {[
-                {
-                  title: "Course Duration",
-                  text: "6 years (including practical training/internship)"
-                },
-                {
-                  title: "Medium of Instruction",
-                  text: "English (Russian language optional/preparatory)"
-                },
-                {
-                  title: "Intake",
-                  text: "September intake usually starts every year"
-                },
-                {
-                  title: "NEET Requirement",
-                  text: "Indian students must qualify NEET to be eligible for Indian recognition and FMGE/NExT later"
-                },
-                {
-                  title: "Hostel & Facilities",
-                  text: "On-campus hostel accommodation available for international students Izhevsk State Medical University"
-                },
-                {
-                  title: "Food",
-                  text: "Indian food options provided in campus mess canteen"
-                }
+                { title: "Course Duration", text: "6 years (including practical training/internship)" },
+                { title: "Medium of Instruction", text: "English (Russian language optional/preparatory)" },
+                { title: "Intake", text: "September intake usually starts every year" },
+                { title: "NEET Requirement", text: "Indian students must qualify NEET to be eligible for Indian recognition and FMGE/NExT later" },
+                { title: "Hostel & Facilities", text: "On-campus hostel accommodation available for international students Izhevsk State Medical University" },
+                { title: "Food", text: "Indian food options provided in campus mess canteen" },
               ].map((item, index) => (
                 <div key={index}>
                   <h3 className="text-[16px] md:text-[20px] lg:text-[22px] font-semibold text-black leading-[24px] md:leading-[28px]">
@@ -156,52 +147,17 @@ export default function IzhevskUniversityPage() {
       <section className="w-full flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
         <div className="w-full max-w-[1300px] px-4">
 
-          <h2
-            className="
-              text-center
-              text-[20px]
-              md:text-[24px]
-              lg:text-[36px]
-              font-semibold
-              text-[#1F1753]
-              leading-[28px]
-              md:leading-[32px]
-              lg:leading-[40px]
-            "
-          >
+          <h2 className="text-center text-[20px] md:text-[24px] lg:text-[36px] font-semibold text-[#1F1753] leading-[28px] md:leading-[32px] lg:leading-[40px]">
             Hear From Our Students
           </h2>
 
-          <div
-            className="
-              mt-10 lg:mt-14
-              grid
-              grid-cols-1
-              sm:grid-cols-2
-              lg:grid-cols-3
-              gap-[24px] lg:gap-[32px]
-              place-items-center
-              sm:place-items-stretch
-            "
-          >
+          <div className="mt-10 lg:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[24px] lg:gap-[32px] place-items-center sm:place-items-stretch">
             {[1, 2, 3].map((num) => (
               <div
                 key={num}
-                className="
-                  relative
-                  w-[300px] h-[238px]
-                  sm:w-full sm:h-[240px]
-                  md:h-[260px]
-                  lg:w-full lg:h-[296px]
-                  rounded-[16px]
-                  overflow-hidden
-                "
+                className="relative w-[300px] h-[238px] sm:w-full sm:h-[240px] md:h-[260px] lg:w-full lg:h-[296px] rounded-[16px] overflow-hidden"
               >
-                <img
-                  src={`/students/video${num}.jpg`}
-                  alt={`Student ${num}`}
-                  className="w-full h-full object-cover"
-                />
+                <img src={`/students/video${num}.jpg`} alt={`Student ${num}`} className="w-full h-full object-cover" />
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="w-[60px] h-[60px] lg:w-[70px] lg:h-[70px] bg-white rounded-full flex items-center justify-center shadow-md">
                     <div className="w-0 h-0 border-l-[14px] lg:border-l-[16px] border-l-[#1F1753] border-y-[9px] lg:border-y-[10px] border-y-transparent ml-1"></div>
@@ -213,6 +169,14 @@ export default function IzhevskUniversityPage() {
 
         </div>
       </section>
+
+       {/* ================= HORIZONTAL DIVIDER ================= */}
+      <HorizondalDashed />
+
+      {/* ================= YELLOW CTA SECTION ================= */}
+      <div className="px-full">
+          <YellowCTA />
+      </div>
 
     </div>
   );

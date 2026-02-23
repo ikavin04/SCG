@@ -4,13 +4,15 @@ import Image from "next/image";
 import CourseInfoCard from "@/components/CourseCard";
 import SearchBar from "@/components/SearchBar";
 import BreadCrumd from "@/components/BreadCrumd";
+import HorizondalDashed from "@/components/HorizondalDashed";
 
 export default function ParamedicalCoursesPage() {
   return (
-    <div className="bg-white">
+    <div className="pt-23">
+      <HorizondalDashed />
 
       {/* ================= TOP SECTION ================= */}
-      <div className="pt-[140px] flex justify-center">
+      <div className="pt-[40px] flex justify-center">
         <div className="w-full max-w-[1300px]">
 
           <div className="px-[12px] lg:px-0">

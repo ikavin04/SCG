@@ -4,6 +4,7 @@ import Image from "next/image";
 import CourseInfoCard from "@/components/CourseCard";
 import SearchBar from "@/components/SearchBar";
 import BreadCrumd from "@/components/BreadCrumd";
+import HorizondalDashed from "@/components/HorizondalDashed";
 
 const medicalCourses = [
   {
@@ -70,10 +71,11 @@ const medicalCourses = [
 
 export default function MedicalCoursesPage() {
   return (
-    <div className="bg-white">
+    <div className="pt-23">
+      <HorizondalDashed />
 
       {/* ================= TOP SECTION ================= */}
-      <div className="pt-[140px] flex justify-center">
+      <div className="pt-[40px] flex justify-center">
         <div className="w-full max-w-[1300px]">
 
           <div className="px-[12px] lg:px-0">
@@ -124,7 +126,7 @@ export default function MedicalCoursesPage() {
       </div>
 
       {/* ================= TESTIMONIAL SECTION ================= */}
-      <section className="w-full bg-white flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
+      <section className="w-full  flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
         <div className="w-full max-w-[1300px] px-[12px] lg:px-0">
 
           <h2
@@ -137,7 +139,6 @@ export default function MedicalCoursesPage() {
               text-[#1F1753]
               leading-[28px]
               md:leading-[32px]
-=======
               text-center 
               text-[20px] 
               md:text-[24px] 
@@ -146,7 +147,6 @@ export default function MedicalCoursesPage() {
               text-[#1F1753] 
               leading-[28px] 
               md:leading-[32px] 
->>>>>>> cd77400a35ce9c2bec2dde65e618317bbc334bf6
               lg:leading-[40px]
             "
           >
@@ -155,19 +155,11 @@ export default function MedicalCoursesPage() {
 
           <div
             className="
-<<<<<<< HEAD
               mt-10 lg:mt-14
               grid
               grid-cols-1
               sm:grid-cols-2
               lg:grid-cols-3
-=======
-              mt-10 lg:mt-14 
-              grid 
-              grid-cols-1 
-              sm:grid-cols-2 
-              lg:grid-cols-3 
->>>>>>> cd77400a35ce9c2bec2dde65e618317bbc334bf6
               gap-[24px] lg:gap-[32px]
             "
           >
