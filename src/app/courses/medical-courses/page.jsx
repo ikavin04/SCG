@@ -5,6 +5,7 @@ import CourseInfoCard from "@/components/CourseCard";
 import SearchBar from "@/components/SearchBar";
 import BreadCrumd from "@/components/BreadCrumd";
 import HorizondalDashed from "@/components/HorizondalDashed";
+import YellowCTA from "@/components/YellowCTA";
 
 const medicalCourses = [
   {
@@ -75,25 +76,25 @@ export default function MedicalCoursesPage() {
       <HorizondalDashed />
 
       {/* ================= TOP SECTION ================= */}
-      <div className="pt-[40px] flex justify-center">
-        <div className="w-full max-w-[1300px]">
+      <div className="pt-10 flex justify-center">
+        <div className="w-full max-w-325">
 
-          <div className="px-[12px] lg:px-0">
+          <div className="px-3 lg:px-0">
             <SearchBar placeholder="Search your Medical Course" />
           </div>
 
-          <div className="hidden md:block mt-[40px] px-[12px] lg:px-0">
+          <div className="hidden md:block mt-10 px-3 lg:px-0">
             <BreadCrumd />
           </div>
 
-          <div className="px-[28px] lg:px-0">
+          <div className="px-7 lg:px-0">
             <h1
               className="
-                mt-[24px] md:mt-[32px]
-                mb-[20px] md:mb-[32px]
+                mt-6 md:mt-8
+                mb-5 md:mb-8
                 text-[20px] md:text-[24px] lg:text-[36px]
                 font-semibold text-[#1F1753]
-                leading-[28px] md:leading-8 lg:leading-11
+                leading-7 md:leading-8 lg:leading-11
               "
             >
               Medical Courses
@@ -167,7 +168,6 @@ export default function MedicalCoursesPage() {
               <div
                 key={num}
                 className="
-<<<<<<< HEAD
                   relative
                   w-full
                   h-[220px]
@@ -175,15 +175,6 @@ export default function MedicalCoursesPage() {
                   md:h-[260px]
                   lg:h-[296px]
                   rounded-[16px]
-=======
-                  relative 
-                  w-full 
-                  h-[220px] 
-                  sm:h-[240px] 
-                  md:h-[260px] 
-                  lg:h-[296px] 
-                  rounded-[16px] 
->>>>>>> cd77400a35ce9c2bec2dde65e618317bbc334bf6
                   overflow-hidden
                 "
               >
@@ -205,6 +196,14 @@ export default function MedicalCoursesPage() {
 
         </div>
       </section>
+
+        {/* ================= HORIZONTAL DIVIDER ================= */}
+      <HorizondalDashed />
+
+      {/* ================= YELLOW CTA SECTION ================= */}
+      <div className="px-full">
+          <YellowCTA />
+      </div>
 
     </div>
   );

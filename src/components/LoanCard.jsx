@@ -11,12 +11,12 @@ export default function LoanCard({
     <div
       className={`
         w-full
-        h-[41px]
-        sm:h-[60px]
-        md:h-[80px]
+        h-10.25
+        sm:h-15
+        md:h-20
         bg-[#F2F2F2]
-        rounded-[6px]
-        sm:rounded-[8px]
+        rounded-md
+        sm:rounded-lg
         flex
         items-center
         justify-center
@@ -37,9 +37,9 @@ export default function LoanCard({
           height={26}
           className="
             object-contain
-            w-[93px] h-[26px]
-            sm:w-[110px] sm:h-[32px]
-            md:w-[120px] md:h-[40px]
+            w-23.25 h-6.5
+            sm:w-27.5 sm:h-8
+            md:w-30 md:h-10
             max-w-full
           "
         />

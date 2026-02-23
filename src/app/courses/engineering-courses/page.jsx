@@ -5,6 +5,7 @@ import CourseInfoCard from "@/components/CourseCard";
 import SearchBar from "@/components/SearchBar";
 import BreadCrumd from "@/components/BreadCrumd";
 import HorizondalDashed from "@/components/HorizondalDashed";
+import YellowCTA from "@/components/YellowCTA";
 
 export default function EngineeringCoursesPage() {
   return (
@@ -266,6 +267,14 @@ export default function EngineeringCoursesPage() {
 
         </div>
       </section>
+
+        {/* ================= HORIZONTAL DIVIDER ================= */}
+      <HorizondalDashed />
+
+      {/* ================= YELLOW CTA SECTION ================= */}
+      <div className="px-full">
+          <YellowCTA />
+      </div>
 
     </div>
   );

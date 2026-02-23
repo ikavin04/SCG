@@ -54,21 +54,21 @@ export default function IzhevskUniversityPage() {
       <HorizondalDashed />
 
       {/* BREADCRUMB - hidden on mobile */}
-      <div className="hidden md:block px-4 pt-[60px]">
-        <div className="max-w-[1320px] mx-auto">
+      <div className="hidden md:block px-4 pt-15">
+        <div className="max-w-330 mx-auto">
           <BreadCrumd />
         </div>
       </div>
 
       {/* ================= MAIN CONTENT ================= */}
       <div className="px-4">
-        <div className="max-w-[1320px] mx-auto pt-[100px] md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-[40px]">
+        <div className="max-w-330 mx-auto pt-25 md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-10">
 
           {/* ================= LEFT SECTION ================= */}
-          <div className="px-[12px] md:px-0" ref={leftColRef}>
+          <div className="px-3 md:px-0" ref={leftColRef}>
 
             {/* RESPONSIVE IMAGE */}
-            <div className="relative w-[320px] h-[239px] md:w-full md:h-[350px] lg:h-[400px] rounded-[12px] overflow-hidden mx-auto md:mx-0">
+            <div className="relative w-[320px] h-59.75 md:w-full md:h-87.5 lg:h-100 rounded-xl overflow-hidden mx-auto md:mx-0">
               <Image
                 src={seuImg}
                 alt="N.P. Ogarev Mordovia State University"
@@ -79,26 +79,26 @@ export default function IzhevskUniversityPage() {
             </div>
 
             {/* MAIN TITLE */}
-            <h1 className="mt-[20px] text-[18px] md:text-[28px] lg:text-[36px] font-bold text-[#1F1753] leading-[26px] md:leading-[36px] lg:leading-[44px]">
+            <h1 className="mt-5 text-[18px] md:text-[28px] lg:text-[36px] font-bold text-[#1F1753] leading-6.5 md:leading-9 lg:leading-11">
               Izhevsk State Medical Academy
             </h1>
 
             {/* WHY SECTION */}
-            <h2 className="mt-[24px] text-[16px] md:text-[20px] lg:text-[22px] font-semibold text-black leading-[24px] md:leading-[28px]">
+            <h2 className="mt-6 text-[16px] md:text-[20px] lg:text-[22px] font-semibold text-black leading-6 md:leading-7">
               Why Choose This University?
             </h2>
 
             {/* FIRST LINE — no bullet */}
-            <p className="mt-[12px] text-[14px] md:text-[16px] lg:text-[18px] text-[#6B6B6B] leading-[22px] md:leading-[26px] lg:leading-[30px]">
+            <p className="mt-3 text-[14px] md:text-[16px] lg:text-[18px] text-[#6B6B6B] leading-5.5 md:leading-6.5 lg:leading-7.5">
               {whyFirstLine}
             </p>
 
             {/* BULLET POINTS */}
-            <ul className="mt-[4px] space-y-[4px]">
+            <ul className="mt-1 space-y-1">
               {whyPoints.map((point, index) => (
                 <li
                   key={index}
-                  className="flex items-start gap-[6px] text-[14px] md:text-[16px] lg:text-[18px] text-[#6B6B6B] leading-[22px] md:leading-[26px] lg:leading-[30px]"
+                  className="flex items-start gap-1.5 text-[14px] md:text-[16px] lg:text-[18px] text-[#6B6B6B] leading-5.5 md:leading-6.5 lg:leading-7.5"
                 >
                   <span className="flex-shrink-0">•</span>
                   <span>{point}</span>
@@ -107,7 +107,7 @@ export default function IzhevskUniversityPage() {
             </ul>
 
             {/* COURSE DETAILS */}
-            <div className="mt-[30px] space-y-[24px]">
+            <div className="mt-7.5 space-y-6">
               {[
                 { title: "Course Duration", text: "6 years (including practical training/internship)" },
                 { title: "Medium of Instruction", text: "English (Russian language optional/preparatory)" },
@@ -117,10 +117,10 @@ export default function IzhevskUniversityPage() {
                 { title: "Food", text: "Indian food options provided in campus mess canteen" },
               ].map((item, index) => (
                 <div key={index}>
-                  <h3 className="text-[16px] md:text-[20px] lg:text-[22px] font-semibold text-black leading-[24px] md:leading-[28px]">
+                  <h3 className="text-[16px] md:text-[20px] lg:text-[22px] font-semibold text-black leading-6 md:leading-7">
                     {item.title}
                   </h3>
-                  <p className="mt-[6px] text-[14px] md:text-[16px] lg:text-[18px] text-[#6B6B6B] leading-[22px] md:leading-[26px] lg:leading-[30px]">
+                  <p className="mt-1.5 text-[14px] md:text-[16px] lg:text-[18px] text-[#6B6B6B] leading-5.5 md:leading-6.5 lg:leading-7.5">
                     {item.text}
                   </p>
                 </div>
@@ -144,8 +144,8 @@ export default function IzhevskUniversityPage() {
       </div>
 
       {/* ================= TESTIMONIAL SECTION ================= */}
-      <section className="w-full flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
-        <div className="w-full max-w-[1300px] px-4">
+      <section className="w-full flex justify-center pt-15 lg:pt-22.5 pb-20 lg:pb-30">
+        <div className="w-full max-w-325 px-4">
 
           <h2 className="text-center text-[20px] md:text-[24px] lg:text-[36px] font-semibold text-[#1F1753] leading-[28px] md:leading-[32px] lg:leading-[40px]">
             Hear From Our Students

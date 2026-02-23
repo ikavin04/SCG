@@ -199,8 +199,8 @@ export default function LoansHero() {
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-[60px] h-[60px] md:w-[70px] md:h-[70px] bg-white rounded-full flex items-center justify-center shadow-md">
-                    <div className="w-0 h-0 border-l-[14px] md:border-l-[16px] border-l-[#1F1753] border-y-[9px] md:border-y-[10px] border-y-transparent ml-1" />
+                  <div className="w-15 h-15 md:w-17.5 md:h-17.5 bg-white rounded-full flex items-center justify-center shadow-md">
+                    <div className="w-0 h-0 border-l-14 md:border-l-16 border-l-[#1F1753] border-y-[9px] md:border-y-10 border-y-transparent ml-1" />
                   </div>
                 </div>
               </div>
