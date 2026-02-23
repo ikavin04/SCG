@@ -5,6 +5,8 @@ import InputField from "@/components/InputField";
 import BreadCrumd from "@/components/BreadCrumd";
 import SelecteInputField from "@/components/SelecteInputField";
 import { useState } from "react";
+import DashedLayout from "@/components/DashedLayout";
+import ExpertCounsellingCard from "@/components/ExpertCounsellingCard";
 
 export default function Home() {
   const [selectedService, setSelectedService] = useState("");
@@ -33,6 +35,7 @@ export default function Home() {
           onChange={(val) => setSelectedService(val)}
           options={Data}
         />
+        <ExpertCounsellingCard />
       </DashedLayout>
     </>
   );

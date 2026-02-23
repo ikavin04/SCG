@@ -27,7 +27,7 @@ const navItems = [
             "PG Courses",
           ],
           route: [
-            "/medical-courses",
+            "/courses/medical-courses",
             "/courses/paramedical-courses",
             "/courses/engineering-courses",
             "/courses/arts-and-science",
@@ -106,11 +106,11 @@ const navItems = [
     },
   },
   {
-    label: "Services",
+    label: "Service",
     dropdown: {
       categories: [
         {
-          name: "Services",
+          name: "Service",
           title: "Our Exclusive Services",
           items: [
             "Loan Assistance",
@@ -121,12 +121,12 @@ const navItems = [
             "Documents Translation",
           ],
           route: [
-            "/services/loan-assistance",
-            "/services/accommodation-assistance",
-            "/services/visa-assistance",
-            "/services/scholarship-program",
-            "/services/air-tickets-assistance",
-            "/services/documents-translation",
+            "/service/loan-assistance",
+            "/service/accommodation-assistance",
+            "/service/visa-assistance",
+            "/service/scholarship-program",
+            "/service/air-tickets-assistance",
+            "/service/documents-translation",
           ],
         },
       ],

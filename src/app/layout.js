@@ -5,7 +5,7 @@ import { spaceGrotesk, poppins, sueEllenFrancisco } from "./font";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import VeritcalDashed from "@/components/VeritcalDashed";
-import HorizondalDashed from "@/components/HorizondalDashed";
+
 
 export const metadata = {
   title: "Create Next App",

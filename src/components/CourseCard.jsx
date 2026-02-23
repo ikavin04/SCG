@@ -7,18 +7,19 @@ export default function CourseInfoCard({
   title,
   items = [],
   buttonText,
+  mobileButtonText = "Let's Discuss",
 }) {
   return (
     <div className="w-full flex justify-center px-4">
       <div
         className="
           w-full
-          max-w-[319px]                 
-          lg:max-w-[1198px]             
+          max-w-79.75                 
+          lg:max-w-299.5             
           bg-[#ECECF2]
-          rounded-[12px]
-          px-[20px] py-[32px]           
-          lg:px-[60px] lg:py-[50px]     
+          rounded-xl
+          px-5 py-8           
+          lg:px-15 lg:py-12.5     
         "
       >
         {/* ================= TITLE ================= */}
@@ -28,7 +29,7 @@ export default function CourseInfoCard({
               {title}
             </h2>
 
-            <div className="border-b border-[#D9D9D9] mt-[24px] mb-[32px]" />
+            <div className="border-b border-[#D9D9D9] mt-6 mb-8" />
           </>
         )}
 
@@ -38,16 +39,16 @@ export default function CourseInfoCard({
             grid
             grid-cols-1                 
             lg:grid-cols-2              
-            gap-y-[24px]
-            lg:gap-y-[40px]
-            lg:gap-x-[140px]
+            gap-y-6
+            lg:gap-y-10
+            lg:gap-x-35
           "
         >
           {items?.map((item, index) => (
-            <div key={index} className="flex items-start gap-[16px]">
+            <div key={index} className="flex items-start gap-4">
 
               {/* Icon */}
-              <div className="relative w-[40px] h-[40px] lg:w-[36px] lg:h-[36px]">
+              <div className="relative w-10 h-10 lg:w-9 lg:h-9">
                 <Image
                   src={item.icon}
                   alt={item.label}
@@ -65,7 +66,7 @@ export default function CourseInfoCard({
                 </p>
 
                 {/* Value */}
-                <p className="mt-[6px] font-space text-[20px] font-bold text-black leading-normal">
+                <p className="mt-1.5 font-space text-[20px] font-bold text-black leading-normal">
                   {item.value}
                   {item.note && (
                     <span className="text-red-500 ml-1">*</span>
@@ -74,7 +75,7 @@ export default function CourseInfoCard({
 
                 {/* Optional Note (Subject to change) */}
                 {item.note && (
-                  <p className="mt-[4px] text-[14px] text-black font-normal">
+                  <p className="mt-1 text-[14px] text-black font-normal">
                     * ({item.note})
                   </p>
                 )}
@@ -86,11 +87,21 @@ export default function CourseInfoCard({
 
         {/* ================= BUTTON ================= */}
         {buttonText && (
-          <div className="mt-[32px] flex justify-center lg:justify-start">
-            <SecondaryButton
-              text={buttonText}
-              size="medium"
-            />
+          <div className="mt-8 flex justify-center lg:justify-start">
+            {/* Mobile: show "Let's Discuss" */}
+            <span className="block md:hidden">
+              <SecondaryButton
+                text={mobileButtonText}
+                size="medium"
+              />
+            </span>
+            {/* Desktop: show original buttonText */}
+            <span className="hidden md:block">
+              <SecondaryButton
+                text={buttonText}
+                size="medium"
+              />
+            </span>
           </div>
         )}
       </div>

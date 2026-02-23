@@ -7,19 +7,17 @@ export default function SecondaryButton({
   className = "",
 }) {
   const sizeStyles = {
-    tiny: "text-[14px] px-[20px] py-[6px] h-[32px]",
-    small: "text-[14px] px-[24px] py-[8px] h-[40px]",
-    medium: "text-[16px] px-[32px] py-[10px] h-[50px]",
-    large: "text-[18px] px-[36px] py-[12px] h-[60px]",
-    xlarge: "text-[20px] px-[40px] py-[14px] h-[70px]",
+    tiny:   "text-[12px] sm:text-[13px] lg:text-[14px] w-[180px] sm:w-auto px-[14px] sm:px-[16px] lg:px-[20px] h-[28px] sm:h-[30px] lg:h-[32px]",
+    small:  "text-[13px] sm:text-[13px] lg:text-[14px] w-[200px] sm:w-auto px-[18px] sm:px-[20px] lg:px-[24px] h-[36px] sm:h-[38px] lg:h-[40px]",
+    medium: "text-[14px] sm:text-[15px] lg:text-[16px] w-[270px] sm:w-auto px-[22px] sm:px-[26px] lg:px-[32px] h-[40px] sm:h-[47px] lg:h-[50px]",
+    large:  "text-[15px] sm:text-[16px] lg:text-[18px] w-[270px] sm:w-auto px-[26px] sm:px-[30px] lg:px-[36px] h-[52px] sm:h-[56px] lg:h-[60px]",
+    xlarge: "text-[16px] sm:text-[18px] lg:text-[20px] w-[270px] sm:w-auto px-[28px] sm:px-[34px] lg:px-[40px] h-[58px] sm:h-[64px] lg:h-[70px]",
   };
 
   return (
     <button
       onClick={onClick}
       className={`
-        w-full                 
-        sm:w-auto             
         flex
         items-center
         justify-center
