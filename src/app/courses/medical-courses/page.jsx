@@ -6,6 +6,9 @@ import SearchBar from "@/components/SearchBar";
 import BreadCrumd from "@/components/BreadCrumd";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 const medicalCourses = [
   {
@@ -71,23 +74,25 @@ const medicalCourses = [
 ];
 
 export default function MedicalCoursesPage() {
+  const isToggle = useSelector((state) => state.model);
+  const dispatch = useDispatch();
   return (
     <div className="pt-23">
+      {isToggle.value && <InputCard onClose={() => dispatch(toggleModel())} />}
       <HorizondalDashed />
 
       {/* ================= TOP SECTION ================= */}
       <div className="pt-10 flex justify-center">
         <div className="w-full max-w-325">
-
           <div className="px-3 lg:px-0">
             <SearchBar placeholder="Search your Medical Course" />
           </div>
 
-          <div className="hidden md:block mt-10 px-3 lg:px-0">
+          <div className="hidden md:block mt-10 px-3 lg:px-12">
             <BreadCrumd />
           </div>
 
-          <div className="px-7 lg:px-0">
+          <div className="px-7 lg:px-12">
             <h1
               className="
                 mt-6 md:mt-8
@@ -100,7 +105,6 @@ export default function MedicalCoursesPage() {
               Medical Courses
             </h1>
           </div>
-
         </div>
       </div>
 
@@ -113,16 +117,32 @@ export default function MedicalCoursesPage() {
               key={index}
               title={course.title}
               items={[
-                { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-                { icon: "/icons/degree.png",   label: "Degree",               value: "Under Graduate" },
-                { icon: "/icons/duration.png", label: "Duration",             value: course.duration },
-                { icon: "/icons/tuition.png",  label: "Tuition Fee",          value: course.tuition, note: "Subject to change" },
+                {
+                  icon: "/icons/calendar.png",
+                  label: "Application Deadline",
+                  value: "Rolling",
+                },
+                {
+                  icon: "/icons/degree.png",
+                  label: "Degree",
+                  value: "Under Graduate",
+                },
+                {
+                  icon: "/icons/duration.png",
+                  label: "Duration",
+                  value: course.duration,
+                },
+                {
+                  icon: "/icons/tuition.png",
+                  label: "Tuition Fee",
+                  value: course.tuition,
+                  note: "Subject to change",
+                },
               ]}
               buttonText={course.buttonText}
               mobileButtonText="Let's Discuss"
             />
           ))}
-
         </div>
       </div>
 
@@ -150,6 +170,7 @@ export default function MedicalCoursesPage() {
             className="
               mt-10 lg:mt-14
               grid
+              mx-4 md:mx-0
               grid-cols-1
               sm:grid-cols-2
               lg:grid-cols-3
@@ -185,18 +206,16 @@ export default function MedicalCoursesPage() {
               </div>
             ))}
           </div>
-
         </div>
       </section>
 
-        {/* ================= HORIZONTAL DIVIDER ================= */}
+      {/* ================= HORIZONTAL DIVIDER ================= */}
       <HorizondalDashed />
 
       {/* ================= YELLOW CTA SECTION ================= */}
       <div className="w-full">
           <YellowCTA />
       </div>
-
     </div>
   );
 }

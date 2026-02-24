@@ -7,6 +7,9 @@ import seuImg from "@/assets/university/Russia/Kazan State Medical University.pn
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
 import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 const whyFirstLine = "NMC (India) & WHO Recognized: Graduates can take FMGE/NExT to practice in India.";
 
@@ -48,21 +51,24 @@ export default function kazanUniversityPage() {
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
+  const isToggle = useSelector((state)=>state.model)
+  const dispatch = useDispatch()
   return (
+    <>
+     {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
     <div className="min-h-screen pt-23">
       <HorizondalDashed />
 
       {/* BREADCRUMB - hidden on mobile */}
       <div className="hidden md:block px-4 pt-[60px]">
-        <div className="max-w-[1320px] mx-auto">
+        <div className="max-w-[1320px] mx-20">
           <BreadCrumd />
         </div>
       </div>
 
       {/* ================= MAIN CONTENT ================= */}
       <div className="px-4">
-        <div className="max-w-[1320px] mx-auto pt-[100px] md:pt-[40px] grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-[40px]">
+        <div className="max-w-[1320px] mx-auto md:mx-20 pt-5 md:pt-[40px] grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-[40px]">
 
           {/* ================= LEFT SECTION ================= */}
           <div className="px-[12px] md:px-0" ref={leftColRef}>
@@ -179,5 +185,6 @@ export default function kazanUniversityPage() {
       </div>
 
     </div>
+    </>
   );
 }

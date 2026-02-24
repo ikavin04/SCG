@@ -7,8 +7,13 @@ import PrimaryButton from "./PrimaryButton";
 import { poppins, sueEllenFrancisco } from "@/app/font";
 import { MdOutlineLocalPhone } from "react-icons/md";
 import HorizondalDashed from "./HorizondalDashed";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
 
 function Hero() {
+   const isToggle = useSelector((state)=>state.model)
+    const dispatch = useDispatch()
+    console.log(isToggle.value)
   return (
     <div className="pt-23">
       <HorizondalDashed />

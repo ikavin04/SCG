@@ -3,10 +3,13 @@
 import Image from "next/image";
 import { useEffect, useRef } from "react";
 import ExpertCounsellingCard from "@/components/ExpertCounsellingCard";
-import seuImg from "@/assets/university/Vietnam/Buon Ma Thuot Medical University.png";
+import seuImg from "@/assets/university/Vietnam/Buon Ma Thuot.png";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
 import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 const whyFirstLine = "BMTU provides affordable NMC-compliant MBBS with modern labs, simulation centers, early clinical exposure, and integrated NEXT/USMLE coaching from year 3. Its safe, green campus in the Central Highlands attracts Indian students for quality education and cultural support.";
 
@@ -41,21 +44,24 @@ export default function buonMaThuotUniversityPage() {
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
+  const isToggle = useSelector((state)=>state.model)
+  const dispatch = useDispatch()
   return (
+    <>
+     {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
     <div className="min-h-screen pt-23">
       <HorizondalDashed />
 
       {/* BREADCRUMB - hidden on mobile */}
       <div className="hidden md:block px-4 pt-[60px]">
-        <div className="max-w-330 mx-auto">
+        <div className="max-w-330 mx-20">
           <BreadCrumd />
         </div>
       </div>
 
       {/* ================= MAIN CONTENT ================= */}
       <div className="px-4">
-        <div className="max-w-330 mx-auto pt-25 md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-10">
+        <div className="max-w-330 mx-auto md:mx-20 pt-5 md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-10">
 
           {/* ================= LEFT SECTION ================= */}
           <div className="px-3 md:px-0" ref={leftColRef}>
@@ -155,5 +161,6 @@ export default function buonMaThuotUniversityPage() {
       </div>
 
     </div>
+    </>
   );
 }

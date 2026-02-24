@@ -6,6 +6,9 @@ import SearchBar from "@/components/SearchBar";
 import BreadCrumd from "@/components/BreadCrumd";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 const paramedicalCourses = [
   {
@@ -43,8 +46,11 @@ const paramedicalCourses = [
 ];
 
 export default function ParamedicalCoursesPage() {
+  const isToggle = useSelector((state) => state.model);
+  const dispatch = useDispatch();
   return (
     <div className="pt-23">
+      {isToggle.value && <InputCard onClose={() => dispatch(toggleModel())} />}
       <HorizondalDashed />
 
       {/* ================= TOP SECTION ================= */}
@@ -75,7 +81,6 @@ export default function ParamedicalCoursesPage() {
               Paramedical Courses
             </h1>
           </div>
-
         </div>
       </div>
 
@@ -120,6 +125,7 @@ export default function ParamedicalCoursesPage() {
           <div
             className="
               mt-10 lg:mt-14
+                mx-4 md:mx-0
               grid
               grid-cols-1 sm:grid-cols-2 lg:grid-cols-3
               gap-3 lg:gap-8
@@ -146,7 +152,6 @@ export default function ParamedicalCoursesPage() {
               </div>
             ))}
           </div>
-
         </div>
       </section>
 
@@ -157,7 +162,6 @@ export default function ParamedicalCoursesPage() {
       <div className="px-full">
         <YellowCTA />
       </div>
-
     </div>
   );
 }

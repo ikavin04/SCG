@@ -7,6 +7,9 @@ import seuImg from "@/assets/university/Russia/N.P. Ogarev Mordovia.png";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
 import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 const whyFirstLine = "NMC (National Medical Commission, India) & WHO approved medical degree, listed in the World Directory of Medical Schools (WDOMS)";
 
@@ -48,27 +51,30 @@ export default function NpUniversityPage() {
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
+  const isToggle = useSelector((state)=>state.model)
+  const dispatch = useDispatch()
   return (
+    <>
+     {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
     <div className="min-h-screen pt-23">
       <HorizondalDashed />
 
       {/* BREADCRUMB - hidden on mobile */}
       <div className="hidden md:block px-4 pt-[60px]">
-        <div className="max-w-[1320px] mx-auto">
+        <div className="max-w-[1320px] mx-20">
           <BreadCrumd />
         </div>
       </div>
 
       {/* ================= MAIN CONTENT ================= */}
       <div className="px-4">
-        <div className="max-w-[1320px] mx-auto pt-[100px] md:pt-[40px] grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-[40px]">
+        <div className="max-w-[1320px] mx-auto md:mx-20 pt-5 md:pt-[40px] grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-[40px]">
 
           {/* ================= LEFT SECTION ================= */}
           <div className="px-[12px] md:px-0" ref={leftColRef}>
 
             {/* RESPONSIVE IMAGE */}
-            <div className="relative w-[320px] h-[239px] md:w-full md:h-[350px] lg:h-[400px] rounded-[12px] overflow-hidden mx-auto md:mx-0">
+            <div className="relative w-[320px] h-[239px] md:w-full md:h-[350px] lg:h-[400px] rounded-[12px] overflow-hidden md:mx-0">
               <Image
                 src={seuImg}
                 alt="N.P. Ogarev Mordovia State University"
@@ -178,5 +184,6 @@ export default function NpUniversityPage() {
       </div>
 
     </div>
+    </>
   );
 }
