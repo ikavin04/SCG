@@ -10,6 +10,7 @@ export default function AccommodationPage() {
   return (
    
     <>
+    <>
       <div className="pt-23">
         <HorizondalDashed />
       </div>
@@ -165,6 +166,9 @@ export default function AccommodationPage() {
           </div>
         </section>
       </div>
+      <HorizondalDashed />
+      <YellowCTA />
+      </>
 
     </>
   );

@@ -9,6 +9,7 @@ import YellowCTA from "../../../components/YellowCTA";
 export default function VisaAssistancePage() {
   return (
     <>
+    
       <div className="pt-23">
         <HorizondalDashed />
       </div>
@@ -247,16 +248,11 @@ export default function VisaAssistancePage() {
 
           </div>
         </section>
-        {/* ================= HORIZONTAL DIVIDER ================= */}
-      <HorizondalDashed />
-
-      {/* ================= YELLOW CTA SECTION ================= */}
-      <div className="px-full">
-          <YellowCTA />
-      </div>
-
+      
 
       </div>
+       <HorizondalDashed />
+      <YellowCTA />
     </>
   );
 }
