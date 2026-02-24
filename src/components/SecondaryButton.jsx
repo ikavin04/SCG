@@ -1,5 +1,10 @@
 "use client";
 
+import { useState } from "react";
+import InputCard from "./InputCard";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+
 export default function SecondaryButton({
   text = "Button Text",
   size = "medium", // tiny | small | medium | large | xlarge
@@ -14,10 +19,13 @@ export default function SecondaryButton({
     xlarge: "text-[20px] px-[40px] py-[14px] h-[70px]",
   };
 
+  const [open, setOpen] = useState(false);
+    const dispatch = useDispatch()
   return (
-    <button
-      onClick={onClick}
-      className={`                          
+    <>
+      <button
+        onClick={() => { dispatch(toggleModel())  }}
+        className={`                          
         flex
         items-center
         justify-center
@@ -34,10 +42,14 @@ export default function SecondaryButton({
         hover:bg-[#1F1753]
         hover:text-white
         hover:border-[#1F1753]
+        cursor-pointer
         ${className}
       `}
-    >
-      {text}
-    </button>
+      >
+        {text}
+      </button>
+
+      {open && <InputCard onClose={() => setOpen(false)} />}
+    </>
   );
 }

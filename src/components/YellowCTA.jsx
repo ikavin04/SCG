@@ -7,7 +7,7 @@ import waving from "@/assets/waving.gif";
 
 function YellowCTA() {
   return (
-    <div className="relative flex flex-col-reverse md:flex-row my-[40px] md:my-[120px] drop-shadow-2xl ">
+    <div className="relative flex flex-col-reverse md:flex-row my-10 md:my-30 drop-shadow-2xl ">
       {/* Left: person image */}
       <div className="flex-1">
         <Image src={person} alt="cta" />
@@ -23,14 +23,14 @@ function YellowCTA() {
           <Image
             src={waving}
             alt="waving"
-            className="h-[60px] w-[60px] md:h-[80px] md:w-[80px]"
+            className="h-15 w-15 md:h-20 md:w-20"
           />
         </div>
 
         {/* CTA Button */}
         <PrimaryButton
           className={
-            "md:px-[36.5px] px-[2px] py-[19.5px] w-[160px] text-[10px] md:w-[220px] mt-[20px] rounded-sm"
+            "md:px-[36.5px] px-0.5 py-[19.5px] w-40 text-[10px] md:w-55 mt-5 rounded-sm"
           }
         />
 
@@ -38,7 +38,7 @@ function YellowCTA() {
         <Image
           src={arrow}
           alt="cta"
-          className="ml-20 md:ml-0 h-[80px] md:h-[126px] w-auto "
+          className="ml-20 md:ml-0 h-20 md:h-31.5 w-auto "
         />
       </div>
     </div>

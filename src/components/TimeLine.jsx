@@ -242,7 +242,7 @@ function TimeLine() {
 
                     <SecondaryButton
                       text={value.btnTxt }
-                      className="mt-5 w-30 h-10  md:w-55 md:h-15 font-semibold"
+                      className="mt-5 w-30 h-10 text-[12px] md:text-[16px]  md:w-55 md:h-15 font-semibold"
                     />
                   </div>
                 </div>
