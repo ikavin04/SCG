@@ -5,6 +5,7 @@ import Image from "next/image";
 import { Poppins, Space_Grotesk } from "next/font/google";
 import SearchBar from "@/components/SearchBar";
 import BreadCrumd from "@/components/BreadCrumd";
+import SecondaryButton from "@/components/SecondaryButton";
 
 const poppins = Poppins({
     subsets: ["latin"],
@@ -196,11 +197,7 @@ export default function PGCoursesPage() {
 
                             {/* CTA Button */}
                             <div className="w-full lg:w-auto">
-                                <button
-                                    className={`${poppins.className} w-full lg:w-auto h-10 px-[20px] rounded-[5px] flex items-center justify-center text-[14px] lg:text-[16px] font-medium bg-white text-[#7899CF] border-2 border-[#7899CF] transition-all duration-200 hover:bg-[#1F1753] hover:text-white hover:border-[#1F1753] whitespace-nowrap`}
-                                >
-                                    Book Free PG Counselling
-                                </button>
+                                <SecondaryButton text="Book Free PG Counselling" size="small" className="w-full lg:w-auto" />
                             </div>
                         </div>
                     ))}
