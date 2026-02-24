@@ -58,11 +58,17 @@ export default function DocumentTranslationPage() {
                                 We offer free document translation (mark sheets, certificates, passports) into foreign languages like Russian, Kyrgyz, Uzbek,.. as part of their MBBS abroad admission services.
                             </p>
 
-                            <div className="mt-6 lg:mt-10">
+                            <div className="mt-6 lg:mt-10 hidden lg:block">
                                 <SecondaryButton
                                     text="Get Document Services"
-                                    size="small"
-                                    className="lg:text-[16px] lg:h-[50px] lg:px-[32px]"
+                                    className="w-[270px] h-[60px]"
+                                />
+                            </div>
+                            <div className="mt-6 lg:hidden">
+                                <SecondaryButton
+                                    text="Get Document Services"
+                                    size="medium"
+                                    className="w-full"
                                 />
                             </div>
                         </div>

@@ -81,11 +81,17 @@ export default function ScholarshipPage() {
                                 Make the most of scholarship opportunities to further your education in a country abroad
                             </p>
 
-                            <div className="mt-6 lg:mt-10">
+                            <div className="mt-6 lg:mt-10 hidden lg:block">
                                 <SecondaryButton
                                     text="Check Your Eligibility"
-                                    size="small"
-                                    className="lg:text-[16px] lg:h-[50px] lg:px-[32px]"
+                                    className="w-[270px] h-[60px]"
+                                />
+                            </div>
+                            <div className="mt-6 lg:hidden">
+                                <SecondaryButton
+                                    text="Check Your Eligibility"
+                                    size="medium"
+                                    className="w-full"
                                 />
                             </div>
                         </div>
@@ -192,7 +198,19 @@ export default function ScholarshipPage() {
                                 ))}
                             </ul>
 
-                            <SecondaryButton text="Check Your Eligibility" size="large" />
+                            <div className="mt-6 lg:mt-10 hidden lg:block">
+                                <SecondaryButton
+                                    text="Check Your Eligibility"
+                                    className="w-[270px] h-[60px]"
+                                />
+                            </div>
+                            <div className="mt-6 lg:hidden">
+                                <SecondaryButton
+                                    text="Check Your Eligibility"
+                                    size="medium"
+                                    className="w-full"
+                                />
+                            </div>
                         </div>
                     </div>
                 </div>
