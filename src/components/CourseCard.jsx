@@ -7,7 +7,6 @@ export default function CourseInfoCard({
   title,
   items = [],
   buttonText,
-  mobileButtonText = "Let's Discuss",
 }) {
   return (
     <div className="w-full flex justify-center px-4">
@@ -88,20 +87,10 @@ export default function CourseInfoCard({
         {/* ================= BUTTON ================= */}
         {buttonText && (
           <div className="mt-8 flex justify-center lg:justify-start">
-            {/* Mobile: show "Let's Discuss" */}
-            <span className="block md:hidden">
-              <SecondaryButton
-                text={mobileButtonText}
-                size="medium"
-              />
-            </span>
-            {/* Desktop: show original buttonText */}
-            <span className="hidden md:block">
-              <SecondaryButton
-                text={buttonText}
-                className="md:w-[270px] h-[60px]"
-              />
-            </span>
+            <SecondaryButton
+              text={buttonText}
+              className="w-[270px] h-[60px]"
+            />
           </div>
         )}
       </div>
