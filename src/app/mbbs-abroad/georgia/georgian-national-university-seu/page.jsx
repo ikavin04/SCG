@@ -5,6 +5,10 @@ import { useEffect, useRef } from "react";
 import ExpertCounsellingCard from "@/components/ExpertCounsellingCard";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
+import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 import seuImg from "@/assets/university/georgia/SEU University - Desktop (2).png";
 import seuLogo from "@/assets/university/georgia/SEU svg 2.png";
 
@@ -18,6 +22,8 @@ const whyPoints = [
 ];
 
 export default function SEUUniversityPage() {
+    const isToggle = useSelector((state)=>state.model)
+    const dispatch = useDispatch()
     const leftColRef = useRef(null);
     const cardRef = useRef(null);
     const rightColRef = useRef(null);
@@ -51,6 +57,7 @@ export default function SEUUniversityPage() {
 
     return (
         <div className="min-h-screen pt-23">
+            {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
             <HorizondalDashed />
 
             {/* BREADCRUMB - hidden on mobile */}
@@ -180,6 +187,10 @@ export default function SEUUniversityPage() {
                 </div>
             </section>
 
+            {/* ===== YELLOW CTA ===== */}
+            <div className="px-full">
+                <YellowCTA />
+            </div>
         </div>
     );
 }

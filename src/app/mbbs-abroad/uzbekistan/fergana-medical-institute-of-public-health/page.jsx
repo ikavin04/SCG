@@ -5,6 +5,10 @@ import { useEffect, useRef } from "react";
 import ExpertCounsellingCard from "@/components/ExpertCounsellingCard";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
+import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 import uniImg from "@/assets/university/uzbekistan/fergana.png";
 
 const whyFirstLine = "FMIPH provides programs in medicine and related fields, offering Medicine (MD equivalent to MBBS in India). The university is listed in the World Directory of Medical Schools (WDOMS) and is subject to NMC regulations for Indian students. Graduates are eligible to appear for FMGE/NExT subject to NMC regulations and NEET qualification. It features experienced faculty, practical training via hospital links, and scholarships for meritorious students.";
@@ -17,6 +21,8 @@ const whyPoints = [
 ];
 
 export default function FMIPHPage() {
+    const isToggle = useSelector((state)=>state.model)
+    const dispatch = useDispatch()
     const leftColRef = useRef(null);
     const cardRef = useRef(null);
     const rightColRef = useRef(null);
@@ -50,6 +56,7 @@ export default function FMIPHPage() {
 
     return (
         <div className="min-h-screen pt-23">
+            {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
             <HorizondalDashed />
 
             <div className="hidden md:block px-4 pt-[60px]">
@@ -155,6 +162,10 @@ export default function FMIPHPage() {
                 </div>
             </section>
 
+            {/* ===== YELLOW CTA ===== */}
+            <div className="px-full">
+                <YellowCTA />
+            </div>
         </div>
     );
 }

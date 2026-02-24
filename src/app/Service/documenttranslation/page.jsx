@@ -6,6 +6,10 @@ import { Poppins } from "next/font/google";
 import SecondaryButton from "@/components/SecondaryButton";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
+import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 const poppins = Poppins({
     subsets: ["latin"],
@@ -21,8 +25,11 @@ const howItWorksPoints = [
 ];
 
 export default function DocumentTranslationPage() {
+    const isToggle = useSelector((state)=>state.model)
+    const dispatch = useDispatch()
     return (
         <div className="min-h-screen pt-23">
+            {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
             <HorizondalDashed />
             <div className="w-full flex flex-col items-center">
 
@@ -127,6 +134,11 @@ export default function DocumentTranslationPage() {
                         ))}
                     </div>
                 </div>
+            </div>
+
+            {/* ===== YELLOW CTA ===== */}
+            <div className="w-full">
+                <YellowCTA />
             </div>
         </div>
     );

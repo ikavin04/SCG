@@ -5,6 +5,10 @@ import { useEffect, useRef } from "react";
 import ExpertCounsellingCard from "@/components/ExpertCounsellingCard";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
+import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 import seuImg from "@/assets/university/georgia/univer-of-geogria.png";
 
 const whyFirstLine = "The University of Georgia is a private institution located in Tbilisi, established in 2004. It offers a wide range of programs, including a 6-year Medicine (MD/MBBS equivalent) program. Recognition subject to NMC and WDOMS listing.";
@@ -17,6 +21,8 @@ const whyPoints = [
 ];
 
 export default function UniversityOfGeorgiaPage() {
+    const isToggle = useSelector((state)=>state.model)
+    const dispatch = useDispatch()
     const leftColRef = useRef(null);
     const cardRef = useRef(null);
     const rightColRef = useRef(null);
@@ -50,6 +56,7 @@ export default function UniversityOfGeorgiaPage() {
 
     return (
         <div className="min-h-screen pt-23">
+            {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
             <HorizondalDashed />
 
             {/* BREADCRUMB - hidden on mobile */}
@@ -169,6 +176,10 @@ export default function UniversityOfGeorgiaPage() {
                 </div>
             </section>
 
+            {/* ===== YELLOW CTA ===== */}
+            <div className="px-full">
+                <YellowCTA />
+            </div>
         </div>
     );
 }

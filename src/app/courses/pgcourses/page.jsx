@@ -5,6 +5,10 @@ import Image from "next/image";
 import { Poppins, Space_Grotesk } from "next/font/google";
 import SearchBar from "@/components/SearchBar";
 import BreadCrumd from "@/components/BreadCrumd";
+import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 import SecondaryButton from "@/components/SecondaryButton";
 
 const poppins = Poppins({
@@ -89,8 +93,11 @@ const AsteriskSmallRed = () => (
 );
 
 export default function PGCoursesPage() {
+    const isToggle = useSelector((state)=>state.model)
+    const dispatch = useDispatch()
     return (
         <div className="bg-white">
+            {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
 
             {/* ================= TOP SECTION ================= */}
             <div className="pt-[140px] px-[28px] lg:px-0 flex justify-center">
@@ -267,6 +274,10 @@ export default function PGCoursesPage() {
                 </div>
             </section>
 
+            {/* ===== YELLOW CTA ===== */}
+            <div className="px-full">
+                <YellowCTA />
+            </div>
         </div>
     );
 }

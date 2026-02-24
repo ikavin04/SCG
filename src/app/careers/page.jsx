@@ -2,6 +2,8 @@
 
 import Image from "next/image";
 import { Poppins, Rubik } from "next/font/google";
+import HorizondalDashed from "@/components/HorizondalDashed";
+import BreadCrumd from "@/components/BreadCrumd";
 
 const poppins = Poppins({
     subsets: ["latin"],
@@ -22,53 +24,59 @@ const benefits = [
         icon: "/careers/careerteamwork.png",
         title: "Team work",
         desc: <>Lorem Ipsum is simply dummy text of the <br /> printing and typesetting industry. Lorem <br /> Ipsum has been the industry.</>,
-        bg: "#E7F2FF",
+        bgClass: "bg-[#E7F2FF]",
+        paddingClass: "p-[18px]",
         w: 38,
         h: 38,
-        padding: "18px",
     },
     {
         icon: "/careers/careerfuture.png",
         title: "Secured Future",
         desc: <>Lorem Ipsum is simply dummy text of the <br /> printing and typesetting industry. Lorem <br /> Ipsum has been the industry.</>,
-        bg: "#F1F7E8",
+        bgClass: "bg-[#F1F7E8]",
+        paddingClass: "p-[18px]",
         w: 38,
         h: 38,
-        padding: "18px",
     },
     {
         icon: "/careers/careerlearning.png",
         title: "Learning Opportunity",
         desc: <>Lorem Ipsum is simply dummy text of the <br /> printing and typesetting industry. Lorem <br /> Ipsum has been the industry.</>,
-        bg: "#EFF2F5",
+        bgClass: "bg-[#EFF2F5]",
+        paddingClass: "py-[14px] px-[8px]",
         w: 58,
         h: 46,
-        padding: "14px 8px",
     },
     {
         icon: "/careers/careerskills.png",
         title: "Upgrade Skills",
         desc: <>Lorem Ipsum is simply dummy text of the <br /> printing and typesetting industry. Lorem <br /> Ipsum has been the industry.</>,
-        bg: "#FFEEED",
+        bgClass: "bg-[#FFEEED]",
+        paddingClass: "pt-[19px] pr-[21px] pb-[19px] pl-[15px]",
         w: 38,
         h: 35,
-        padding: "19px 21px 19px 15px",
     },
 ];
 
 const openings = [
-    { role: "Wordpress Developer", experience: "2 Years", deadline: "2026-02-15", gapTitleExp: 79, gapExpDeadline: 107 },
-    { role: "Javascript", experience: "1 Years", deadline: "2026-01-03", gapTitleExp: 202, gapExpDeadline: 107 },
-    { role: "Apps Developer", experience: "3 Years", deadline: "2025-12-10", gapTitleExp: 144, gapExpDeadline: 107 },
-    { role: "iOS Developer", experience: "2 Years", deadline: "2025-05-08", gapTitleExp: 165, gapExpDeadline: 107 },
-    { role: "Node JS Developer", experience: "3 Years", deadline: "2021-05-25", gapTitleExp: 107, gapExpDeadline: 107 },
+    { role: "Wordpress Developer", experience: "2 Years", deadline: "2026-02-15", titleMarginClass: "mr-[79px]",  expMarginClass: "mr-[107px]" },
+    { role: "Javascript",          experience: "1 Years", deadline: "2026-01-03", titleMarginClass: "mr-[202px]", expMarginClass: "mr-[107px]" },
+    { role: "Apps Developer",      experience: "3 Years", deadline: "2025-12-10", titleMarginClass: "mr-[144px]", expMarginClass: "mr-[107px]" },
+    { role: "iOS Developer",       experience: "2 Years", deadline: "2025-05-08", titleMarginClass: "mr-[165px]", expMarginClass: "mr-[107px]" },
+    { role: "Node JS Developer",   experience: "3 Years", deadline: "2021-05-25", titleMarginClass: "mr-[107px]", expMarginClass: "mr-[107px]" },
 ];
 
 // ─── COMPONENT ───────────────────────────────────────────────────────────────
 
 export default function CareerPage() {
     return (
-        <div className="w-full bg-white min-h-screen">
+        <div className="w-full bg-white min-h-screen pt-23">
+            <HorizondalDashed />
+
+            {/* ════════════════════════ BREADCRUMB ════════════════════════ */}
+            <div className="w-full px-[56px] md:px-[120px] pt-[24px] pb-[8px]">
+                <BreadCrumd />
+            </div>
 
             {/* ════════════════════════ BENEFITS SECTION ════════════════════════ */}
             <section className="w-full bg-white pt-[40px] pb-0">
@@ -98,9 +106,7 @@ export default function CareerPage() {
                             {benefits.map((b, i) => (
                                 <div key={i} className="flex flex-col">
                                     {/* Icon box */}
-                                    <div
-                                        className={`w-[74px] h-[74px] rounded-[4px] flex-shrink-0 bg-[${b.bg}] p-[${b.padding.replace(/ /g, "_")}]`}
-                                    >
+                                    <div className={`w-[74px] h-[74px] rounded-[4px] flex-shrink-0 ${b.bgClass} ${b.paddingClass}`}>
                                         <Image
                                             src={b.icon}
                                             alt={b.title}
@@ -151,12 +157,12 @@ export default function CareerPage() {
                                 className="bg-white rounded-[10px] h-[100px] max-w-[897px] pl-[32px] pr-[50px] flex items-center cursor-pointer group shadow-[0_0_8px_2px_rgba(0,0,0,0.06)]"
                             >
                                 {/* Role */}
-                                <h3 className={`font-space text-[24px] font-bold text-[#001833] leading-normal whitespace-nowrap mr-[${job.gapTitleExp}px]`}>
+                                <h3 className={`font-space text-[24px] font-bold text-[#001833] leading-normal whitespace-nowrap ${job.titleMarginClass}`}>
                                     {job.role}
                                 </h3>
 
                                 {/* Experience */}
-                                <div className={`flex flex-col mr-[${job.gapExpDeadline}px]`}>
+                                <div className={`flex flex-col ${job.expMarginClass}`}>
                                     <span className={`${poppins.className} text-[16px] font-bold text-[#D4D4D4] leading-normal`}>
                                         Experience
                                     </span>

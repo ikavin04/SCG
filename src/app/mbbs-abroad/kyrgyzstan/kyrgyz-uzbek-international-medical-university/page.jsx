@@ -5,6 +5,10 @@ import { useEffect, useRef } from "react";
 import ExpertCounsellingCard from "@/components/ExpertCounsellingCard";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
+import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 import kuimgImg from "@/assets/university/kyrgyzstan/kyrgyzstan.png";
 
 const whyFirstLine = "KUIMU provides undergraduate and postgraduate programs in medicine and related fields, attracting students from India and other countries. The program offers Medicine (MD equivalent to MBBS in India). The university is listed in the World Directory of Medical Schools (WDOMS) and is subject to NMC regulations for Indian students. Graduates are eligible to appear for licensing examinations subject to respective country regulations.";
@@ -17,6 +21,8 @@ const whyPoints = [
 ];
 
 export default function KUIMUPage() {
+    const isToggle = useSelector((state)=>state.model)
+    const dispatch = useDispatch()
     const leftColRef = useRef(null);
     const cardRef = useRef(null);
     const rightColRef = useRef(null);
@@ -50,6 +56,7 @@ export default function KUIMUPage() {
 
     return (
         <div className="min-h-screen pt-23">
+            {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
             <HorizondalDashed />
 
             {/* BREADCRUMB - hidden on mobile */}
@@ -169,6 +176,10 @@ export default function KUIMUPage() {
                 </div>
             </section>
 
+            {/* ===== YELLOW CTA ===== */}
+            <div className="px-full">
+                <YellowCTA />
+            </div>
         </div>
     );
 }

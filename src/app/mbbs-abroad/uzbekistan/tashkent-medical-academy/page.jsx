@@ -5,6 +5,10 @@ import { useEffect, useRef } from "react";
 import ExpertCounsellingCard from "@/components/ExpertCounsellingCard";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
+import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 import uniImg from "@/assets/university/uzbekistan/tashkent.png";
 
 const whyFirstLine = "TSMU provides high-quality education with experienced faculty, modern labs, and extensive clinical exposure in affiliated hospitals. Its affordable tuition, English-medium instruction, and capital city location provide safety, modern infrastructure, and cultural integration for international students.";
@@ -17,6 +21,8 @@ const whyPoints = [
 ];
 
 export default function TSMUPage() {
+    const isToggle = useSelector((state)=>state.model)
+    const dispatch = useDispatch()
     const leftColRef = useRef(null);
     const cardRef = useRef(null);
     const rightColRef = useRef(null);
@@ -50,6 +56,7 @@ export default function TSMUPage() {
 
     return (
         <div className="min-h-screen pt-23">
+            {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
             <HorizondalDashed />
 
             <div className="hidden md:block px-4 pt-[60px]">
@@ -156,6 +163,10 @@ export default function TSMUPage() {
                 </div>
             </section>
 
+            {/* ===== YELLOW CTA ===== */}
+            <div className="px-full">
+                <YellowCTA />
+            </div>
         </div>
     );
 }
