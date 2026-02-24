@@ -36,34 +36,20 @@ export default function EngineeringCoursesPage() {
       <HorizondalDashed />
 
       {/* ================= TOP SECTION ================= */}
-<<<<<<< HEAD
       <div className="pt-10 flex justify-center">
         <div className="w-full max-w-325">
 
           <div className="px-3 lg:px-0">
-=======
-      <div className="pt-[40px] flex justify-center">
-        <div className="w-full max-w-[1300px]">
-          <div className="px-[12px] lg:px-0">
->>>>>>> main
             <SearchBar placeholder="Search your Engineering Course" />
           </div>
 
           {/* BreadCrumb — hidden on mobile */}
-<<<<<<< HEAD
           <div className="hidden md:block mt-10 px-3 lg:px-0">
-=======
-          <div className="hidden md:block mt-[40px] px-[12px] lg:px-12">
->>>>>>> main
             <BreadCrumd />
           </div>
 
           {/* Heading — own div with 12px padding on mobile */}
-<<<<<<< HEAD
           <div className="px-7 lg:px-0">
-=======
-          <div className="px-[28px] lg:px-12">
->>>>>>> main
             <h1
               className="
                 mt-6 md:mt-8
@@ -81,7 +67,6 @@ export default function EngineeringCoursesPage() {
       </div>
 
       {/* ================= COURSE CARDS ================= */}
-<<<<<<< HEAD
       <div className="pb-10 lg:pb-30 px-3 lg:px-0 flex justify-center">
         <div className="w-full max-w-325 flex flex-col gap-3 lg:gap-15">
 
@@ -99,357 +84,13 @@ export default function EngineeringCoursesPage() {
             />
           ))}
 
-=======
-      <div className="pb-[40px] lg:pb-[120px] px-[12px] lg:px-0 flex justify-center">
-        <div className="w-full max-w-[1300px] flex flex-col gap-[12px] lg:gap-[60px]">
-          <CourseInfoCard
-            title="B.E. Mechanical Engineering"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "4 Years",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.E.(Mech) Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.E. Electronics and Communication Engineering"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "4 Years",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.E.(ECE) Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.E. Computer Science and Engineering"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "4 Years",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.E.(CSE) Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.E. Petro Chemical Engineering"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "4 Years",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.E.(PCE) Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.E. Bio Medical Engineering"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "4 Years",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.E.(BME) Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.E. Electrical & Electronics Engineering"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "4 Years",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.E.(EEE) Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.E. Civil Engineering"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "4 Years",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.E.(Civil) Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.E. Automobile Engineering"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "4 Years",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.E.(Automobile) Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.E. Mechatronics Engineering"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "4 Years",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.E.(Mechatronics) Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.Tech Artificial Intelligence and Data Science"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "4 Years",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.Tech(AI & DS) Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.Tech Artificial Intelligence and Machine Learning"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "4 Years",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.Tech(AI & ML) Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.Tech Information Technology"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "4 Years",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.Tech(IT) Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.Tech Food Technology"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "4 Years",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.Tech(Food Tech) Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.Tech Computer Science and Business Systems"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "4 Years",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.Tech(CS & BS) Counselling"
-            mobileButtonText="Let's Discuss"
-          />
->>>>>>> main
         </div>
       </div>
 
       {/* ================= TESTIMONIAL SECTION ================= */}
-<<<<<<< HEAD
       <section className="w-full flex justify-center pt-15 lg:pt-22.5 pb-20 lg:pb-30">
         <div className="w-full max-w-325 px-3 lg:px-0">
 
-=======
-      <section className="w-full flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
-        <div className="w-full max-w-[1300px] px-[12px] lg:px-0">
->>>>>>> main
           <h2
             className="
               text-center

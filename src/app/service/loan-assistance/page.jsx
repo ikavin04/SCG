@@ -4,8 +4,12 @@ import Image from "next/image";
 import SecondaryButton from "../../../components/SecondaryButton";
 import LoanCard from "../../../components/LoanCard";
 import HorizondalDashed from "../../../components/HorizondalDashed";
-import YellowCTA from "../../../components/YellowCTA";
-import BreadCrumd from "../../../components/BreadCrumd";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
+import YellowCTA from "@/components/YellowCTA";
+import BreadCrumd from "@/components/BreadCrumd";
+
 
 export default function LoansHero() {
   const partners = [
@@ -20,9 +24,13 @@ export default function LoansHero() {
     { logo: "/banks/prodigy.png", alt: "Prodigy Finance" },
   ];
 
+  const isToggle = useSelector((state)=>state.model)
+  const dispatch = useDispatch()
   return (
     <>
-      <div className="px-7 xl:px-10">
+   
+    <div className="px-7 xl:px-10">
+      {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
 
         {/* Top Divider */}
         <div className="pt-23">
@@ -191,11 +199,11 @@ export default function LoansHero() {
           </div>
         </section>
 
-        
-      </div>
+        </div>
+        <HorizondalDashed />
+        <YellowCTA/>
+      </>
 
-      <HorizondalDashed />
-      <YellowCTA />
-    </>
+  
   );
 }

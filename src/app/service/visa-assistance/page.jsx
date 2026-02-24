@@ -4,13 +4,19 @@ import Image from "next/image";
 import SecondaryButton from "../../../components/SecondaryButton";
 import BreadCrumd from "../../../components/BreadCrumd";
 import HorizondalDashed from "../../../components/HorizondalDashed";
-import YellowCTA from "../../../components/YellowCTA";
+import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 export default function VisaAssistancePage() {
+  const isToggle = useSelector((state)=>state.model)
+  const dispatch = useDispatch()
   return (
     <>
     
       <div className="pt-23">
+        {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
         <HorizondalDashed />
       </div>
 
@@ -41,7 +47,8 @@ export default function VisaAssistancePage() {
                 </p>
                 {/* Gap: 40px desktop */}
                 <div className="mt-10">
-                  <SecondaryButton text="Get Visa Services" size="medium" />
+                  <SecondaryButton text="Get Visa Services" 
+                  className="w-[270px] h-[60px]" />
                 </div>
               </div>
 
@@ -252,7 +259,8 @@ export default function VisaAssistancePage() {
 
       </div>
        <HorizondalDashed />
-      <YellowCTA />
+      <YellowCTA/>
     </>
+    
   );
 }
