@@ -10,6 +10,41 @@ import { useSelector, useDispatch } from "react-redux";
 import { toggleModel } from "@/redux/slice/modelSlice";
 import InputCard from "@/components/InputCard";
 
+const paramedicalCourses = [
+  {
+    title: "B.Sc. in Operation Theatre and Anaesthesia Technology",
+    buttonText: "Book Free B.Sc.OTT Counselling",
+  },
+  {
+    title: "B.Sc. in Cardiopulmonary Perfusion Technology",
+    buttonText: "Book Free B.Sc.CPPT Counselling",
+  },
+  {
+    title: "B.Sc. Cardiac Technology",
+    buttonText: "Book Free B.Sc.CT Counselling",
+  },
+  {
+    title: "B.Sc. Physician Assistant",
+    buttonText: "Book Free B.Sc.PA Counselling",
+  },
+  {
+    title: "B.Sc. Radiography and Imaging Technology",
+    buttonText: "Book Free B.Sc.RIT Counselling",
+  },
+  {
+    title: "B.Sc. Optometry",
+    buttonText: "Book Free B.Sc.OPTM Counselling",
+  },
+  {
+    title: "B.Sc. Respiratory Therapy",
+    buttonText: "Book Free B.Sc.RT Counselling",
+  },
+  {
+    title: "B.Sc. Dialysis Technology",
+    buttonText: "Book Free B.Sc.DT Counselling",
+  },
+];
+
 export default function ParamedicalCoursesPage() {
   const isToggle = useSelector((state) => state.model);
   const dispatch = useDispatch();
@@ -19,27 +54,28 @@ export default function ParamedicalCoursesPage() {
       <HorizondalDashed />
 
       {/* ================= TOP SECTION ================= */}
-      <div className="pt-[40px] flex justify-center">
-        <div className="w-full max-w-[1300px]">
-          <div className="px-[12px] lg:px-0">
+      <div className="pt-10 flex justify-center">
+        <div className="w-full max-w-325">
+
+          <div className="px-3 lg:px-0">
             <SearchBar placeholder="Search your Paramedical Course" />
           </div>
 
           {/* BreadCrumb — hidden on mobile */}
-          <div className="hidden md:block mt-[40px] px-[12px] lg:px-12">
+          <div className="hidden md:block mt-10 px-3 lg:px-0">
             <BreadCrumd />
           </div>
 
           {/* Heading — own div with 12px padding on mobile */}
-          <div className="px-[28px] lg:px-12">
+          <div className="px-7 lg:px-0">
             <h1
               className="
-                mt-[24px] md:mt-[32px]
-                mb-[20px] md:mb-[32px]
+                mt-6 md:mt-8
+                mb-5 md:mb-8
                 text-[20px] md:text-[24px] lg:text-[36px]
                 font-semibold
                 text-[#1F1753]
-                leading-[28px] md:leading-[32px] lg:leading-[44px]
+                leading-7 md:leading-8 lg:leading-11
               "
             >
               Paramedical Courses
@@ -49,212 +85,38 @@ export default function ParamedicalCoursesPage() {
       </div>
 
       {/* ================= COURSE CARDS ================= */}
-      <div className="pb-[40px] lg:pb-[120px] px-[12px] lg:px-0 flex justify-center">
-        <div className="w-full max-w-[1300px] flex flex-col gap-[12px] lg:gap-[60px]">
-          <CourseInfoCard
-            title="B.Sc. Operation Theatre and Anaesthesia Technology"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "3 Years + 1 Year (Internship)",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.Sc.OTT Counselling"
-            mobileButtonText="Let's Discuss"
-          />
+      <div className="pb-10 lg:pb-30 px-3 lg:px-0 flex justify-center">
+        <div className="w-full max-w-325 flex flex-col gap-3 lg:gap-15">
 
-          <CourseInfoCard
-            title="B.Sc. Cardio Pulmonary Perfusion Care Technology"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "3 Years + 1 Year (Internship)",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.Sc.CPPT Counselling"
-            mobileButtonText="Let's Discuss"
-          />
+          {paramedicalCourses.map((course, index) => (
+            <CourseInfoCard
+              key={index}
+              title={course.title}
+              items={[
+                { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
+                { icon: "/icons/degree.png",   label: "Degree",               value: "Under Graduate" },
+                { icon: "/icons/duration.png", label: "Duration",             value: "3 Years + 1 Year (Internship)" },
+                { icon: "/icons/tuition.png",  label: "Tuition Fee",          value: "-" },
+              ]}
+              buttonText={course.buttonText}
+              
+            />
+          ))}
 
-          <CourseInfoCard
-            title="B.Sc. Cardiac Technology"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "3 Years + 1 Year (Internship)",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.Sc.CT Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.Sc. Physician Assistant"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "3 Years + 1 Year (Internship)",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.Sc.PA Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.Sc. Radiography and Imaging Technology"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "3 Years + 1 Year (Internship)",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.Sc.RIT Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.Sc. Optometry"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "3 Years + 1 Year (Internship)",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.Sc.OPTM Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.Sc. Respiratory Therapy"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "3 Years + 1 Year (Internship)",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.Sc.RT Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="B.Sc. Dialysis Technology"
-            items={[
-              {
-                icon: "/icons/calendar.png",
-                label: "Application Deadline",
-                value: "Rolling",
-              },
-              {
-                icon: "/icons/degree.png",
-                label: "Degree",
-                value: "Under Graduate",
-              },
-              {
-                icon: "/icons/duration.png",
-                label: "Duration",
-                value: "3 Years + 1 Year (Internship)",
-              },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free B.Sc.DT Counselling"
-            mobileButtonText="Let's Discuss"
-          />
         </div>
       </div>
 
       {/* ================= TESTIMONIAL SECTION ================= */}
-      <section className="w-full flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
-        <div className="w-full max-w-[1300px] px-[12px] lg:px-0">
+      <section className="w-full bg-white flex justify-center pt-15 lg:pt-22.5 pb-20 lg:pb-30">
+        <div className="w-full max-w-325 px-3 lg:px-0">
+
           <h2
             className="
               text-center
               text-[20px] md:text-[24px] lg:text-[36px]
               font-semibold
               text-[#1F1753]
-              leading-[28px] md:leading-[32px] lg:leading-[40px]
+              leading-7 md:leading-8 lg:leading-10
             "
           >
             Hear From Our Students
@@ -266,13 +128,13 @@ export default function ParamedicalCoursesPage() {
                 mx-4 md:mx-0
               grid
               grid-cols-1 sm:grid-cols-2 lg:grid-cols-3
-              gap-[12px] lg:gap-[32px]
+              gap-3 lg:gap-8
             "
           >
             {[1, 2, 3].map((num) => (
               <div
                 key={num}
-                className="relative mx-auto w-full max-w-[300px] sm:max-w-full rounded-[16px] overflow-hidden"
+                className="relative mx-auto w-full max-w-75 sm:max-w-full rounded-2xl overflow-hidden"
                 style={{ aspectRatio: "300 / 238.06" }}
               >
                 <Image
@@ -283,8 +145,8 @@ export default function ParamedicalCoursesPage() {
                   className="object-cover"
                 />
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-[60px] h-[60px] lg:w-[70px] lg:h-[70px] bg-white rounded-full flex items-center justify-center shadow-md">
-                    <div className="w-0 h-0 border-l-[14px] lg:border-l-[16px] border-l-[#1F1753] border-y-[9px] lg:border-y-[10px] border-y-transparent ml-1" />
+                  <div className="w-15 h-15 lg:w-17.5 lg:h-17.5 bg-white rounded-full flex items-center justify-center shadow-md">
+                    <div className="w-0 h-0 border-l-14 lg:border-l-16 border-l-[#1F1753] border-y-[9px] lg:border-y-10 border-y-transparent ml-1" />
                   </div>
                 </div>
               </div>
