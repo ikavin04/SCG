@@ -4,12 +4,11 @@ import Image from "next/image";
 import SecondaryButton from "../../../components/SecondaryButton";
 import BreadCrumd from "../../../components/BreadCrumd";
 import HorizondalDashed from "../../../components/HorizondalDashed";
+import YellowCTA from "../../../components/YellowCTA";
 
 export default function AccommodationPage() {
   return (
-    // ─── PAGE WRAPPER ────────────────────────────────────────────────────────────
-    // Horizontal padding: 28px mobile → 40px desktop
-    // All sections share this so spacing is always consistent
+   
     <>
       <div className="pt-23">
         <HorizondalDashed />
@@ -32,11 +31,11 @@ export default function AccommodationPage() {
 
               {/* LEFT CONTENT */}
               <div className="w-full xl:w-1/2 flex flex-col">
-                <h1 className="font-space text-[36px] font-semibold leading-[54px] text-[#1F1753] max-w-[504px] pt-2">
+                <h1 className="font-space text-[36px] font-semibold leading-13.5 text-[#1F1753] max-w-126 pt-2">
                   Comfortable Living Solutions with Indian Food
                 </h1>
                 {/* Gap: 40px desktop */}
-                <p className="mt-8 font-poppins text-[20px] leading-[28px] text-[#1F1753] max-w-[300px]">
+                <p className="mt-8 font-poppins text-[20px] leading-7 text-[#1F1753] max-w-75">
                   We help you stay in safe hands
                 </p>
                 {/* Gap: 40px desktop */}
@@ -47,7 +46,7 @@ export default function AccommodationPage() {
 
               {/* RIGHT IMAGE */}
               <div className="w-full xl:w-1/2 flex justify-end mt-10 xl:mt-0">
-                <div className="relative w-[699px] h-[400px]">
+                <div className="relative w-174.75 h-100">
                   <Image
                     src="/service/hero.png"
                     alt="Accommodation Building"
@@ -62,11 +61,11 @@ export default function AccommodationPage() {
 
           {/* HERO CARD — mobile only */}
           <div className="xl:hidden w-full bg-[#ECECF2] rounded-[20px] px-7 pt-7 pb-0 flex flex-col">
-            <h1 className="font-space text-[18px] font-semibold leading-[26px] text-[#1F1753]">
+            <h1 className="font-space text-[18px] font-semibold leading-6.5 text-[#1F1753]">
               Comfortable Living Solutions with Indian Food
             </h1>
             {/* Gap: 28px mobile */}
-            <p className="mt-7 font-poppins text-[14px] leading-[20px] text-[#1F1753]">
+            <p className="mt-7 font-poppins text-[14px] leading-5 text-[#1F1753]">
               We help you stay in safe hands
             </p>
             {/* Gap: 28px mobile */}
@@ -74,7 +73,7 @@ export default function AccommodationPage() {
               <SecondaryButton text="Find Accommodation" size="medium" className="w-full" />
             </div>
             {/* Image flush to bottom edge */}
-            <div className="relative w-full h-[220px] mt-7 overflow-hidden rounded-b-[20px]">
+            <div className="relative w-full h-55 mt-7 overflow-hidden rounded-b-[20px]">
               <Image
                 src="/service/hero.png"
                 alt="Accommodation Building"
@@ -89,7 +88,7 @@ export default function AccommodationPage() {
         {/* ================= HOW IT WORKS ================= */}
         {/* Vertical padding: 28px mobile → 40px desktop */}
         <section className="w-full flex justify-center py-7 xl:py-10">
-          <div className="w-full max-w-[1250px] overflow-hidden">
+          <div className="w-full max-w-312.5 overflow-hidden">
 
             <h2 className="font-space text-[20px] xl:text-[28px] font-semibold text-[#1F1753]">
               How it Works?
@@ -101,7 +100,7 @@ export default function AccommodationPage() {
                 1. Browse
               </h3>
               {/* Inner gap: same 28px mobile → 40px desktop */}
-              <p className="mt-7 xl:mt-10 font-poppins text-[14px] xl:text-[18px] leading-[22px] xl:leading-[27px] text-black w-full xl:max-w-[620px]">
+              <p className="mt-7 xl:mt-10 font-poppins text-[14px] xl:text-[18px] leading-5.5 xl:leading-6.75 text-black w-full xl:max-w-155">
                 Discover hostels, dormitories and apartments in your dream destination
                 from our large pool of fantastic options.
               </p>
@@ -112,7 +111,7 @@ export default function AccommodationPage() {
               <h3 className="font-space text-[16px] xl:text-[20px] font-semibold text-[#1F1753]">
                 2. Choose
               </h3>
-              <p className="mt-7 xl:mt-10 font-poppins text-[14px] xl:text-[18px] leading-[22px] xl:leading-[27px] text-black w-full xl:max-w-[620px]">
+              <p className="mt-7 xl:mt-10 font-poppins text-[14px] xl:text-[18px] leading-5.5 xl:leading-6.75 text-black w-full xl:max-w-155">
                 Narrow down your options using convenient filters and pick your ideal
                 accommodation in minutes.
               </p>
@@ -123,7 +122,7 @@ export default function AccommodationPage() {
               <h3 className="font-space text-[16px] xl:text-[20px] font-semibold text-[#1F1753]">
                 3. Book
               </h3>
-              <p className="mt-7 xl:mt-10 font-poppins text-[14px] xl:text-[18px] leading-[22px] xl:leading-[27px] text-black w-full xl:max-w-[620px]">
+              <p className="mt-7 xl:mt-10 font-poppins text-[14px] xl:text-[18px] leading-5.5 xl:leading-6.75 text-black w-full xl:max-w-155">
                 Select your ideal location and complete the paperwork. Make the payment
                 and confirm – it happens all online.
               </p>
@@ -135,9 +134,9 @@ export default function AccommodationPage() {
         {/* ================= TESTIMONIAL SECTION ================= */}
         {/* Vertical padding: 28px mobile → 40px desktop */}
         <section className="w-full flex justify-center py-7 xl:py-10">
-          <div className="w-full max-w-[1300px]">
+          <div className="w-full max-w-325">
 
-            <h2 className="text-center font-space text-[20px] xl:text-[36px] font-semibold text-[#1F1753] leading-[28px] xl:leading-[40px]">
+            <h2 className="text-center font-space text-[20px] xl:text-[36px] font-semibold text-[#1F1753] leading-7 xl:leading-10">
               Hear From Our Students
             </h2>
 
@@ -146,7 +145,7 @@ export default function AccommodationPage() {
               {[1, 2, 3].map((num) => (
                 <div
                   key={num}
-                  className="relative w-full max-w-[300px] md:max-w-none md:w-[320px] xl:w-[373px] rounded-[16px] overflow-hidden"
+                  className="relative w-full max-w-75 md:max-w-none md:w-[320px] xl:w-93.25 rounded-2xl overflow-hidden"
                   style={{ aspectRatio: "300 / 238.06" }}
                 >
                   <img
@@ -155,8 +154,8 @@ export default function AccommodationPage() {
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="w-[60px] h-[60px] xl:w-[70px] xl:h-[70px] bg-white rounded-full flex items-center justify-center shadow-md">
-                      <div className="w-0 h-0 border-l-[14px] xl:border-l-[16px] border-l-[#1F1753] border-y-[9px] xl:border-y-[10px] border-y-transparent ml-1" />
+                    <div className="w-15 h-15 xl:w-17.5 xl:h-17.5 bg-white rounded-full flex items-center justify-center shadow-md">
+                      <div className="w-0 h-0 border-l-14 xl:border-l-16 border-l-[#1F1753] border-y-[9px] xl:border-y-10 border-y-transparent ml-1" />
                     </div>
                   </div>
                 </div>
@@ -165,8 +164,8 @@ export default function AccommodationPage() {
 
           </div>
         </section>
-
       </div>
+
     </>
   );
 }

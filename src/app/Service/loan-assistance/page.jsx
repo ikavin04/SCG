@@ -4,6 +4,7 @@ import Image from "next/image";
 import SecondaryButton from "../../../components/SecondaryButton";
 import LoanCard from "../../../components/LoanCard";
 import HorizondalDashed from "../../../components/HorizondalDashed";
+import YellowCTA from "../../../components/YellowCTA";
 
 export default function LoansHero() {
   const partners = [
@@ -29,8 +30,8 @@ export default function LoansHero() {
       {/* ================= HERO SECTION ================= */}
       <section className="w-full flex justify-center py-7 xl:py-10">
         <div className="
-          w-full max-w-[1300px]
-          min-h-[260px] xl:min-h-[502px]
+          w-full max-w-325
+          min-h-65 xl:min-h-125.5
           bg-[#ECECF2]
           border border-[#D9D9D9]
           rounded-[10px]
@@ -39,14 +40,14 @@ export default function LoansHero() {
         ">
 
           {/* LEFT CONTENT */}
-          <div className="p-7 xl:pl-[60px] xl:pr-4 xl:py-[60px] w-full xl:w-[650px] relative z-10">
+          <div className="p-7 xl:pl-15 xl:pr-4 xl:py-15 w-full xl:w-162.5 relative z-10">
 
             {/* Heading: 18px mobile → 42px desktop */}
             <h1 className="
               text-[18px] xl:text-[42px]
               font-semibold
               text-[#1F1753]
-              leading-[26px] xl:leading-[54px]
+              leading-6.5 xl:leading-13.5
             ">
               Never Run Out of Funds While You Study Overseas
             </h1>
@@ -56,9 +57,9 @@ export default function LoansHero() {
               mt-7 xl:mt-10
               text-[14px] xl:text-[20px]
               text-[#1F1753]
-              leading-[20px] xl:leading-[30px]
+              leading-5 xl:leading-7.5
               font-semibold
-              max-w-[480px]
+              max-w-120
             ">
               Our loans are designed with no credit check or credit score
               requirement, offering students a stress-free financing solution
@@ -88,13 +89,13 @@ export default function LoansHero() {
               <SecondaryButton
                 text="Check Your Eligibility"
                 size="small"
-                className="xl:text-[16px] xl:h-[56px] xl:px-[40px]"
+                className="xl:text-[16px] xl:h-14 xl:px-10"
               />
             </div>
           </div>
 
           {/* RIGHT IMAGE — Mobile (stacked below, flush to edges) */}
-          <div className="relative w-full h-[240px] xl:hidden overflow-hidden">
+          <div className="relative w-full h-60 xl:hidden overflow-hidden">
             <Image
               src="/service/loan-hero.png"
               alt="Loan Illustration"
@@ -104,12 +105,12 @@ export default function LoansHero() {
           </div>
 
           {/* RIGHT IMAGE — Desktop (absolute positioned, flush to right & bottom) */}
-          <div className="hidden xl:block absolute right-0 bottom-0 w-[620px] h-[540px]">
+          <div className="hidden xl:block absolute right-0 bottom-0 w-155 h-135">
             <Image
               src="/service/loan-hero.png"
               alt="Loan Illustration"
               fill
-              className="object-contain object-right-bottom"
+              className="object-contain object-bottom-right"
               priority
             />
           </div>
@@ -118,14 +119,14 @@ export default function LoansHero() {
 
       {/* ================= WHY SECTION ================= */}
       <section className="w-full py-7 xl:py-10">
-        <div className="w-full max-w-[1300px] mx-auto">
-          <div className="max-w-[620px]">
+        <div className="w-full max-w-325 mx-auto">
+          <div className="max-w-155">
 
-            <h2 className="text-[20px] xl:text-[28px] font-bold leading-[28px] xl:leading-[36px] text-[#1F1753]">
+            <h2 className="text-[20px] xl:text-[28px] font-bold leading-7 xl:leading-9 text-[#1F1753]">
               Why Education Loan with Students Choice Global?
             </h2>
 
-            <p className="mt-7 xl:mt-10 text-[14px] xl:text-[18px] leading-[22px] xl:leading-[27px] text-black">
+            <p className="mt-7 xl:mt-10 text-[14px] xl:text-[18px] leading-5.5 xl:leading-6.75 text-black">
               Are you dreaming of pursuing an international education, but
               financial constraints stand in your way? We would be your
               trusted partner on this educational journey.
@@ -135,7 +136,7 @@ export default function LoansHero() {
               <h3 className="text-[16px] xl:text-[20px] font-semibold text-[#1F1753]">
                 1. Trusted Expertise
               </h3>
-              <p className="mt-2 xl:mt-4 text-[14px] xl:text-[18px] leading-[22px] xl:leading-[27px] text-black">
+              <p className="mt-2 xl:mt-4 text-[14px] xl:text-[18px] leading-5.5 xl:leading-6.75 text-black">
                 Students Choice Global has fulfilled the global education dreams
                 of over 10,000 students.
               </p>
@@ -145,7 +146,7 @@ export default function LoansHero() {
               <h3 className="text-[16px] xl:text-[20px] font-semibold text-[#1F1753]">
                 2. Strong Financing Partners
               </h3>
-              <p className="mt-2 xl:mt-4 text-[14px] xl:text-[18px] leading-[22px] xl:leading-[27px] text-black">
+              <p className="mt-2 xl:mt-4 text-[14px] xl:text-[18px] leading-5.5 xl:leading-6.75 text-black">
                 Our financing partners have sanctioned over 100 Crore INR in education loans.
               </p>
             </div>
@@ -156,7 +157,7 @@ export default function LoansHero() {
 
       {/* ================= PARTNERS GRID ================= */}
       <section className="w-full py-7 xl:py-10 flex justify-center">
-        <div className="w-full max-w-[1300px]">
+        <div className="w-full max-w-325">
           <div className="
             grid
             grid-cols-2
@@ -178,19 +179,19 @@ export default function LoansHero() {
       </section>
 
            {/* ================= TESTIMONIAL SECTION ================= */}
-      <section className="w-full  flex justify-center pb-[120px] px-4 py-[120px]">
-        <div className="w-full max-w-[1300px]">
+      <section className="w-full  flex justify-center pb-30 px-4 py-30">
+        <div className="w-full max-w-325">
 
-          <h2 className="text-center font-space text-[20px] md:text-[36px] font-semibold text-[#1F1753] leading-[28px] md:leading-[40px]">
+          <h2 className="text-center font-space text-[20px] md:text-[36px] font-semibold text-[#1F1753] leading-7 md:leading-10">
             Hear From Our Students
           </h2>
 
           {/* VIDEO GRID */}
-          <div className="mt-[32px] md:mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[12px] md:gap-[32px] place-items-center md:place-items-start">
+          <div className="mt-8 md:mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-8 place-items-center md:place-items-start">
             {[1, 2, 3].map((num) => (
               <div
                 key={num}
-                className="relative w-full max-w-[300px] md:max-w-none md:w-[320px] lg:w-[373px] rounded-[16px] overflow-hidden"
+                className="relative w-full max-w-75 md:max-w-none md:w-[320px] lg:w-93.25 rounded-2xl overflow-hidden"
                 style={{ aspectRatio: "300 / 238.06" }}
               >
                 <img
@@ -209,6 +210,14 @@ export default function LoansHero() {
 
         </div>
       </section>
+      {/* ================= HORIZONTAL DIVIDER ================= */}
+      <HorizondalDashed />
+
+      {/* ================= YELLOW CTA SECTION ================= */}
+      <div className="px-full">
+          <YellowCTA />
+      </div>
+
 
     </div>
   );

@@ -9,7 +9,7 @@ import YellowCTA from "@/components/YellowCTA";
 
 const medicalCourses = [
   {
-    title: "Bachelor of Medicine and Bachelor of Science (MBBS)",
+    title: "Bachelor of Medicine and Bachelor of Surgery (MBBS)",
     duration: "4.5 Years + 1 Year (Internship)",
     tuition: "7–25 lakh/yr",
     buttonText: "Book Free MBBS Counselling",
@@ -21,25 +21,25 @@ const medicalCourses = [
     buttonText: "Book Free BDS Counselling",
   },
   {
-    title: "Bachelor of Ayurvedic Medicine & Surgery (BAMS)",
+    title: "Bachelor of Ayurvedic Medicine and Surgery (BAMS)",
     duration: "5.5 Years + 1 Year (Internship)",
     tuition: "2–8 lakh/yr",
     buttonText: "Book Free BAMS Counselling",
   },
   {
-    title: "Bachelor in Pharmacy (BPharm)",
+    title: "Bachelor of Pharmacy (B.Pharm)",
     duration: "4 Years",
     tuition: "80,000 – 2 lakh/yr",
     buttonText: "Book Free BPharm Counselling",
   },
   {
-    title: "Bachelor of Homeopathy Medicine & Surgery (BHMS)",
+    title: "Bachelor of Homeopathic Medicine and Surgery (BHMS)",
     duration: "4.5 Years + 1 Year (Internship)",
     tuition: "7–25 lakh/yr",
     buttonText: "Book Free BHMS Counselling",
   },
   {
-    title: "Bachelor of Vocational Training (MLT)",
+    title: "Bachelor of Medical Laboratory Technology (BMLT)",
     duration: "3 Years",
     tuition: "40,000–1.5 lakh/yr",
     buttonText: "Book Free MLT Counselling",
@@ -51,7 +51,7 @@ const medicalCourses = [
     buttonText: "Book Free BPT Counselling",
   },
   {
-    title: "Bachelor of Veterinary Sciences & Animal Husbandry (B.V.sc., & AH)",
+    title: "Bachelor of Veterinary Science & Animal Husbandry (B.V.Sc & A.H)",
     duration: "4.5 Years + 1 Year (Internship)",
     tuition: "30,000–2.5 lakh/yr",
     buttonText: "Book Free B.V.sc.&AH Counselling",
@@ -63,7 +63,7 @@ const medicalCourses = [
     buttonText: "Book Free B.Optom Counselling",
   },
   {
-    title: "Bachelor of Nursing",
+    title: "Bachelor of Nursing (B.Sc Nursing)",
     duration: "4 Years + 6 Months (Internship)",
     tuition: "1–2.5 lakh/yr",
     buttonText: "Book Free B.Nursing Counselling",
@@ -105,8 +105,8 @@ export default function MedicalCoursesPage() {
       </div>
 
       {/* ================= COURSE CARDS ================= */}
-      <div className="pb-[40px] lg:pb-[80px] px-[12px] lg:px-0 flex justify-center">
-        <div className="w-full max-w-[1300px] flex flex-col gap-[12px] lg:gap-[60px]">
+      <div className="pb-10 lg:pb-20 px-3 lg:px-0 flex justify-center">
+        <div className="w-full max-w-325 flex flex-col gap-3 lg:gap-15">
 
           {medicalCourses.map((course, index) => (
             <CourseInfoCard
@@ -127,8 +127,8 @@ export default function MedicalCoursesPage() {
       </div>
 
       {/* ================= TESTIMONIAL SECTION ================= */}
-      <section className="w-full  flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
-        <div className="w-full max-w-[1300px] px-[12px] lg:px-0">
+      <section className="w-full  flex justify-center pt-15 lg:pt-22.5 pb-20 lg:pb-30">
+        <div className="w-full max-w-325 px-3 lg:px-0">
 
           <h2
             className="
@@ -138,17 +138,9 @@ export default function MedicalCoursesPage() {
               lg:text-[36px]
               font-semibold
               text-[#1F1753]
-              leading-[28px]
-              md:leading-[32px]
-              text-center 
-              text-[20px] 
-              md:text-[24px] 
-              lg:text-[36px] 
-              font-semibold 
-              text-[#1F1753] 
-              leading-[28px] 
-              md:leading-[32px] 
-              lg:leading-[40px]
+              leading-7
+              md:leading-8 
+              lg:leading-10
             "
           >
             Hear From Our Students
@@ -161,7 +153,7 @@ export default function MedicalCoursesPage() {
               grid-cols-1
               sm:grid-cols-2
               lg:grid-cols-3
-              gap-[24px] lg:gap-[32px]
+              gap-6 lg:gap-8
             "
           >
             {[1, 2, 3].map((num) => (
@@ -170,11 +162,11 @@ export default function MedicalCoursesPage() {
                 className="
                   relative
                   w-full
-                  h-[220px]
-                  sm:h-[240px]
-                  md:h-[260px]
-                  lg:h-[296px]
-                  rounded-[16px]
+                  h-55
+                  sm:h-60
+                  md:h-65
+                  lg:h-74
+                  rounded-2xl
                   overflow-hidden
                 "
               >
@@ -186,8 +178,8 @@ export default function MedicalCoursesPage() {
                   className="object-cover"
                 />
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-[60px] h-[60px] lg:w-[70px] lg:h-[70px] bg-white rounded-full flex items-center justify-center shadow-md">
-                    <div className="w-0 h-0 border-l-[14px] lg:border-l-[16px] border-l-[#1F1753] border-y-[9px] lg:border-y-[10px] border-y-transparent ml-1" />
+                  <div className="w-15 h-15 lg:w-17.5 lg:h-17.5 bg-white rounded-full flex items-center justify-center shadow-md">
+                    <div className="w-0 h-0 border-l-14 lg:border-l-16 border-l-[#1F1753] border-y-[9px] lg:border-y-10 border-y-transparent ml-1" />
                   </div>
                 </div>
               </div>
@@ -201,7 +193,7 @@ export default function MedicalCoursesPage() {
       <HorizondalDashed />
 
       {/* ================= YELLOW CTA SECTION ================= */}
-      <div className="px-full">
+      <div className="w-full">
           <YellowCTA />
       </div>
 
