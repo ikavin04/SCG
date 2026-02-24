@@ -61,21 +61,21 @@ function TimeLine() {
         0,
       );
 
-      dotsRef.current.forEach((dot) => {
-        gsap.fromTo(
-          dot,
-          { scale: 0 },
-          {
-            scale: 1,
-            ease: "power2.out",
-            scrollTrigger: {
-              trigger: dot.parentElement,
-              start: "top 75%",
-              toggleActions: "play none none reverse",
-            },
-          },
-        );
-      });
+    dotsRef.current.forEach((dot) => {
+  gsap.fromTo(
+    dot,
+    { scale: 0 },
+    {
+      scale: 1,
+      ease: "power2.out",
+      scrollTrigger: {
+        trigger: dot.parentElement,
+        start: "top 75%",
+        toggleActions: "play none none reverse",
+      },
+    }
+  );
+});
     }, containerRef);
 
     return () => ctx.revert();
@@ -86,28 +86,24 @@ function TimeLine() {
       title: "Get 1-on-1 Counselling from our experts",
       discription:
         "Let’s discuss about your vision on your Course & University",
-        btnTxt:"Let’s discuss"
     },
     {
       steps: "Matchmaking",
       title: "Find your ideal university and course",
       discription:
         "Share your academic profile to receive tailored university and course recommendations.",
-        btnTxt:"Get Your Matches"
     },
     {
       steps: "Expert Guidance & Application Support",
       title: "Personalized counseling and seamless application process",
       discription:
         "Connect with mentors for advice on university selection and application strategies. They'll assist in organizing and submitting required documents.",
-        btnTxt:"Talk to an expert"
     },
     {
       steps: "Admission Process",
       title: "Personalized counseling and seamless application process",
       discription:
         "From entrance guidance and document preparation to counselling rounds and seat confirmation, receive end‑to‑end help to join the best‑fit college.",
-        btnTxt:"Talk to an expert"
     },
   ];
   const abroad = [
@@ -116,42 +112,36 @@ function TimeLine() {
       title: "Discuss about your idea on Courses & University",
       discription:
         "Let’s discuss about your vision on your Course & University",
-        btnTxt:"Let’s discuss"
     },
     {
       steps: "Matchmaking",
       title: "Find your ideal university and course",
       discription:
         "Share your academic profile to receive tailored university and course recommendations.",
-          btnTxt:"Get Your Matches"
     },
     {
       steps: "Expert Guidance & Application Support",
       title: "Personalized counseling and seamless application process",
       discription:
         "Connect with mentors for advice on university selection and application strategies. They'll assist in organizing and submitting required documents.",
-          btnTxt:"Talk to an expert"
     },
     {
       steps: "Visa, Accommodation & Travel Arrangements",
       title: "Navigate visas, secure housing, and plan your journey",
       discription:
         "Apply for your student visa, arrange accommodation, and book your flights to align with your program's start date.",
-         btnTxt:"Get Visa Assistance"
     },
     {
       steps: "Pre-Departure Preparation & Orientation",
       title: "Prepare for your new academic journey",
       discription:
         "Attend pre-departure orientations to familiarize yourself with your destination's cultural and academic environment. Participate in university orientation programs upon arrival.",
-        btnTxt:"Begin Your Journey"
     },
     {
       steps: "Complete Settlement Assistance",
       title: "Settle with guided support",
       discription:
         "Land & get full support with guided university registration, hostel allotment, SIM and bank setup, plus we help buying all essential accessories for student life.",
-        btnTxt:"Get Settlement Support"
     },
   ];
 
@@ -218,10 +208,10 @@ function TimeLine() {
                     <div className="absolute inset-0 bg-gray-200 rounded-full " />
 
                     {/* Blue animated Dot */}
-                    <div
-                      ref={addToDotsRef}
-                      className="absolute inset-0 bg-[#7899CF] rounded-full scale-0"
-                    />
+                   <div
+  ref={addToDotsRef}
+  className="absolute inset-0 bg-[#7899CF] rounded-full scale-0"
+/>
                   </div>
 
                   {/* Content */}
@@ -241,8 +231,13 @@ function TimeLine() {
                     </p>
 
                     <SecondaryButton
+<<<<<<< HEAD
                       text={value.btnTxt }
                       className="mt-5 w-30 h-10 text-[12px] md:text-[16px]  md:w-55 md:h-15 font-semibold"
+=======
+                      text="Let’s discuss"
+                      className="mt-5 w-30 h-10  md:w-55 md:h-15 font-semibold"
+>>>>>>> main
                     />
                   </div>
                 </div>

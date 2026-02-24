@@ -10,14 +10,14 @@ function VerticalDashed({ position = "both" }) {
     <>
       {(position === "left" || position === "both") && (
         <div
-          className="absolute left-4 md:left-20 top-0 bottom-0 w-px"
+          className="absolute left-4 md:left-20 top-0 bottom-0 w-px z-10"
           style={lineStyle}
         />
       )}
 
       {(position === "right" || position === "both") && (
         <div
-          className="absolute right-4 md:right-20 top-0 bottom-0 w-px"
+          className="absolute right-4 md:right-20 top-0 bottom-0 w-px z-10"
           style={lineStyle}
         />
       )}

@@ -42,18 +42,13 @@ export default function Home() {
       <Hero />
       <HorizondalDashed />
       <Partners />
-      <HorizondalDashed />
-      <TimeLine />
       <Testimonialssection />
-      <HorizondalDashed />
+      <Faq />
+      <Blogs />
       <WebinarEvents />
       <HorizondalDashed />
       <ContactUS />
-      <HorizondalDashed />
-      <HorizondalDashed />
-      <Faq />
-      <HorizondalDashed />
-      <Blogs />
+      
     </>
   );
 }
