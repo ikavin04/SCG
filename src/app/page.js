@@ -16,10 +16,18 @@ import Blogs from "@/components/Blogs";
 import WebinarEvents from "@/components/WebinarEvents";
 import YellowCTA from "@/components/YellowCTA";
 import TimeLine from "@/components/TimeLine";
-import Footer from "@/components/Footer";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 export default function Home() {
+ 
   const [selectedService, setSelectedService] = useState("");
+
+  const isToggle = useSelector((state)=>state.model)
+  const dispatch = useDispatch()
+  console.log(isToggle.value, "kkkk")
+
   const Data = [
     "Study Abroad - MBBS",
     "Medical Courses - India",
@@ -30,16 +38,15 @@ export default function Home() {
   ];
   return (
     <>
-      {/* <Navbar /> */}
-     <Hero />
+      {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
+      <Hero />
       <HorizondalDashed />
       <Partners />
       <Testimonialssection />
       <Faq />
       <Blogs />
       <WebinarEvents />
-      <YellowCTA />
-      <TimeLine />
+      <HorizondalDashed />
       <ContactUS />
       
     </>

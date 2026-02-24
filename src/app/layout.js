@@ -22,7 +22,7 @@ export default function RootLayout({ children }) {
         <ReducProvider>
           {/* Dashed Lines at body level */}
           <VeritcalDashed />
-
+          
           <div className="relative z-10 border-x border-transparent">
             <Navbar />
             {children}
