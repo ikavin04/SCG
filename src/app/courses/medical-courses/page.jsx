@@ -83,11 +83,11 @@ export default function MedicalCoursesPage() {
             <SearchBar placeholder="Search your Medical Course" />
           </div>
 
-          <div className="hidden md:block mt-10 px-3 lg:px-0">
+          <div className="hidden md:block mt-10 px-3 lg:px-12">
             <BreadCrumd />
           </div>
 
-          <div className="px-7 lg:px-0">
+          <div className="px-7 lg:px-12">
             <h1
               className="
                 mt-6 md:mt-8
