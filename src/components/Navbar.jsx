@@ -192,6 +192,7 @@ function MegaMenu({ categories }) {
               href={active.route[i]}
               className={`text-black text-[18px] font-normal py-2.5 border-b border-transparent hover:underline 
                 transition-colors ${poppins.className}`}
+              onClick={() => setOpenIndex(null)}
             >
               {item}
             </Link>
