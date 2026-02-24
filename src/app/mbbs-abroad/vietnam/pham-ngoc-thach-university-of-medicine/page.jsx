@@ -7,6 +7,9 @@ import seuImg from "@/assets/university/Vietnam/Pham Ngoc Thach.png";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
 import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 const whyFirstLine = "PNTU offers WHO/NMC-recognized MBBS with affordable fees under $4,000/year, high-quality training, and modern facilities in a vibrant city. It emphasizes practical skills, research, and global standards, ideal for Indian students seeking Asian medical education.";
 
@@ -41,8 +44,11 @@ export default function phamUniversityPage() {
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
+  const isToggle = useSelector((state)=>state.model)
+  const dispatch = useDispatch()
   return (
+    <>
+      {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
     <div className="min-h-screen pt-23">
       <HorizondalDashed />
 
@@ -156,5 +162,6 @@ export default function phamUniversityPage() {
       </div>
 
     </div>
+    </>
   );
 }
