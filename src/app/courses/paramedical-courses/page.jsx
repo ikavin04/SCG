@@ -21,12 +21,12 @@ export default function ParamedicalCoursesPage() {
           </div>
 
           {/* BreadCrumb — hidden on mobile */}
-          <div className="hidden md:block mt-[40px] px-[12px] lg:px-0">
+          <div className="hidden md:block mt-[40px] px-[12px] lg:px-12">
             <BreadCrumd />
           </div>
 
           {/* Heading — own div with 12px padding on mobile */}
-          <div className="px-[28px] lg:px-0">
+          <div className="px-[28px] lg:px-12">
             <h1
               className="
                 mt-[24px] md:mt-[32px]
