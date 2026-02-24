@@ -238,6 +238,7 @@ export default function EngineeringCoursesPage() {
           <div
             className="
               mt-10 lg:mt-14
+                mx-4 md:mx-0
               grid
               grid-cols-1 sm:grid-cols-2 lg:grid-cols-3
               gap-[12px] lg:gap-[32px]

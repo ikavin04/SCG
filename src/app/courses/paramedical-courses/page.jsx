@@ -148,7 +148,7 @@ export default function ParamedicalCoursesPage() {
       </div>
 
       {/* ================= TESTIMONIAL SECTION ================= */}
-      <section className="w-full bg-white flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
+      <section className="w-full flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
         <div className="w-full max-w-[1300px] px-[12px] lg:px-0">
 
           <h2
@@ -166,6 +166,7 @@ export default function ParamedicalCoursesPage() {
           <div
             className="
               mt-10 lg:mt-14
+                mx-4 md:mx-0
               grid
               grid-cols-1 sm:grid-cols-2 lg:grid-cols-3
               gap-[12px] lg:gap-[32px]

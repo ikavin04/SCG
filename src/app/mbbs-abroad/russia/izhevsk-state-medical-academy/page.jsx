@@ -62,13 +62,13 @@ export default function IzhevskUniversityPage() {
 
       {/* ================= MAIN CONTENT ================= */}
       <div className="px-4">
-        <div className="max-w-330 mx-auto pt-25 md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-10">
+        <div className="max-w-330 mx-auto pt-5 md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-10">
 
           {/* ================= LEFT SECTION ================= */}
           <div className="px-3 md:px-0" ref={leftColRef}>
 
             {/* RESPONSIVE IMAGE */}
-            <div className="relative w-[320px] h-59.75 md:w-full md:h-87.5 lg:h-100 rounded-xl overflow-hidden mx-auto md:mx-0">
+            <div className="relative w-90 h-59.75 md:w-full md:h-87.5 lg:h-100 rounded-xl overflow-hidden mx-auto md:mx-0">
               <Image
                 src={seuImg}
                 alt="N.P. Ogarev Mordovia State University"

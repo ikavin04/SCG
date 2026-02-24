@@ -45,7 +45,7 @@ function Testimonialssection() {
 
   return (
     <>
-    <div>
+    <div className="pt-10 md:pt-30">
       <HeadingComponent text="Wall of love" className="px-12.5 text-[20px]"/>
       <p className="text-center text-[18px]  md:text-[56px] md:w-219.75 mx-auto
        text-[#1F1753] font-bold mt-10 mb-6 w-78.5 md:mt-15 md:mb-20">We helped over 10,000 Students select right course & college</p>

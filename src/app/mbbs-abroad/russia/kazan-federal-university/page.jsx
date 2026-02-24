@@ -62,13 +62,13 @@ export default function kazanUniversityPage() {
 
       {/* ================= MAIN CONTENT ================= */}
       <div className="px-4">
-        <div className="max-w-[1320px] mx-auto pt-[100px] md:pt-[40px] grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-[40px]">
+        <div className="max-w-[1320px] mx-auto pt-5 md:pt-[40px] grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-[40px]">
 
           {/* ================= LEFT SECTION ================= */}
           <div className="px-[12px] md:px-0" ref={leftColRef}>
 
             {/* RESPONSIVE IMAGE */}
-            <div className="relative w-[320px] h-[239px] md:w-full md:h-[350px] lg:h-[400px] rounded-[12px] overflow-hidden mx-auto md:mx-0">
+            <div className="relative w-[360px] h-[239px] md:w-full md:h-[350px] lg:h-[400px] rounded-[12px] overflow-hidden mx-auto md:mx-0">
               <Image
                 src={seuImg}
                 alt="N.P. Ogarev Mordovia State University"

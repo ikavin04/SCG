@@ -42,6 +42,9 @@ export default function Home() {
       <Hero />
       <HorizondalDashed />
       <Partners />
+        <HorizondalDashed />
+      <TimeLine />
+        <HorizondalDashed />
       <Testimonialssection />
       <Faq />
       <Blogs />

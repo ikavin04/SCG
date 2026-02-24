@@ -158,6 +158,7 @@ export default function MedicalCoursesPage() {
             className="
               mt-10 lg:mt-14
               grid
+              mx-4 md:mx-0
               grid-cols-1
               sm:grid-cols-2
               lg:grid-cols-3

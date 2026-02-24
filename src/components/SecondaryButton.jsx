@@ -22,16 +22,10 @@ export default function SecondaryButton({
   const [open, setOpen] = useState(false);
     const dispatch = useDispatch()
   return (
-<<<<<<< HEAD
     <>
       <button
         onClick={() => { dispatch(toggleModel())  }}
         className={`                          
-=======
-    <button
-      onClick={onClick}
-      className={`
->>>>>>> main
         flex
         items-center
         justify-center
