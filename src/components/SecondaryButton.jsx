@@ -12,19 +12,25 @@ export default function SecondaryButton({
   className = "",
 }) {
   const sizeStyles = {
-    tiny:   "text-[12px] px-[10px] min-h-[40px] lg:text-[14px] lg:px-[20px] lg:min-h-[32px]",
-    small:  "text-[12px] px-[10px] min-h-[40px] lg:text-[14px] lg:px-[24px] lg:min-h-[40px]",
-    medium: "text-[12px] px-[10px] min-h-[40px] lg:text-[16px] lg:px-[32px] lg:min-h-[50px]",
-    large:  "text-[12px] px-[10px] min-h-[40px] lg:text-[18px] lg:px-[36px] lg:min-h-[60px]",
-    xlarge: "text-[12px] px-[10px] min-h-[40px] lg:text-[20px] lg:px-[40px] lg:min-h-[70px]",
+    tiny: "text-[12px] px-[10px] min-h-[40px] lg:text-[14px] lg:px-[20px] lg:min-h-[32px]",
+    small:
+      "text-[12px] px-[10px] min-h-[40px] lg:text-[14px] lg:px-[24px] lg:min-h-[40px]",
+    medium:
+      "text-[12px] px-[10px] min-h-[40px] lg:text-[16px] lg:px-[32px] lg:min-h-[50px]",
+    large:
+      "text-[12px] px-[10px] min-h-[40px] lg:text-[18px] lg:px-[36px] lg:min-h-[60px]",
+    xlarge:
+      "text-[12px] px-[10px] min-h-[40px] lg:text-[20px] lg:px-[40px] lg:min-h-[70px]",
   };
 
   const [open, setOpen] = useState(false);
-    const dispatch = useDispatch()
+  const dispatch = useDispatch();
   return (
     <>
       <button
-        onClick={() => { dispatch(toggleModel())  }}
+        onClick={() => {
+          dispatch(toggleModel());
+        }}
         className={`                          
         flex
         items-center
@@ -43,13 +49,7 @@ export default function SecondaryButton({
         hover:bg-[#1F1753]
         hover:text-white
         hover:border-[#1F1753]
-<<<<<<< HEAD
         cursor-pointer
-=======
-        whitespace-normal
-        break-words
-        ${sizeStyles[size] ?? sizeStyles.medium}
->>>>>>> main
         ${className}
       `}
       >
