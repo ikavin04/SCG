@@ -4,11 +4,19 @@ import Image from "next/image";
 import SecondaryButton from "../../../components/SecondaryButton";
 import BreadCrumd from "../../../components/BreadCrumd";
 import HorizondalDashed from "../../../components/HorizondalDashed";
+import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 export default function VisaAssistancePage() {
+  const isToggle = useSelector((state)=>state.model)
+  const dispatch = useDispatch()
   return (
     <>
+    
       <div className="pt-23">
+        {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
         <HorizondalDashed />
       </div>
 
@@ -29,23 +37,24 @@ export default function VisaAssistancePage() {
 
               {/* LEFT CONTENT */}
               <div className="w-full xl:w-[60%] flex flex-col">
-                <h1 className="font-space text-[42px] font-semibold text-[#1F1753] leading-[54px] max-w-[522px]">
+                <h1 className="font-space text-[42px] font-semibold text-[#1F1753] leading-13.5 max-w-130.5">
                   Student Visa Assistance
                 </h1>
                 {/* Gap: 40px desktop */}
-                <p className="mt-10 font-space text-[20px] font-medium text-[#1F1753] leading-[30px] max-w-[461px]">
+                <p className="mt-10 font-space text-[20px] font-medium text-[#1F1753] leading-7.5 max-w-115.25">
                   Our experienced and free support will help you navigate through
                   the complexities of visas and immigration requirements.
                 </p>
                 {/* Gap: 40px desktop */}
                 <div className="mt-10">
-                  <SecondaryButton text="Get Visa Services" size="medium" />
+                  <SecondaryButton text="Get Visa Services" 
+                  className="w-[270px] h-[60px]" />
                 </div>
               </div>
 
               {/* RIGHT IMAGE — desktop */}
               <div className="hidden xl:flex w-full xl:w-[50%] justify-end">
-                <div className="relative w-[450px] h-[394px]">
+                <div className="relative w-112.5 h-98.5">
                   <Image
                     src="/service/visa-hero.png"
                     alt="Visa Assistance"
@@ -60,11 +69,11 @@ export default function VisaAssistancePage() {
 
           {/* HERO CARD — mobile only */}
           <div className="xl:hidden w-full bg-[#ECECF2] rounded-[20px] px-7 pt-7 pb-0 flex flex-col">
-            <h1 className="font-space text-[18px] font-semibold text-[#1F1753] leading-[26px]">
+            <h1 className="font-space text-[18px] font-semibold text-[#1F1753] leading-6.5">
               Student Visa Assistance
             </h1>
             {/* Gap: 28px mobile */}
-            <p className="mt-7 font-space text-[14px] text-[#1F1753] leading-[20px]">
+            <p className="mt-7 font-space text-[14px] text-[#1F1753] leading-5">
               Our experienced and free support will help you navigate through
               the complexities of visas and immigration requirements.
             </p>
@@ -73,7 +82,7 @@ export default function VisaAssistancePage() {
               <SecondaryButton text="Get Visa Services" size="medium" className="w-full" />
             </div>
             {/* Image flush to bottom — 28px gap above */}
-            <div className="relative w-full h-[220px] mt-7 overflow-hidden rounded-b-[20px]">
+            <div className="relative w-full h-55 mt-7 overflow-hidden rounded-b-[20px]">
               <Image
                 src="/service/visa-hero.png"
                 alt="Visa Assistance"
@@ -87,7 +96,7 @@ export default function VisaAssistancePage() {
 
         {/* ================= HOW IT WORKS ================= */}
         <section className="w-full flex justify-center py-7 xl:py-10">
-          <div className="w-full max-w-[1250px]">
+          <div className="w-full max-w-312.5">
 
             <h2 className="font-space text-[20px] xl:text-[28px] font-semibold text-[#1F1753]">
               How it Works?
@@ -101,7 +110,7 @@ export default function VisaAssistancePage() {
                 "Application Process for Study Abroad",
                 "Preparing for a Study Abroad Interview",
               ].map((item, index) => (
-                <p key={index} className="font-space text-[13px] xl:text-[16px] text-[#1F1753] leading-[20px] xl:leading-[24px]">
+                <p key={index} className="font-space text-[13px] xl:text-[16px] text-[#1F1753] leading-5 xl:leading-6">
                   {index + 1}. {item}
                 </p>
               ))}
@@ -112,7 +121,7 @@ export default function VisaAssistancePage() {
 
         {/* ================= STUDENT VISA SERVICES ================= */}
         <section className="w-full flex justify-center py-7 xl:py-10">
-          <div className="w-full max-w-[1250px]">
+          <div className="w-full max-w-312.5">
 
             <h2 className="font-space text-[20px] xl:text-[28px] font-semibold text-[#1F1753]">
               Student Visa Services
@@ -148,12 +157,12 @@ export default function VisaAssistancePage() {
               ].map((card, i) => (
                 <div
                   key={i}
-                  className="bg-[#C2C3DB] rounded-[12px] p-7 xl:p-6 w-full xl:min-h-[250px]"
+                  className="bg-[#C2C3DB] rounded-xl p-7 xl:p-6 w-full xl:min-h-62.5"
                 >
                   <h3 className="font-space text-[16px] xl:text-[20px] font-semibold text-[#1F1753]">
                     {card.title}
                   </h3>
-                  <p className="mt-7 xl:mt-4 font-poppins text-[14px] xl:text-[16px] leading-[22px] text-[#333]">
+                  <p className="mt-7 xl:mt-4 font-poppins text-[14px] xl:text-[16px] leading-5.5 text-[#333]">
                     {card.body}
                   </p>
                 </div>
@@ -165,7 +174,7 @@ export default function VisaAssistancePage() {
 
         {/* ================= TYPES OF VISA ASSISTANCE ================= */}
         <section className="w-full flex justify-center py-7 xl:py-10">
-          <div className="w-full max-w-[1250px]">
+          <div className="w-full max-w-312.5">
 
             <h2 className="font-space text-[20px] xl:text-[28px] font-semibold text-[#1F1753]">
               Types of Visa Assistance
@@ -193,9 +202,9 @@ export default function VisaAssistancePage() {
                   body: "A graduation ceremony is a memorable event for all students. Do you want your parents or siblings to be near you when you graduate from Canada? Our firm can help you apply for this visa on behalf of your parents/siblings.",
                 },
               ].map((card, i) => (
-                <div key={i} className="flex flex-col gap-7 xl:gap-10 w-full max-w-[300px] xl:max-w-full">
+                <div key={i} className="flex flex-col gap-7 xl:gap-10 w-full max-w-75 xl:max-w-full">
                   <div
-                    className="relative w-full rounded-[12px] overflow-hidden"
+                    className="relative w-full rounded-xl overflow-hidden"
                     style={{ aspectRatio: "300 / 238.06" }}
                   >
                     <Image src={card.src} alt={card.alt} fill className="object-cover" />
@@ -204,7 +213,7 @@ export default function VisaAssistancePage() {
                     <h3 className="font-space text-[16px] xl:text-[20px] font-semibold text-[#1F1753]">
                       {card.title}
                     </h3>
-                    <p className="mt-7 xl:mt-4 font-poppins text-[14px] xl:text-[16px] leading-[22px] xl:leading-[24px] text-[#333333]">
+                    <p className="mt-7 xl:mt-4 font-poppins text-[14px] xl:text-[16px] leading-5.5 xl:leading-6 text-[#333333]">
                       {card.body}
                     </p>
                   </div>
@@ -217,9 +226,9 @@ export default function VisaAssistancePage() {
 
         {/* ================= TESTIMONIAL SECTION ================= */}
         <section className="w-full flex justify-center py-7 xl:py-10">
-          <div className="w-full max-w-[1250px]">
+          <div className="w-full max-w-312.5">
 
-            <h2 className="text-center font-space text-[20px] xl:text-[36px] font-semibold text-[#1F1753] leading-[28px] xl:leading-[40px]">
+            <h2 className="text-center font-space text-[20px] xl:text-[36px] font-semibold text-[#1F1753] leading-7 xl:leading-10">
               Hear From Our Students
             </h2>
 
@@ -228,7 +237,7 @@ export default function VisaAssistancePage() {
               {[1, 2, 3].map((num) => (
                 <div
                   key={num}
-                  className="relative mx-auto w-full max-w-[300px] md:max-w-full h-[240px] xl:h-[296px] rounded-[16px] overflow-hidden"
+                  className="relative mx-auto w-full max-w-75 md:max-w-full h-60 xl:h-74 rounded-2xl overflow-hidden"
                 >
                   <img
                     src={`/students/video${num}.jpg`}
@@ -236,8 +245,8 @@ export default function VisaAssistancePage() {
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="w-[60px] h-[60px] xl:w-[70px] xl:h-[70px] bg-white rounded-full flex items-center justify-center shadow-md">
-                      <div className="w-0 h-0 border-l-[14px] xl:border-l-[16px] border-l-[#1F1753] border-y-[9px] xl:border-y-[10px] border-y-transparent ml-1" />
+                    <div className="w-15 h-15 xl:w-17.5 xl:h-17.5 bg-white rounded-full flex items-center justify-center shadow-md">
+                      <div className="w-0 h-0 border-l-14 xl:border-l-16 border-l-[#1F1753] border-y-[9px] xl:border-y-10 border-y-transparent ml-1" />
                     </div>
                   </div>
                 </div>
@@ -246,8 +255,12 @@ export default function VisaAssistancePage() {
 
           </div>
         </section>
+      
 
       </div>
+       <HorizondalDashed />
+      <YellowCTA/>
     </>
+    
   );
 }
