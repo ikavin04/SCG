@@ -1,132 +1,134 @@
 "use client";
 
+import Image from "next/image";
 import CourseInfoCard from "@/components/CourseCard";
+import SearchBar from "@/components/SearchBar";
+import BreadCrumd from "@/components/BreadCrumd";
+import HorizondalDashed from "@/components/HorizondalDashed";
+import YellowCTA from "@/components/YellowCTA";
+
+const medicalCourses = [
+  {
+    title: "Bachelor of Medicine and Bachelor of Science (MBBS)",
+    duration: "4.5 Years + 1 Year (Internship)",
+    tuition: "7–25 lakh/yr",
+    buttonText: "Book Free MBBS Counselling",
+  },
+  {
+    title: "Bachelor of Dental Surgery (BDS)",
+    duration: "4 Years + 1 Year (Internship)",
+    tuition: "2–10 lakh/yr",
+    buttonText: "Book Free BDS Counselling",
+  },
+  {
+    title: "Bachelor of Ayurvedic Medicine & Surgery (BAMS)",
+    duration: "5.5 Years + 1 Year (Internship)",
+    tuition: "2–8 lakh/yr",
+    buttonText: "Book Free BAMS Counselling",
+  },
+  {
+    title: "Bachelor in Pharmacy (BPharm)",
+    duration: "4 Years",
+    tuition: "80,000 – 2 lakh/yr",
+    buttonText: "Book Free BPharm Counselling",
+  },
+  {
+    title: "Bachelor of Homeopathy Medicine & Surgery (BHMS)",
+    duration: "4.5 Years + 1 Year (Internship)",
+    tuition: "7–25 lakh/yr",
+    buttonText: "Book Free BHMS Counselling",
+  },
+  {
+    title: "Bachelor of Vocational Training (MLT)",
+    duration: "3 Years",
+    tuition: "40,000–1.5 lakh/yr",
+    buttonText: "Book Free MLT Counselling",
+  },
+  {
+    title: "Bachelor of Physiotherapy (BPT)",
+    duration: "4 Years + 6 Months (Internship)",
+    tuition: "50,000–2.5 lakh/yr",
+    buttonText: "Book Free BPT Counselling",
+  },
+  {
+    title: "Bachelor of Veterinary Sciences & Animal Husbandry (B.V.sc., & AH)",
+    duration: "4.5 Years + 1 Year (Internship)",
+    tuition: "30,000–2.5 lakh/yr",
+    buttonText: "Book Free B.V.sc.&AH Counselling",
+  },
+  {
+    title: "Bachelor of Optometry (B.Optom)",
+    duration: "3 Years + 1 Year (Internship)",
+    tuition: "1–2.5 lakh/yr",
+    buttonText: "Book Free B.Optom Counselling",
+  },
+  {
+    title: "Bachelor of Nursing",
+    duration: "4 Years + 6 Months (Internship)",
+    tuition: "1–2.5 lakh/yr",
+    buttonText: "Book Free B.Nursing Counselling",
+  },
+];
 
 export default function MedicalCoursesPage() {
   return (
-    <div
-      className="
-        bg-white 
-        py-[50px] lg:py-[80px] 
-        space-y-[40px] lg:space-y-[60px]
-        px-4 lg:px-0
-      "
-    >
+    <div className="pt-23">
+      <HorizondalDashed />
 
-      {/* ================= ALL COURSE CARDS ================= */}
-      <CourseInfoCard
-        title="Bachelor of Medicine and Bachelor of Science (MBBS)"
-        items={[
-          { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-          { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-          { icon: "/icons/duration.png", label: "Duration", value: "4.5 Years + 1 Year (Internship)" },
-          { icon: "/icons/tuition.png", label: "Tuition Fee", value: "7–25 lakh/yr" },
-        ]}
-        buttonText="Book Free MBBS Counselling"
-      />
+      {/* ================= TOP SECTION ================= */}
+      <div className="pt-10 flex justify-center">
+        <div className="w-full max-w-325">
 
-      <CourseInfoCard
-        title="Bachelor of Dental Surgery (BDS)"
-        items={[
-          { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-          { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-          { icon: "/icons/duration.png", label: "Duration", value: "4 Years + 1 Year (Internship)" },
-          { icon: "/icons/tuition.png", label: "Tuition Fee", value: "2–10 lakh/yr" },
-        ]}
-        buttonText="Book Free BDS Counselling"
-      />
+          <div className="px-3 lg:px-0">
+            <SearchBar placeholder="Search your Medical Course" />
+          </div>
 
-      <CourseInfoCard
-        title="Bachelor of Ayurvedic Medicine & Surgery (BAMS)"
-        items={[
-          { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-          { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-          { icon: "/icons/duration.png", label: "Duration", value: "5.5 Years + 1 Year (Internship)" },
-          { icon: "/icons/tuition.png", label: "Tuition Fee", value: "2–8 lakh/yr" },
-        ]}
-        buttonText="Book Free BAMS Counselling"
-      />
+          <div className="hidden md:block mt-10 px-3 lg:px-12">
+            <BreadCrumd />
+          </div>
 
-      <CourseInfoCard
-        title="Bachelor in Pharmacy (BPharm)"
-        items={[
-          { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-          { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-          { icon: "/icons/duration.png", label: "Duration", value: "4 Years" },
-          { icon: "/icons/tuition.png", label: "Tuition Fee", value: "80,000 – 2 lakh/yr" },
-        ]}
-        buttonText="Book Free BPharm Counselling"
-      />
+          <div className="px-7 lg:px-12">
+            <h1
+              className="
+                mt-6 md:mt-8
+                mb-5 md:mb-8
+                text-[20px] md:text-[24px] lg:text-[36px]
+                font-semibold text-[#1F1753]
+                leading-7 md:leading-8 lg:leading-11
+              "
+            >
+              Medical Courses
+            </h1>
+          </div>
 
-      <CourseInfoCard
-        title="Bachelor of Homeopathy Medicine & Surgery (BHMS)"
-        items={[
-          { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-          { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-          { icon: "/icons/duration.png", label: "Duration", value: "4.5 Years + 1 Year (Internship)" },
-          { icon: "/icons/tuition.png", label: "Tuition Fee", value: "7-25 Lakh/yr" },
-        ]}
-        buttonText="Book Free BHMS Counselling"
-      />
+        </div>
+      </div>
 
-      <CourseInfoCard
-        title="Bachelor of Vocational Training (MLT)"
-        items={[
-          { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-          { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-          { icon: "/icons/duration.png", label: "Duration", value: "3 Years" },
-          { icon: "/icons/tuition.png", label: "Tuition Fee", value: "40,000–1.5 lakh/yr" },
-        ]}
-        buttonText="Book Free MLT Counselling"
-      />
+      {/* ================= COURSE CARDS ================= */}
+      <div className="pb-[40px] lg:pb-[80px] px-[12px] lg:px-0 flex justify-center">
+        <div className="w-full max-w-[1300px] flex flex-col gap-[12px] lg:gap-[60px]">
 
-      <CourseInfoCard
-        title="Bachelor of Physiotherapy (BPT)"
-        items={[
-          { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-          { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-          { icon: "/icons/duration.png", label: "Duration", value: "4 Years + 6 Months (Internship)" },
-          { icon: "/icons/tuition.png", label: "Tuition Fee", value: "50,000–2.5 lakh/yr" },
-        ]}
-        buttonText="Book Free BPT Counselling"
-      />
+          {medicalCourses.map((course, index) => (
+            <CourseInfoCard
+              key={index}
+              title={course.title}
+              items={[
+                { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
+                { icon: "/icons/degree.png",   label: "Degree",               value: "Under Graduate" },
+                { icon: "/icons/duration.png", label: "Duration",             value: course.duration },
+                { icon: "/icons/tuition.png",  label: "Tuition Fee",          value: course.tuition, note: "Subject to change" },
+              ]}
+              buttonText={course.buttonText}
+              mobileButtonText="Let's Discuss"
+            />
+          ))}
 
-      <CourseInfoCard
-        title="Bachelor of Veterinary Sciences & Animal Husbandry (B.V.sc., & AH)"
-        items={[
-          { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-          { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-          { icon: "/icons/duration.png", label: "Duration", value: "4.5 Years + 1 year (Internship)" },
-          { icon: "/icons/tuition.png", label: "Tuition Fee", value: "30,000–2.5 lakh/yr" },
-        ]}
-        buttonText="Book Free B.V.sc.&AH Counselling"
-      />
-
-      <CourseInfoCard
-        title="Bachelor of Optometry (B.Optom)"
-        items={[
-          { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-          { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-          { icon: "/icons/duration.png", label: "Duration", value: "3 Years + 1 year (Internship)" },
-          { icon: "/icons/tuition.png", label: "Tuition Fee", value: "1–2.5 lakh/yr" },
-        ]}
-        buttonText="Book Free B.Optom Counselling"
-      />
-
-      <CourseInfoCard
-        title="Bachelor of Nursing"
-        items={[
-          { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-          { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-          { icon: "/icons/duration.png", label: "Duration", value: "4 Years + 6 months (Internship)" },
-          { icon: "/icons/tuition.png", label: "Tuition Fee", value: "1–2.5 lakh/yr" },
-        ]}
-        buttonText="Book Free B.Nursing Counselling"
-      />
+        </div>
+      </div>
 
       {/* ================= TESTIMONIAL SECTION ================= */}
-      <section className="w-full bg-white flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
-        <div className="w-full max-w-[1300px]">
+      <section className="w-full  flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
+        <div className="w-full max-w-[1300px] px-[12px] lg:px-0">
 
           <h2
             className="
@@ -156,14 +158,10 @@ export default function MedicalCoursesPage() {
             className="
               mt-10 lg:mt-14
               grid
+              mx-4 md:mx-0
               grid-cols-1
               sm:grid-cols-2
               lg:grid-cols-3
-              mt-10 lg:mt-14 
-              grid 
-              grid-cols-1 
-              sm:grid-cols-2 
-              lg:grid-cols-3 
               gap-[24px] lg:gap-[32px]
             "
           >
@@ -178,25 +176,19 @@ export default function MedicalCoursesPage() {
                   md:h-[260px]
                   lg:h-[296px]
                   rounded-[16px]
-                  relative 
-                  w-full 
-                  h-[220px] 
-                  sm:h-[240px] 
-                  md:h-[260px] 
-                  lg:h-[296px] 
-                  rounded-[16px] 
                   overflow-hidden
                 "
               >
-                <img
+                <Image
                   src={`/students/video${num}.jpg`}
                   alt={`Student ${num}`}
-                  className="w-full h-full object-cover"
+                  fill
+                  sizes="(max-width: 640px) 300px, (max-width: 1024px) 50vw, 33vw"
+                  className="object-cover"
                 />
-
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="w-[60px] h-[60px] lg:w-[70px] lg:h-[70px] bg-white rounded-full flex items-center justify-center shadow-md">
-                    <div className="w-0 h-0 border-l-[14px] lg:border-l-[16px] border-l-[#1F1753] border-y-[9px] lg:border-y-[10px] border-y-transparent ml-1"></div>
+                    <div className="w-0 h-0 border-l-[14px] lg:border-l-[16px] border-l-[#1F1753] border-y-[9px] lg:border-y-[10px] border-y-transparent ml-1" />
                   </div>
                 </div>
               </div>
@@ -205,6 +197,14 @@ export default function MedicalCoursesPage() {
 
         </div>
       </section>
+
+        {/* ================= HORIZONTAL DIVIDER ================= */}
+      <HorizondalDashed />
+
+      {/* ================= YELLOW CTA SECTION ================= */}
+      <div className="px-full">
+          <YellowCTA />
+      </div>
 
     </div>
   );

@@ -10,6 +10,17 @@ function BreadCrumd() {
 
   const newLocation = location.length >= 2 ? location.slice(1) : location;
 
+  const locationIndex = newLocation.length >= 2 ? 1 : 0;
+
+  const formattedLocation = newLocation[locationIndex]
+    .split("-")
+    .join(" ")
+    .toLowerCase()
+    .split(" ")
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(" ");
+
+  newLocation[newLocation.length - 1] = formattedLocation;
   return (
     <>
       <div className={`flex items-start gap-1 ${poppins.className}`}>

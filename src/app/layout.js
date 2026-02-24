@@ -5,7 +5,7 @@ import { spaceGrotesk, poppins, sueEllenFrancisco } from "./font";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import VeritcalDashed from "@/components/VeritcalDashed";
-import HorizondalDashed from "@/components/HorizondalDashed";
+
 
 export const metadata = {
   title: "Create Next App",
@@ -22,7 +22,7 @@ export default function RootLayout({ children }) {
         <ReducProvider>
           {/* Dashed Lines at body level */}
           <VeritcalDashed />
-
+          
           <div className="relative z-10 border-x border-transparent">
             <Navbar />
             {children}

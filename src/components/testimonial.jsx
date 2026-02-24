@@ -36,7 +36,7 @@ export default function TestimonialSlider() {
   const t = testimonials[current];
 
   return (
-    <section className="w-full bg-[#1a4fba] py-16 px-4 flex items-center justify-center min-h-[340px]">
+    <section className="w-full bg-[#1a4fba] py-16 px-4 flex items-center justify-center min-h-85 ">
       <div className="relative w-full max-w-3xl">
         {/* Decorative dashed border lines */}
         <div className="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-dashed border-white/30 rounded-tl-2xl pointer-events-none" />
@@ -88,9 +88,9 @@ export default function TestimonialSlider() {
           {/* Right panel: photo + navigation */}
           <div className="flex flex-col items-center justify-between gap-4 md:w-44">
             {/* Student photo */}
-            <div className="w-36 h-36 md:w-40 md:h-44 rounded-2xl overflow-hidden bg-gray-200 shadow-lg flex-shrink-0">
+            <div className="w-36 h-36 md:w-40 md:h-44 rounded-2xl overflow-hidden bg-gray-200 shadow-lg shrink-0">
               {/* Replace src with actual image */}
-              <div className="w-full h-full bg-gradient-to-br from-orange-200 to-amber-100 flex items-center justify-center text-gray-400 text-sm">
+              <div className="w-full h-full bg-linear-to-br from-orange-200 to-amber-100 flex items-center justify-center text-gray-400 text-sm">
                 Photo
               </div>
               {/*

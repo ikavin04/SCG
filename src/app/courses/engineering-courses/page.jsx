@@ -1,50 +1,55 @@
 "use client";
 
+import Image from "next/image";
 import CourseInfoCard from "@/components/CourseCard";
 import SearchBar from "@/components/SearchBar";
 import BreadCrumd from "@/components/BreadCrumd";
+import HorizondalDashed from "@/components/HorizondalDashed";
+import YellowCTA from "@/components/YellowCTA";
 
 export default function EngineeringCoursesPage() {
   return (
-    <div className="bg-white">
+    <div className="pt-23">
+      <HorizondalDashed />
 
-      {/* ================= MAIN CONTAINER ================= */}
-      <div className="max-w-325 mx-auto px-4 lg:px-0">
+      {/* ================= TOP SECTION ================= */}
+      <div className="pt-[40px] flex justify-center">
+        <div className="w-full max-w-[1300px]">
 
-        {/* 40px from Navbar */}
-        <div className="pt-35">
+          <div className="px-[12px] lg:px-0">
+            <SearchBar placeholder="Search your Engineering Course" />
+          </div>
 
-          {/* ================= SEARCH BAR ================= */}
-          <SearchBar placeholder="Search your Engineering Course" />
-
-          {/* 40px space */}
-          <div className="mt-10">
+          {/* BreadCrumb — hidden on mobile */}
+          <div className="hidden md:block mt-[40px] px-[12px] lg:px-12">
             <BreadCrumd />
           </div>
 
-          {/* 32px space */}
-          <h1
-            className="
-              mt-8
-              text-[20px]
-              md:text-[24px]
-              lg:text-[36px]
-              font-semibold
-              text-[#1F1753]
-              leading-7
-              md:leading-8
-              lg:leading-11
-            "
-          >
-            Engineering Courses
-          </h1>
-        </div>
+          {/* Heading — own div with 12px padding on mobile */}
+          <div className="px-[28px] lg:px-12">
+            <h1
+              className="
+                mt-[24px] md:mt-[32px]
+                mb-[20px] md:mb-[32px]
+                text-[20px] md:text-[24px] lg:text-[36px]
+                font-semibold
+                text-[#1F1753]
+                leading-[28px] md:leading-[32px] lg:leading-[44px]
+              "
+            >
+              Engineering Courses
+            </h1>
+          </div>
 
-        {/* ================= COURSE CARDS ================= */}
-        <div className="pt-15 pb-[80px] lg:pb-[120px] space-y-[40px] lg:space-y-[60px]">
+        </div>
+      </div>
+
+      {/* ================= COURSE CARDS ================= */}
+      <div className="pb-[40px] lg:pb-[120px] px-[12px] lg:px-0 flex justify-center">
+        <div className="w-full max-w-[1300px] flex flex-col gap-[12px] lg:gap-[60px]">
 
           <CourseInfoCard
-            title="B.E.Mechanical Engineering"
+            title="B.E. Mechanical Engineering"
             items={[
               { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
               { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
@@ -52,10 +57,11 @@ export default function EngineeringCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.E.(Mech) Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
-            title="B.E.Electronics and Communication Engineering"
+            title="B.E. Electronics and Communication Engineering"
             items={[
               { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
               { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
@@ -63,10 +69,11 @@ export default function EngineeringCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.E.(ECE) Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
-            title="B.E.Computer Science and Engineering"
+            title="B.E. Computer Science and Engineering"
             items={[
               { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
               { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
@@ -74,6 +81,7 @@ export default function EngineeringCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.E.(CSE) Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -85,6 +93,7 @@ export default function EngineeringCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.E.(PCE) Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -96,6 +105,7 @@ export default function EngineeringCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.E.(BME) Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -107,10 +117,11 @@ export default function EngineeringCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.E.(EEE) Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
-            title="B.E.Civil Engineering"
+            title="B.E. Civil Engineering"
             items={[
               { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
               { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
@@ -118,10 +129,11 @@ export default function EngineeringCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.E.(Civil) Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
-            title="B.E.Automobile Engineering"
+            title="B.E. Automobile Engineering"
             items={[
               { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
               { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
@@ -129,10 +141,11 @@ export default function EngineeringCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.E.(Automobile) Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
-            title="B.E.Mechatronics Engineering"
+            title="B.E. Mechatronics Engineering"
             items={[
               { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
               { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
@@ -140,6 +153,7 @@ export default function EngineeringCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.E.(Mechatronics) Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -151,6 +165,7 @@ export default function EngineeringCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Tech(AI & DS) Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -162,6 +177,7 @@ export default function EngineeringCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Tech(AI & ML) Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -173,6 +189,7 @@ export default function EngineeringCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Tech(IT) Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -184,6 +201,7 @@ export default function EngineeringCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Tech(Food Tech) Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
           <CourseInfoCard
@@ -195,23 +213,23 @@ export default function EngineeringCoursesPage() {
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Tech(CS & BS) Counselling"
+            mobileButtonText="Let's Discuss"
           />
 
-                {/* ================= TESTIMONIAL SECTION ================= */}
-      <section className="w-full bg-white flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
-        <div className="w-full max-w-[1300px]">
+        </div>
+      </div>
+
+      {/* ================= TESTIMONIAL SECTION ================= */}
+      <section className="w-full flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
+        <div className="w-full max-w-[1300px] px-[12px] lg:px-0">
 
           <h2
             className="
-              text-center 
-              text-[20px] 
-              md:text-[24px] 
-              lg:text-[36px] 
-              font-semibold 
-              text-[#1F1753] 
-              leading-[28px] 
-              md:leading-[32px] 
-              lg:leading-[40px]
+              text-center
+              text-[20px] md:text-[24px] lg:text-[36px]
+              font-semibold
+              text-[#1F1753]
+              leading-[28px] md:leading-[32px] lg:leading-[40px]
             "
           >
             Hear From Our Students
@@ -219,51 +237,46 @@ export default function EngineeringCoursesPage() {
 
           <div
             className="
-              mt-10 lg:mt-14 
-              grid 
-              grid-cols-1 
-              sm:grid-cols-2 
-              lg:grid-cols-3 
-              gap-[24px] lg:gap-[32px]
+              mt-10 lg:mt-14
+                mx-4 md:mx-0
+              grid
+              grid-cols-1 sm:grid-cols-2 lg:grid-cols-3
+              gap-[12px] lg:gap-[32px]
             "
           >
             {[1, 2, 3].map((num) => (
               <div
                 key={num}
-                className="
-                  relative 
-                  w-full 
-                  h-[220px] 
-                  sm:h-[240px] 
-                  md:h-[260px] 
-                  lg:h-[296px] 
-                  rounded-[16px] 
-                  overflow-hidden
-                "
+                className="relative mx-auto w-full max-w-[300px] sm:max-w-full rounded-[16px] overflow-hidden"
+                style={{ aspectRatio: "300 / 238.06" }}
               >
-                <img
+                <Image
                   src={`/students/video${num}.jpg`}
                   alt={`Student ${num}`}
-                  className="w-full h-full object-cover"
+                  fill
+                  sizes="(max-width: 640px) 300px, (max-width: 1024px) 50vw, 33vw"
+                  className="object-cover"
                 />
-
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="w-[60px] h-[60px] lg:w-[70px] lg:h-[70px] bg-white rounded-full flex items-center justify-center shadow-md">
-                    <div className="w-0 h-0 border-l-[14px] lg:border-l-[16px] border-l-[#1F1753] border-y-[9px] lg:border-y-[10px] border-y-transparent ml-1"></div>
+                    <div className="w-0 h-0 border-l-[14px] lg:border-l-[16px] border-l-[#1F1753] border-y-[9px] lg:border-y-[10px] border-y-transparent ml-1" />
                   </div>
                 </div>
               </div>
             ))}
           </div>
+
         </div>
       </section>
 
-        </div>
+        {/* ================= HORIZONTAL DIVIDER ================= */}
+      <HorizondalDashed />
 
+      {/* ================= YELLOW CTA SECTION ================= */}
+      <div className="px-full">
+          <YellowCTA />
       </div>
+
     </div>
-    
   );
 }
-
-
