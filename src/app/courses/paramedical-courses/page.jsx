@@ -6,16 +6,21 @@ import SearchBar from "@/components/SearchBar";
 import BreadCrumd from "@/components/BreadCrumd";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 export default function ParamedicalCoursesPage() {
+  const isToggle = useSelector((state) => state.model);
+  const dispatch = useDispatch();
   return (
     <div className="pt-23">
+      {isToggle.value && <InputCard onClose={() => dispatch(toggleModel())} />}
       <HorizondalDashed />
 
       {/* ================= TOP SECTION ================= */}
       <div className="pt-[40px] flex justify-center">
         <div className="w-full max-w-[1300px]">
-
           <div className="px-[12px] lg:px-0">
             <SearchBar placeholder="Search your Paramedical Course" />
           </div>
@@ -40,20 +45,30 @@ export default function ParamedicalCoursesPage() {
               Paramedical Courses
             </h1>
           </div>
-
         </div>
       </div>
 
       {/* ================= COURSE CARDS ================= */}
       <div className="pb-[40px] lg:pb-[120px] px-[12px] lg:px-0 flex justify-center">
         <div className="w-full max-w-[1300px] flex flex-col gap-[12px] lg:gap-[60px]">
-
           <CourseInfoCard
             title="B.Sc. Operation Theatre and Anaesthesia Technology"
             items={[
-              { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-              { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-              { icon: "/icons/duration.png", label: "Duration", value: "3 Years + 1 Year (Internship)" },
+              {
+                icon: "/icons/calendar.png",
+                label: "Application Deadline",
+                value: "Rolling",
+              },
+              {
+                icon: "/icons/degree.png",
+                label: "Degree",
+                value: "Under Graduate",
+              },
+              {
+                icon: "/icons/duration.png",
+                label: "Duration",
+                value: "3 Years + 1 Year (Internship)",
+              },
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.OTT Counselling"
@@ -63,9 +78,21 @@ export default function ParamedicalCoursesPage() {
           <CourseInfoCard
             title="B.Sc. Cardio Pulmonary Perfusion Care Technology"
             items={[
-              { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-              { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-              { icon: "/icons/duration.png", label: "Duration", value: "3 Years + 1 Year (Internship)" },
+              {
+                icon: "/icons/calendar.png",
+                label: "Application Deadline",
+                value: "Rolling",
+              },
+              {
+                icon: "/icons/degree.png",
+                label: "Degree",
+                value: "Under Graduate",
+              },
+              {
+                icon: "/icons/duration.png",
+                label: "Duration",
+                value: "3 Years + 1 Year (Internship)",
+              },
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.CPPT Counselling"
@@ -75,9 +102,21 @@ export default function ParamedicalCoursesPage() {
           <CourseInfoCard
             title="B.Sc. Cardiac Technology"
             items={[
-              { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-              { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-              { icon: "/icons/duration.png", label: "Duration", value: "3 Years + 1 Year (Internship)" },
+              {
+                icon: "/icons/calendar.png",
+                label: "Application Deadline",
+                value: "Rolling",
+              },
+              {
+                icon: "/icons/degree.png",
+                label: "Degree",
+                value: "Under Graduate",
+              },
+              {
+                icon: "/icons/duration.png",
+                label: "Duration",
+                value: "3 Years + 1 Year (Internship)",
+              },
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.CT Counselling"
@@ -87,9 +126,21 @@ export default function ParamedicalCoursesPage() {
           <CourseInfoCard
             title="B.Sc. Physician Assistant"
             items={[
-              { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-              { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-              { icon: "/icons/duration.png", label: "Duration", value: "3 Years + 1 Year (Internship)" },
+              {
+                icon: "/icons/calendar.png",
+                label: "Application Deadline",
+                value: "Rolling",
+              },
+              {
+                icon: "/icons/degree.png",
+                label: "Degree",
+                value: "Under Graduate",
+              },
+              {
+                icon: "/icons/duration.png",
+                label: "Duration",
+                value: "3 Years + 1 Year (Internship)",
+              },
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.PA Counselling"
@@ -99,9 +150,21 @@ export default function ParamedicalCoursesPage() {
           <CourseInfoCard
             title="B.Sc. Radiography and Imaging Technology"
             items={[
-              { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-              { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-              { icon: "/icons/duration.png", label: "Duration", value: "3 Years + 1 Year (Internship)" },
+              {
+                icon: "/icons/calendar.png",
+                label: "Application Deadline",
+                value: "Rolling",
+              },
+              {
+                icon: "/icons/degree.png",
+                label: "Degree",
+                value: "Under Graduate",
+              },
+              {
+                icon: "/icons/duration.png",
+                label: "Duration",
+                value: "3 Years + 1 Year (Internship)",
+              },
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.RIT Counselling"
@@ -111,9 +174,21 @@ export default function ParamedicalCoursesPage() {
           <CourseInfoCard
             title="B.Sc. Optometry"
             items={[
-              { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-              { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-              { icon: "/icons/duration.png", label: "Duration", value: "3 Years + 1 Year (Internship)" },
+              {
+                icon: "/icons/calendar.png",
+                label: "Application Deadline",
+                value: "Rolling",
+              },
+              {
+                icon: "/icons/degree.png",
+                label: "Degree",
+                value: "Under Graduate",
+              },
+              {
+                icon: "/icons/duration.png",
+                label: "Duration",
+                value: "3 Years + 1 Year (Internship)",
+              },
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.OPTM Counselling"
@@ -123,9 +198,21 @@ export default function ParamedicalCoursesPage() {
           <CourseInfoCard
             title="B.Sc. Respiratory Therapy"
             items={[
-              { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-              { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-              { icon: "/icons/duration.png", label: "Duration", value: "3 Years + 1 Year (Internship)" },
+              {
+                icon: "/icons/calendar.png",
+                label: "Application Deadline",
+                value: "Rolling",
+              },
+              {
+                icon: "/icons/degree.png",
+                label: "Degree",
+                value: "Under Graduate",
+              },
+              {
+                icon: "/icons/duration.png",
+                label: "Duration",
+                value: "3 Years + 1 Year (Internship)",
+              },
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.RT Counselling"
@@ -135,22 +222,32 @@ export default function ParamedicalCoursesPage() {
           <CourseInfoCard
             title="B.Sc. Dialysis Technology"
             items={[
-              { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-              { icon: "/icons/degree.png", label: "Degree", value: "Under Graduate" },
-              { icon: "/icons/duration.png", label: "Duration", value: "3 Years + 1 Year (Internship)" },
+              {
+                icon: "/icons/calendar.png",
+                label: "Application Deadline",
+                value: "Rolling",
+              },
+              {
+                icon: "/icons/degree.png",
+                label: "Degree",
+                value: "Under Graduate",
+              },
+              {
+                icon: "/icons/duration.png",
+                label: "Duration",
+                value: "3 Years + 1 Year (Internship)",
+              },
               { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
             ]}
             buttonText="Book Free B.Sc.DT Counselling"
             mobileButtonText="Let's Discuss"
           />
-
         </div>
       </div>
 
       {/* ================= TESTIMONIAL SECTION ================= */}
       <section className="w-full flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
         <div className="w-full max-w-[1300px] px-[12px] lg:px-0">
-
           <h2
             className="
               text-center
@@ -193,18 +290,16 @@ export default function ParamedicalCoursesPage() {
               </div>
             ))}
           </div>
-
         </div>
       </section>
 
-        {/* ================= HORIZONTAL DIVIDER ================= */}
+      {/* ================= HORIZONTAL DIVIDER ================= */}
       <HorizondalDashed />
 
       {/* ================= YELLOW CTA SECTION ================= */}
       <div className="px-full">
-          <YellowCTA />
+        <YellowCTA />
       </div>
-
     </div>
   );
 }
