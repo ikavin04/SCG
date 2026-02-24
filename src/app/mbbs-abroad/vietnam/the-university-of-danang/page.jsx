@@ -7,6 +7,9 @@ import seuImg from "@/assets/university/Vietnam/Danang.png";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
 import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 const whyFirstLine = "It leverages the University of Danang's resources for comprehensive medical and pharmaceutical training, research, and hospital collaborations in Da Nang. Suitable for students seeking a central Vietnam location with public university standards.";
 
@@ -41,8 +44,12 @@ export default function danangUniversityPage() {
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
+  const isToggle = useSelector((state)=>state.model)
+  const dispatch = useDispatch()
   return (
+    
+    <>
+      {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
     <div className="min-h-screen pt-23">
       <HorizondalDashed />
 
@@ -156,5 +163,6 @@ export default function danangUniversityPage() {
       </div>
 
     </div>
+    </>
   );
 }

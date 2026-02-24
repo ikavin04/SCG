@@ -7,6 +7,9 @@ import seuImg from "@/assets/university/Vietnam/Dai Nam University.png";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
 import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 const whyFirstLine = "DNU delivers NMC-compliant MBBS with Indian faculty, global accreditation for exams like NEXT/USMLE/PLAB, and clinical practice at top Hanoi hospitals. Affordable fees, 100% English curriculum, and rapid growth (208 Indian students in first batch) make it ideal for quality education in Asia.";
 
@@ -41,8 +44,11 @@ export default function daiUniversityPage() {
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
+  const isToggle = useSelector((state)=>state.model)
+  const dispatch = useDispatch()
   return (
+    <>
+    {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
     <div className="min-h-screen pt-23">
       <HorizondalDashed />
 
@@ -156,5 +162,6 @@ export default function daiUniversityPage() {
       </div>
 
     </div>
+    </>
   );
 }
