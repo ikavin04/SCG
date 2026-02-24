@@ -14,7 +14,7 @@ function YellowCTA() {
       </div>
 
       {/* Right: yellow section */}
-      <div className="flex-1 bg-[#FFC50F] flex flex-col justify-center px-5 md:px-16 py-10 md:gap-6">
+      <div className="flex-1 bg-[#FFC50F] flex flex-col justify-center px-5 md:px-16 py-10 md:py-1 md:gap-6">
         {/* Let's Talk + waving gif */}
         <div className="flex items-center md:gap-3">
           <h2 className="text-[58px] md:text-[96px] font-bold text-white leading-tight">
