@@ -6,10 +6,16 @@ import SearchBar from "@/components/SearchBar";
 import BreadCrumd from "@/components/BreadCrumd";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import YellowCTA from "@/components/YellowCTA";
+import InputCard from "@/components/InputCard";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
 
 export default function EngineeringCoursesPage() {
+  const isToggle = useSelector((state) => state.model);
+  const dispatch = useDispatch();
   return (
     <div className="pt-23">
+      {isToggle.value && <InputCard onClose={() => dispatch(toggleModel())} />}
       <HorizondalDashed />
 
       {/* ================= TOP SECTION ================= */}

@@ -43,13 +43,7 @@ export default function SecondaryButton({
         hover:bg-[#1F1753]
         hover:text-white
         hover:border-[#1F1753]
-<<<<<<< HEAD
         cursor-pointer
-=======
-        whitespace-normal
-        break-words
-        ${sizeStyles[size] ?? sizeStyles.medium}
->>>>>>> main
         ${className}
       `}
       >

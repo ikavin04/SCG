@@ -7,6 +7,9 @@ import seuImg from "@/assets/university/Russia/Kazan State Medical University.pn
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
 import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 const whyFirstLine = "NMC (India) & WHO Recognized: Graduates can take FMGE/NExT to practice in India.";
 
@@ -48,8 +51,11 @@ export default function kazanUniversityPage() {
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
+  const isToggle = useSelector((state)=>state.model)
+  const dispatch = useDispatch()
   return (
+    <>
+     {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
     <div className="min-h-screen pt-23">
       <HorizondalDashed />
 
@@ -179,5 +185,6 @@ export default function kazanUniversityPage() {
       </div>
 
     </div>
+    </>
   );
 }
