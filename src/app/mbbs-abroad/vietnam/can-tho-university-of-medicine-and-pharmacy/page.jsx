@@ -7,6 +7,9 @@ import seuImg from "@/assets/university/Vietnam/Can Tho University.png";
 import HorizondalDashed from "@/components/HorizondalDashed";
 import BreadCrumd from "@/components/BreadCrumd";
 import YellowCTA from "@/components/YellowCTA";
+import { useSelector, useDispatch } from "react-redux";
+import { toggleModel } from "@/redux/slice/modelSlice";
+import InputCard from "@/components/InputCard";
 
 const whyFirstLine = "CTUMP offers affordable NMC-compliant MBBS with modern infrastructure, experienced faculty, and clinical rotations at 7+ affiliated hospitals. Located in a safe, student-friendly delta city with low costs, it's ideal for Indian students seeking quality Asian education.";
 
@@ -41,8 +44,11 @@ export default function canthoUniversityPage() {
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
-
+  const isToggle = useSelector((state)=>state.model)
+  const dispatch = useDispatch()
   return (
+    <>
+     {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
     <div className="min-h-screen pt-23">
       <HorizondalDashed />
 
@@ -155,5 +161,6 @@ export default function canthoUniversityPage() {
       </div>
 
     </div>
+    </>
   );
 }
