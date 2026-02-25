@@ -55,7 +55,7 @@ export default function UniversityOfGeorgiaPage() {
     }, []);
 
     return (
-        <div className="min-h-screen pt-23 ">
+        <div className="min-h-screen pt-23">
             {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
             <HorizondalDashed />
 
