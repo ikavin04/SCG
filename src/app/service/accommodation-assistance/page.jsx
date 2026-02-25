@@ -21,7 +21,7 @@ export default function AccommodationPage() {
         <HorizondalDashed />
       </div>
 
-      <div className="px-7 xl:px-10">
+      <div className="px-7 xl:px-10 max-w-325 md:px-[40px] mx-auto">
 
         {/* ================= HERO SECTION ================= */}
         {/* Vertical padding: 28px mobile → 40px desktop */}

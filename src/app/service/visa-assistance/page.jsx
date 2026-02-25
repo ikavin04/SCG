@@ -21,7 +21,7 @@ export default function VisaAssistancePage() {
       </div>
 
       {/* ─── PAGE WRAPPER — 28px mobile | 40px desktop ─────────────────────────── */}
-      <div className="px-7 xl:px-10">
+      <div className="px-7 xl:px-10 max-w-325 md:px-[40px] mx-auto">
 
         {/* ================= HERO SECTION ================= */}
         <section className="w-full flex justify-center py-7 xl:py-10">
