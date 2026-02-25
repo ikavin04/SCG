@@ -59,13 +59,13 @@ export default function FMIPHPage() {
             {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
             <HorizondalDashed />
 
-            <div className="hidden md:block px-4 pt-[60px]">
+            <div className="hidden md:block px-4 pt-[60px] max-w-325 md:px-[40px] mx-auto">
                 <div className="max-w-330 mx-auto">
                     <BreadCrumd />
                 </div>
             </div>
 
-            <div className="px-4">
+            <div className="px-4 max-w-325 md:px-[40px] mx-auto">
                 <div className="max-w-330 mx-auto pt-25 md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-10">
 
                     <div className="px-3 md:px-0" ref={leftColRef}>
@@ -139,7 +139,7 @@ export default function FMIPHPage() {
                 </div>
             </div>
 
-            <section className="w-full flex justify-center pt-15 lg:pt-22.5 pb-20 lg:pb-30">
+            <section className="w-full flex justify-center pt-15 lg:pt-22.5 pb-20 lg:pb-30 max-w-325 md:px-[40px] mx-auto">
                 <div className="w-full max-w-325 px-4">
                     <h2 className="text-center text-[20px] md:text-[24px] lg:text-[36px] font-semibold text-[#1F1753] leading-7 md:leading-8 lg:leading-10">
                         Hear From Our Students
