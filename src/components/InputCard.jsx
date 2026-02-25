@@ -63,14 +63,24 @@ function InputCard({ onClose }) {
         />
         {/* model card */}
         <div className="w-85 h-140.5 md:w-243 md:h-180.75 grid  grid-cols-1 md:grid-cols-2 bg-[#FFFFFF] rounded-[10px] shadow-[0_20px_90px_rgba(0,0,0,0.3)] relative">
-          <IoClose size={22} className="absolute text-black right-4 top-4 cursor-pointer" 
-          onClick={onClose}
+          <IoClose
+            size={22}
+            className="absolute text-black right-4 top-4 cursor-pointer"
+            onClick={onClose}
           />
           <div className="hidden md:block">
-            <Image src={img} alt="image..." className="w-115 h-180.75 rounded-s-[10px] " />
+            <Image
+              src={img}
+              alt="image..."
+              className="w-115 h-180.75 rounded-s-[10px] "
+            />
           </div>
           <div className="px-5 py-15 md:pt-14.25 md:pr-16 md:pl-4">
-            <Image src={img2} alt="image..." className="w-70 h-16.5 md:w-103 md:h-22.75" />
+            <Image
+              src={img2}
+              alt="image..."
+              className="w-70 h-16.5 md:w-103 md:h-22.75"
+            />
             <InputField label="Name" id="Name" placeholder="Enter your name" />
             <InputField
               label="Mobile Number"
@@ -78,23 +88,25 @@ function InputCard({ onClose }) {
               id="Name"
               placeholder="Enter your number"
             />
-           <div className="hidden md:block">
-             <InputField
-              label="NEEt Score"
-              type="number"
-              id="Name"
-              placeholder="Enter your NEET Score"
-            />
-           </div>
+            <div className="hidden md:block">
+              <InputField
+                label="NEEt Score"
+                type="number"
+                id="Name"
+                placeholder="Enter your NEET Score"
+              />
+            </div>
             <SelecteInputField
               label="District"
               options={districts}
               placeholder="Choose District"
+              required={false}
             />
             <SelecteInputField
               label="State"
               options={indianStates}
               placeholder="Choose State"
+              required={false}
             />
             <PrimaryButton
               text="Get Free Counselling"

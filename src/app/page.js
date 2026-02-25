@@ -21,12 +21,11 @@ import { toggleModel } from "@/redux/slice/modelSlice";
 import InputCard from "@/components/InputCard";
 
 export default function Home() {
- 
   const [selectedService, setSelectedService] = useState("");
 
-  const isToggle = useSelector((state)=>state.model)
-  const dispatch = useDispatch()
-  console.log(isToggle.value, "kkkk")
+  const isToggle = useSelector((state) => state.model);
+  const dispatch = useDispatch();
+  console.log(isToggle.value, "kkkk");
 
   const Data = [
     "Study Abroad - MBBS",
@@ -38,20 +37,23 @@ export default function Home() {
   ];
   return (
     <>
-      {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
+      {isToggle.value && <InputCard onClose={() => dispatch(toggleModel())} />}
       <Hero />
       <HorizondalDashed />
       <Partners />
-        <HorizondalDashed />
+      <HorizondalDashed />
       <TimeLine />
-        <HorizondalDashed />
+      <HorizondalDashed />
       <Testimonialssection />
-      <Faq />
-      <Blogs />
+      <HorizondalDashed />
       <WebinarEvents />
       <HorizondalDashed />
       <ContactUS />
-      
+      <HorizondalDashed />
+      <Faq />
+      <HorizondalDashed />
+      <Blogs />
+      <HorizondalDashed />
     </>
   );
 }

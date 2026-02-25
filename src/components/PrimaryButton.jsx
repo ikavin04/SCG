@@ -5,21 +5,26 @@ import InputCard from "./InputCard";
 import { useSelector, useDispatch } from "react-redux";
 import { toggleModel } from "@/redux/slice/modelSlice";
 
-
 const PrimaryButton = ({
   text = "Get Free Counselling",
   size = "medium",
   onClick,
-  className
+  className,
 }) => {
-    const [open, setOpen] = useState(false);
-    const dispatch = useDispatch()
+  const [open, setOpen] = useState(false);
+  const dispatch = useDispatch();
 
   return (
-   <>
-    <button
-         onClick={() => { dispatch(toggleModel())  }}
-      className={`
+    <>
+      <button
+        onClick={
+          onClick
+            ? onClick()
+            : () => {
+                dispatch(toggleModel());
+              }
+        }
+        className={`
         sm:text-[14px]
          md:text-[14px]
         bg-[#1F1753]
@@ -36,11 +41,11 @@ const PrimaryButton = ({
         cursor-pointer
         ${className}
       `}
-    >
-      {text}
-    </button>
-       {/* {open && <InputCard onClose={() => setOpen(false)} />} */}
-   </>
+      >
+        {text}
+      </button>
+      {/* {open && <InputCard onClose={() => setOpen(false)} />} */}
+    </>
   );
 };
 

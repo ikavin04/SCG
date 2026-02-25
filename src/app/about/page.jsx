@@ -15,14 +15,20 @@ import { toggleModel } from "@/redux/slice/modelSlice";
 import InputCard from "@/components/InputCard";
 
 function page() {
-   const isToggle = useSelector((state)=>state.model)
-  const dispatch = useDispatch()
+  const isToggle = useSelector((state) => state.model);
+  const dispatch = useDispatch();
   return (
     <>
-     {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
-     <div className="pt-23"> <HorizondalDashed /></div>
+      {isToggle.value && <InputCard onClose={() => dispatch(toggleModel())} />}
+      <div className="pt-23">
+        {" "}
+        <HorizondalDashed />
+      </div>
+
       <section className="w-full md:pb-23.75 max-w-360 2xl:mx-auto md:px-10 px-2.75 pt-10">
-       
+        <div className="hidden md:block mt-6 mb-10 mx-4 md:mx-19.5">
+          <BreadCrumd />
+        </div>
         <div className="mx-4 md:mx-19.5 mb-8 md:mb-20 h-149 md:h-125.5 bg-[#E7E7F0] rounded-[10px] flex flex-col md:flex-row justify-between p-10">
           <div>
             <h1 className="text-[#1F1753] text-[18px] md:text-[36px] font-bold leading-[100%] max-w-md">
@@ -33,12 +39,15 @@ function page() {
               services and tailored solutions for student success worldwide.
             </p>
 
-              <ul className="text-[14px] md:hidden list-disc text-black font-normal px-4 mt-10">
-                <li>Affordable Rates</li>
-                <li>Quick Disbursal</li>
-                <li>Your Own Loan Advisor</li>
-              </ul>
-            <SecondaryButton text="Check Your Eligibility" className="p-2 h-10 font-bold text-[12px] mt-8 md:hidden"/>
+            <ul className="text-[14px] md:hidden list-disc text-black font-normal px-4 mt-10">
+              <li>Affordable Rates</li>
+              <li>Quick Disbursal</li>
+              <li>Your Own Loan Advisor</li>
+            </ul>
+            <SecondaryButton
+              text="Check Your Eligibility"
+              className="p-2 h-10 font-bold text-[12px] mt-8 md:hidden"
+            />
           </div>
           <div className="">
             <Image
@@ -50,7 +59,7 @@ function page() {
         </div>
       </section>
 
-{/* vision section */}
+      {/* vision section */}
       <section className="w-full pb-20 max-w-360 2xl:mx-auto md:px-10 px-2.75 pt-30">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-y-5 md:gap-y-10 mx-4 md:mx-19.5 mb-8 md:mb-20">
           <div>
