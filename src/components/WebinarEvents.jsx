@@ -34,9 +34,9 @@ function WebinarEvents() {
   const [current, setCurrent] = useState(0);
   return (
     <section className="w-full py-6 md:pt-30 md:pb-16 max-w-360 2xl:mx-auto md:px-10 px-2.75">
-          <div className="md:pb-0 pb-10">
-          <HeadingComponent text="Webinars & Events" className="w-60 md:w-69.25" />
-        </div>
+      <div className="md:pb-0 pb-10">
+        <HeadingComponent text="Events" className="w-60 md:w-69.25" />
+      </div>
       {/* VIEWPORT */}
       <div className="relative overflow-hidden md:mx-20 mx-4">
         {/* SLIDER TRACK */}
@@ -65,7 +65,11 @@ function WebinarEvents() {
               setCurrent(index);
             }}
             key={index}
-            className={` cursor-pointer  ${index === current ? "bg-[#BBBBBB]  w-5.5 h-2 rounded-2xl " : "bg-black w-2 h-2 rounded-full"}`}
+            className={` cursor-pointer  ${
+              index === current
+                ? "bg-[#1F1753]  w-5.5 h-2 rounded-2xl "
+                : "bg-[#BBBBBB] w-2 h-2 rounded-full"
+            }`}
           ></div>
         ))}
       </div>
