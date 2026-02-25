@@ -136,8 +136,8 @@ const navItems = [
       ],
     },
   },
-  { label: "Events", dropdown: null, route: "events" },
-  { label: "About us", dropdown: null, route: "about" },
+  { label: "Events", dropdown: null, route: "/events" },
+  { label: "About us", dropdown: null, route: "/about" },
 ];
 // ─────────────────────────────────────────────────────────────────────────────
 
