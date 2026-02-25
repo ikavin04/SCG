@@ -29,7 +29,7 @@ export default function LoansHero() {
   return (
     <>
    
-    <div className="px-7 xl:px-10">
+    <div className="px-7 w-full max-w-325 md:px-[40px] mx-auto">
       {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
 
         {/* Top Divider */}
@@ -38,7 +38,7 @@ export default function LoansHero() {
         </div>
 
         {/* ================= HERO SECTION ================= */}
-        <section className="w-full py-7 xl:py-10 flex justify-center">
+        <section className="w-full py-7 xl:py-10 flex justify-center  ">
           <div className="w-full max-w-325">
 
             {/* Breadcrumb (Desktop Only) */}

@@ -55,7 +55,7 @@ export default function ParamedicalCoursesPage() {
 
       {/* ================= TOP SECTION ================= */}
       <div className="pt-10 flex justify-center">
-        <div className="w-full max-w-325">
+        <div className="w-full max-w-325  md:px-12">
 
           <div className="px-3 lg:px-0">
             <SearchBar placeholder="Search your Paramedical Course" />
