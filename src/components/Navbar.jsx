@@ -213,7 +213,7 @@ function MobileDrawerContent({ onClose }) {
           return (
             <Link
               key={item.label}
-              href={`/${item.route}`}
+              href={`${item.route}`}
               onClick={onClose}
               className="py-4 text-[17px] font-bold text-[#1F1753]  block"
             >
