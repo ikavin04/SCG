@@ -60,14 +60,14 @@ export default function TSMUPage() {
       {isToggle.value && <InputCard onClose={() => dispatch(toggleModel())} />}
       <HorizondalDashed />
 
-      <div className="hidden md:block px-4 pt-[60px] md:mx-8">
+      <div className="hidden md:block px-4 pt-[60px] md:mx-8 max-w-360 2xl:mx-auto">
         <div className="max-w-330 mx-20">
           <BreadCrumd />
         </div>
       </div>
 
-      <div className="px-4 max-w-325 md:px-[20px] mx-auto md:mx-27">
-        <div className="max-w-330 mx-auto pt-25 md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-4">
+      <div className="px-4 max-w-325 md:px-[20px] mx-auto md:mx-27 2xl:mx-auto">
+        <div className="max-w-330 mx-auto pt-5 md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-4">
           <div className="px-3 md:px-0" ref={leftColRef}>
             <div className="relative w-[320px] h-59.75 md:w-full md:h-87.5 lg:h-100 rounded-xl overflow-hidden mx-auto md:mx-0">
               <Image

@@ -71,7 +71,7 @@ export default function Footer() {
     <>
       <HorizondalDashed />
       <footer
-        className={` bg-white border-t border-gray-100 ${poppins.className} mx-4 md:mx-20`}
+        className={` bg-white border-t border-gray-100 ${poppins.className} mx-4 md:mx-20 max-w-360 2xl:mx-auto`}
       >
         <div className="flex flex-col px-4 md:px-[40px] py-14 md:py-16">
           {/* ── Desktop layout: 2-column (brand left, links right) ── */}
