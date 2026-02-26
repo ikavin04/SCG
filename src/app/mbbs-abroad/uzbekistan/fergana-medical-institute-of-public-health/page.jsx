@@ -66,7 +66,7 @@ export default function FMIPHPage() {
         </div>
       </div>
 
-      <div className="px-4 max-w-325 md:px-[20px] mx-auto">
+      <div className="px-4 max-w-325 md:px-[20px] mx-auto md:mx-27">
         <div className="max-w-330 mx-auto pt-25 md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-4">
           <div className="px-3 md:px-0" ref={leftColRef}>
             <div className="relative w-[320px] h-59.75 md:w-full md:h-87.5 lg:h-100 rounded-xl overflow-hidden mx-auto md:mx-0">
@@ -156,7 +156,7 @@ export default function FMIPHPage() {
           <h2 className="text-center text-[20px] md:text-[24px] lg:text-[36px] font-semibold text-[#1F1753] leading-7 md:leading-8 lg:leading-10">
             Hear From Our Students
           </h2>
-          <div className="mt-10 lg:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 place-items-center sm:place-items-stretch">
+          <div className="mt-10  lg:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 place-items-center sm:place-items-stretch">
             {[1, 2, 3].map((num) => (
               <div
                 key={num}

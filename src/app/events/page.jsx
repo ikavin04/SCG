@@ -27,7 +27,7 @@ function page() {
       <div className="pt-23">
         <HorizondalDashed />
       </div>
-      <section className="w-full py-6 md:pt-10 md:pb-16 max-w-360 2xl:mx-auto md:px-10 px-2.75">
+      <section className="w-full py-6 md:pt-10 md:pb-16 max-w-360 2xl:mx-auto md:px-17.5 px-2.75">
         <div className="hidden md:block mt-6 px-3 lg:px-12 mb-10">
           <BreadCrumd />
         </div>
