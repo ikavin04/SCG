@@ -195,12 +195,8 @@ export default function omskUniversityPage() {
 
         {/* ================= HORIZONTAL DIVIDER ================= */}
         <HorizondalDashed />
-
-        {/* ================= YELLOW CTA SECTION ================= */}
-        <div className="px-full">
-          <YellowCTA />
-        </div>
       </div>
+      <YellowCTA />
     </>
   );
 }

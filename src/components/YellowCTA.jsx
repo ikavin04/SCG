@@ -7,7 +7,7 @@ import waving from "@/assets/waving.gif";
 
 function YellowCTA() {
   return (
-    <div className="relative flex flex-col-reverse md:flex-row my-10 md:my-30 drop-shadow-2xl ">
+    <div className="relative flex flex-col-reverse md:flex-row my-10 md:my-30 drop-shadow-2xl 2xl:mx-auto">
       {/* Left: person image */}
       <div className="flex-1">
         <Image src={person} alt="cta" />
