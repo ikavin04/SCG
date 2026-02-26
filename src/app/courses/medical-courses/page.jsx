@@ -1,5 +1,6 @@
 "use client";
 
+import { useState, useRef } from "react";
 import Image from "next/image";
 import CourseInfoCard from "@/components/CourseCard";
 import SearchBar from "@/components/SearchBar";
@@ -76,6 +77,28 @@ const medicalCourses = [
 export default function MedicalCoursesPage() {
   const isToggle = useSelector((state) => state.model);
   const dispatch = useDispatch();
+
+  // ─── Search state ────────────────────────────────────────────────
+  const [searchQuery, setSearchQuery] = useState("");
+  const coursesSectionRef = useRef(null);
+
+  // Filter courses based on the active search query
+  const filteredCourses = searchQuery.trim()
+    ? medicalCourses.filter((c) =>
+        c.title.toLowerCase().includes(searchQuery.trim().toLowerCase())
+      )
+    : medicalCourses;
+
+  // When user submits a search, update state and scroll to results
+  const handleSearch = (query) => {
+    setSearchQuery(query);
+    if (query.trim()) {
+      setTimeout(() => {
+        coursesSectionRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 50);
+    }
+  };
+
   return (
     <div className="pt-23">
       {isToggle.value && <InputCard onClose={() => dispatch(toggleModel())} />}
@@ -85,7 +108,11 @@ export default function MedicalCoursesPage() {
       <div className="pt-10 flex justify-center">
         <div className="w-full max-w-325">
           <div className="px-3 lg:px-0">
-            <SearchBar placeholder="Search your Medical Course" />
+            <SearchBar
+              placeholder="Search your Medical Course"
+              onSearch={handleSearch}
+              suggestions={medicalCourses.map((c) => c.title)}
+            />
           </div>
 
           <div className="hidden md:block mt-10 px-3 lg:px-12">
@@ -109,45 +136,67 @@ export default function MedicalCoursesPage() {
       </div>
 
       {/* ================= COURSE CARDS ================= */}
-      <div className="pb-10 lg:pb-20 px-3 lg:px-0 flex justify-center">
+      <div
+        ref={coursesSectionRef}
+        className="pb-10 lg:pb-20 px-3 lg:px-0 flex justify-center"
+      >
         <div className="w-full max-w-325 flex flex-col gap-3 lg:gap-15">
 
-          {medicalCourses.map((course, index) => (
-            <CourseInfoCard
-              key={index}
-              title={course.title}
-              items={[
-                {
-                  icon: "/icons/calendar.png",
-                  label: "Application Deadline",
-                  value: "Rolling",
-                },
-                {
-                  icon: "/icons/degree.png",
-                  label: "Degree",
-                  value: "Under Graduate",
-                },
-                {
-                  icon: "/icons/duration.png",
-                  label: "Duration",
-                  value: course.duration,
-                },
-                {
-                  icon: "/icons/tuition.png",
-                  label: "Tuition Fee",
-                  value: course.tuition,
-                  note: "Subject to change",
-                },
-              ]}
-              buttonText={course.buttonText}
-              mobileButtonText="Let's Discuss"
-            />
-          ))}
+          {/* Search result count */}
+          {searchQuery.trim() && (
+            <p className="text-[14px] text-[#8C8C8C] px-7 lg:px-0">
+              {filteredCourses.length > 0
+                ? `${filteredCourses.length} result${filteredCourses.length > 1 ? "s" : ""} for "${searchQuery}"`
+                : `No courses found for "${searchQuery}"`}
+            </p>
+          )}
+
+          {filteredCourses.length > 0 ? (
+            filteredCourses.map((course, index) => (
+              <CourseInfoCard
+                key={index}
+                title={course.title}
+                items={[
+                  {
+                    icon: "/icons/calendar.png",
+                    label: "Application Deadline",
+                    value: "Rolling",
+                  },
+                  {
+                    icon: "/icons/degree.png",
+                    label: "Degree",
+                    value: "Under Graduate",
+                  },
+                  {
+                    icon: "/icons/duration.png",
+                    label: "Duration",
+                    value: course.duration,
+                  },
+                  {
+                    icon: "/icons/tuition.png",
+                    label: "Tuition Fee",
+                    value: course.tuition,
+                    note: "Subject to change",
+                  },
+                ]}
+                buttonText={course.buttonText}
+                mobileButtonText="Let's Discuss"
+              />
+            ))
+          ) : (
+            // Empty state
+            <div className="flex flex-col items-center justify-center py-20 gap-4 text-center">
+              <p className="text-[18px] font-semibold text-[#1F1753]">No courses found</p>
+              <p className="text-[14px] text-[#8C8C8C]">
+                Try searching with different keywords like "MBBS", "Nursing", or "Pharmacy".
+              </p>
+            </div>
+          )}
         </div>
       </div>
 
       {/* ================= TESTIMONIAL SECTION ================= */}
-      <section className="w-full  flex justify-center pt-15 lg:pt-22.5 pb-20 lg:pb-30">
+      <section className="w-full flex justify-center pt-15 lg:pt-22.5 pb-20 lg:pb-30">
         <div className="w-full max-w-325 px-3 lg:px-0">
 
           <h2
@@ -214,7 +263,7 @@ export default function MedicalCoursesPage() {
 
       {/* ================= YELLOW CTA SECTION ================= */}
       <div className="w-full">
-          <YellowCTA />
+        <YellowCTA />
       </div>
     </div>
   );

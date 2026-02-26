@@ -10,88 +10,66 @@ import { toggleModel } from "@/redux/slice/modelSlice";
 import InputCard from "@/components/InputCard";
 
 export default function VisaAssistancePage() {
-  const isToggle = useSelector((state)=>state.model)
-  const dispatch = useDispatch()
+  const isToggle = useSelector((state) => state.model);
+  const dispatch = useDispatch();
+
   return (
     <>
-    
       <div className="pt-23">
-        {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
+        {isToggle.value && <InputCard onClose={() => dispatch(toggleModel())} />}
         <HorizondalDashed />
       </div>
 
-      {/* ─── PAGE WRAPPER — 28px mobile | 40px desktop ─────────────────────────── */}
-      <div className="px-7 xl:px-10 max-w-325 md:px-[40px] mx-auto">
+      <div className="px-7 xl:px-10 max-w-325 md:px-10 mx-auto">
 
         {/* ================= HERO SECTION ================= */}
         <section className="w-full flex justify-center py-7 xl:py-10">
+          <div className="w-full max-w-325">
 
-          {/* BREADCRUMB — desktop only */}
-          <div className="hidden xl:flex flex-col w-full max-w-325">
-            <div className="mb-10">
+            {/* Page name — mobile only */}
+            <p className="text-[16px] font-medium -mt-5 mb-3 block xl:hidden">Visa Assistance</p>
+
+            {/* Breadcrumb — desktop only */}
+            <div className="hidden xl:flex mb-10">
               <BreadCrumd />
             </div>
 
-            {/* HERO CARD — desktop */}
-            <div className="w-full max-w-325 bg-[#ECECF2] rounded-[20px] px-10 py-10 flex flex-col xl:flex-row justify-between relative overflow-hidden">
+            {/* HERO CARD — single responsive block */}
+            <div className="w-full bg-[#ECECF2] rounded-[20px] px-7 pt-7 pb-0 xl:px-10 xl:py-10 flex flex-col xl:flex-row items-start xl:items-center justify-between relative overflow-hidden">
 
               {/* LEFT CONTENT */}
               <div className="w-full xl:w-[60%] flex flex-col">
-                <h1 className="font-space text-[42px] font-semibold text-[#1F1753] leading-13.5 max-w-130.5">
+                <h1 className="font-space text-[18px] xl:text-[42px] font-semibold text-[#1F1753] leading-6.5 xl:leading-13.5 xl:max-w-130.5">
                   Student Visa Assistance
                 </h1>
-                {/* Gap: 40px desktop */}
-                <p className="mt-10 font-space text-[20px] font-medium text-[#1F1753] leading-7.5 max-w-115.25">
+
+                <p className="mt-7 xl:mt-10 font-space text-[14px] xl:text-[20px] font-medium text-[#1F1753] leading-5 xl:leading-7.5 xl:max-w-115.25">
                   Our experienced and free support will help you navigate through
                   the complexities of visas and immigration requirements.
                 </p>
-                {/* Gap: 40px desktop */}
-                <div className="mt-10">
-                  <SecondaryButton text="Get Visa Services" 
-                  className="w-[270px] h-[60px]" />
-                </div>
-              </div>
 
-              {/* RIGHT IMAGE — desktop */}
-              <div className="hidden xl:flex w-full xl:w-[50%] justify-end">
-                <div className="relative w-112.5 h-98.5">
-                  <Image
-                    src="/service/visa-hero.png"
-                    alt="Visa Assistance"
-                    fill
-                    className="object-contain"
-                    priority
+                <div className="mt-7 xl:mt-10">
+                  <SecondaryButton
+                    text="Get Visa Services"
+                    size="small"
+                    className="w-37.5 h-10 text-[12px] md:w-55 xl:text-[16px] xl:w-67.5 xl:h-15 xl:px-5 xl:py-4.5"
                   />
                 </div>
               </div>
+
+              {/* RIGHT IMAGE */}
+              <div className="relative w-full xl:w-112.5 h-40 xl:h-98.5 mt-7 xl:mt-0 overflow-hidden rounded-b-[20px] xl:rounded-none">
+                <Image
+                  src="/service/visa-hero.png"
+                  alt="Visa Assistance"
+                  fill
+                  className="object-contain object-bottom xl:object-contain"
+                  priority
+                />
+              </div>
+
             </div>
           </div>
-
-          {/* HERO CARD — mobile only */}
-          <div className="xl:hidden w-full bg-[#ECECF2] rounded-[20px] px-7 pt-7 pb-0 flex flex-col">
-            <h1 className="font-space text-[18px] font-semibold text-[#1F1753] leading-6.5">
-              Student Visa Assistance
-            </h1>
-            {/* Gap: 28px mobile */}
-            <p className="mt-7 font-space text-[14px] text-[#1F1753] leading-5">
-              Our experienced and free support will help you navigate through
-              the complexities of visas and immigration requirements.
-            </p>
-            {/* Gap: 28px mobile */}
-            <div className="mt-7 w-full">
-              <SecondaryButton text="Get Visa Services" size="medium" className="w-full" />
-            </div>
-            {/* Image flush to bottom — 28px gap above */}
-            <div className="relative w-full h-55 mt-7 overflow-hidden rounded-b-[20px]">
-              <Image
-                src="/service/visa-hero.png"
-                alt="Visa Assistance"
-                fill
-                className="object-cover object-top"
-              />
-            </div>
-          </div>
-
         </section>
 
         {/* ================= HOW IT WORKS ================= */}
@@ -102,8 +80,7 @@ export default function VisaAssistancePage() {
               How it Works?
             </h2>
 
-            {/* Gap: 12px mobile → 16px desktop between items */}
-            <div className="mt-5 xl:mt-7 flex flex-col gap-3 xl:gap-4 text-[20px]">
+            <div className="mt-5 xl:mt-7 flex flex-col gap-3 xl:gap-4">
               {[
                 "Student Document Checklist",
                 "Verification of Student Documents",
@@ -127,7 +104,6 @@ export default function VisaAssistancePage() {
               Student Visa Services
             </h2>
 
-            {/* Gap: 28px mobile → 40px desktop */}
             <div className="mt-7 xl:mt-10 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-7 xl:gap-10 place-items-center xl:place-items-start">
               {[
                 {
@@ -180,7 +156,6 @@ export default function VisaAssistancePage() {
               Types of Visa Assistance
             </h2>
 
-            {/* Gap: 28px mobile → 40px desktop */}
             <div className="mt-7 xl:mt-10 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-7 xl:gap-10 place-items-center xl:place-items-start">
               {[
                 {
@@ -232,7 +207,6 @@ export default function VisaAssistancePage() {
               Hear From Our Students
             </h2>
 
-            {/* Gap: 28px mobile → 40px desktop */}
             <div className="mt-7 xl:mt-10 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-7 xl:gap-10">
               {[1, 2, 3].map((num) => (
                 <div
@@ -255,12 +229,10 @@ export default function VisaAssistancePage() {
 
           </div>
         </section>
-      
 
       </div>
-       <HorizondalDashed />
-      <YellowCTA/>
+      <HorizondalDashed />
+      <YellowCTA />
     </>
-    
   );
 }
