@@ -15,8 +15,8 @@ export default function LoanCard({
         sm:h-15
         md:h-20
         bg-[#F2F2F2]
-        rounded-md
-        sm:rounded-lg
+        rounded-[2.67px]
+        md:rounded-[10px]
         flex
         items-center
         justify-center
@@ -24,7 +24,6 @@ export default function LoanCard({
         border-[#E5E5E5]
         transition
         duration-300
-        hover:shadow-md
         overflow-hidden
         ${className}
       `}
@@ -37,7 +36,7 @@ export default function LoanCard({
           height={26}
           className="
             object-contain
-            w-23.25 h-6.5
+            w-10 h-10
             sm:w-27.5 sm:h-8
             md:w-30 md:h-10
             max-w-full
