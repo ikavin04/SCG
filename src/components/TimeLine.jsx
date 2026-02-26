@@ -211,7 +211,7 @@ function TimeLine() {
 
                   {/* Dot */}
                   <div
-                    className="relative z-0 mt-2 w-2.5 h-2.5 md:h-4 md:w-4 md:-left-5 rounded-full bg-[#7899CF]"
+                    className={`relative z-0 mt-2 w-2.5 h-2.5 md:h-4 md:w-4 md:-left-5 rounded-full bg-[#7899CF] ${i===0?"left-0.75":""}`}
                     ref={dotWrapperRef}
                   >
                     {/* Gray base Dot */}

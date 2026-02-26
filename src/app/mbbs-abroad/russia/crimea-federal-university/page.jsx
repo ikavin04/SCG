@@ -185,6 +185,7 @@ export default function crimeaUniversityPage() {
 
             <div
               className="
+              md:mx-8
               mt-10 lg:mt-14
               grid
               grid-cols-1
