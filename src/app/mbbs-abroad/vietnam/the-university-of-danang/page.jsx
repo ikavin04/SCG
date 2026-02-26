@@ -148,7 +148,7 @@ export default function danangUniversityPage() {
               Hear From Our Students
             </h2>
 
-            <div className="mt-10 lg:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 place-items-center sm:place-items-stretch">
+            <div className="mt-10 md:mx-8 lg:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 place-items-center sm:place-items-stretch">
               {[1, 2, 3].map((num) => (
                 <div
                   key={num}
