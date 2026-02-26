@@ -1,5 +1,6 @@
 "use client";
 
+import { useState, useRef } from "react";
 import Image from "next/image";
 import CourseInfoCard from "@/components/CourseCard";
 import SearchBar from "@/components/SearchBar";
@@ -10,9 +11,38 @@ import InputCard from "@/components/InputCard";
 import { useSelector, useDispatch } from "react-redux";
 import { toggleModel } from "@/redux/slice/modelSlice";
 
+const pgCourses = [
+  { title: "M.E.",     buttonText: "Book Free M.E. Counselling" },
+  { title: "M.B.A",   buttonText: "Book Free M.B.A Counselling" },
+  { title: "M.Sc.",   buttonText: "Book Free M.Sc. Counselling" },
+  { title: "M.Com.",  buttonText: "Book Free M.Com. Counselling" },
+  { title: "M.C.A",   buttonText: "Book Free M.C.A Counselling" },
+  { title: "M.Phil",  buttonText: "Book Free M.Phil Counselling" },
+];
+
 export default function PGCoursesPage() {
   const isToggle = useSelector((state) => state.model);
   const dispatch = useDispatch();
+
+  // ─── Search state ────────────────────────────────────────────────
+  const [searchQuery, setSearchQuery] = useState("");
+  const coursesSectionRef = useRef(null);
+
+  const filteredCourses = searchQuery.trim()
+    ? pgCourses.filter((c) =>
+        c.title.toLowerCase().includes(searchQuery.trim().toLowerCase())
+      )
+    : pgCourses;
+
+  const handleSearch = (query) => {
+    setSearchQuery(query);
+    if (query.trim()) {
+      setTimeout(() => {
+        coursesSectionRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 50);
+    }
+  };
+
   return (
     <div className="pt-23">
       {isToggle.value && <InputCard onClose={() => dispatch(toggleModel())} />}
@@ -23,7 +53,11 @@ export default function PGCoursesPage() {
         <div className="w-full max-w-[1300px]">
 
           <div className="px-[12px] lg:px-0">
-            <SearchBar placeholder="Search your PG Course" />
+            <SearchBar
+              placeholder="Search your PG Course"
+              onSearch={handleSearch}
+              suggestions={pgCourses.map((c) => c.title)}
+            />
           </div>
 
           {/* BreadCrumb — hidden on mobile */}
@@ -51,80 +85,44 @@ export default function PGCoursesPage() {
       </div>
 
       {/* ================= COURSE CARDS ================= */}
-      <div className="pb-[40px] lg:pb-[120px] px-[12px] lg:px-0 flex justify-center">
+      <div
+        ref={coursesSectionRef}
+        className="pb-[40px] lg:pb-[120px] px-[12px] lg:px-0 flex justify-center"
+      >
         <div className="w-full max-w-[1300px] flex flex-col gap-[12px] lg:gap-[60px]">
 
-          <CourseInfoCard
-            title="M.E."
-            items={[
-              { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-              { icon: "/icons/degree.png", label: "Degree", value: "Post Graduate" },
-              { icon: "/icons/duration.png", label: "Duration", value: "2 Years" },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free M.E. Counselling"
-            mobileButtonText="Let's Discuss"
-          />
+          {/* Search result count */}
+          {searchQuery.trim() && (
+            <p className="text-[14px] text-[#8C8C8C] px-[28px] lg:px-12">
+              {filteredCourses.length > 0
+                ? `${filteredCourses.length} result${filteredCourses.length > 1 ? "s" : ""} for "${searchQuery}"`
+                : `No courses found for "${searchQuery}"`}
+            </p>
+          )}
 
-          <CourseInfoCard
-            title="M.B.A"
-            items={[
-              { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-              { icon: "/icons/degree.png", label: "Degree", value: "Post Graduate" },
-              { icon: "/icons/duration.png", label: "Duration", value: "2 Years" },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free M.B.A Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="M.Sc."
-            items={[
-              { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-              { icon: "/icons/degree.png", label: "Degree", value: "Post Graduate" },
-              { icon: "/icons/duration.png", label: "Duration", value: "2 Years" },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free M.Sc. Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="M.Com."
-            items={[
-              { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-              { icon: "/icons/degree.png", label: "Degree", value: "Post Graduate" },
-              { icon: "/icons/duration.png", label: "Duration", value: "2 Years" },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free M.Com. Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="M.C.A"
-            items={[
-              { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-              { icon: "/icons/degree.png", label: "Degree", value: "Post Graduate" },
-              { icon: "/icons/duration.png", label: "Duration", value: "2 Years" },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free M.C.A Counselling"
-            mobileButtonText="Let's Discuss"
-          />
-
-          <CourseInfoCard
-            title="M.Phil"
-            items={[
-              { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
-              { icon: "/icons/degree.png", label: "Degree", value: "Post Graduate" },
-              { icon: "/icons/duration.png", label: "Duration", value: "2 Years" },
-              { icon: "/icons/tuition.png", label: "Tuition Fee", value: "-" },
-            ]}
-            buttonText="Book Free M.Phil Counselling"
-            mobileButtonText="Let's Discuss"
-          />
+          {filteredCourses.length > 0 ? (
+            filteredCourses.map((course, index) => (
+              <CourseInfoCard
+                key={index}
+                title={course.title}
+                items={[
+                  { icon: "/icons/calendar.png", label: "Application Deadline", value: "Rolling" },
+                  { icon: "/icons/degree.png",   label: "Degree",               value: "Post Graduate" },
+                  { icon: "/icons/duration.png", label: "Duration",             value: "2 Years" },
+                  { icon: "/icons/tuition.png",  label: "Tuition Fee",          value: "-" },
+                ]}
+                buttonText={course.buttonText}
+                mobileButtonText="Let's Discuss"
+              />
+            ))
+          ) : (
+            <div className="flex flex-col items-center justify-center py-20 gap-4 text-center">
+              <p className="text-[18px] font-semibold text-[#1F1753]">No courses found</p>
+              <p className="text-[14px] text-[#8C8C8C]">
+                Try searching with different keywords like "M.E", "MBA", or "M.Sc".
+              </p>
+            </div>
+          )}
 
         </div>
       </div>
