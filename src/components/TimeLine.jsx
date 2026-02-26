@@ -162,7 +162,7 @@ function TimeLine() {
       <section className="w-full py-10 md:pt-15 md:pb-30 max-w-360 2xl:mx-auto md:px-10 px-2.75">
         {/* heading  */}
         <div className="text-center px-1.5 md:px-0">
-          <h1 className="text-[24px]  leading-normal md:text-[36px] font-medium text-[#1F1753] md:leading-21">
+          <h1 className="text-[24px]  leading-normal md:text-[36px] font-bold text-[#1F1753] md:leading-21">
             Step-by-Step guide to select your Course & University
           </h1>
           {/* button toggle */}

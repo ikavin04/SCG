@@ -19,7 +19,7 @@ const PrimaryButton = ({
       <button
         onClick={
           onClick
-            ? onClick()
+            ? () => onClick()
             : () => {
                 dispatch(toggleModel());
               }

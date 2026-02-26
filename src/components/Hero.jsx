@@ -11,11 +11,11 @@ import { useSelector, useDispatch } from "react-redux";
 import { toggleModel } from "@/redux/slice/modelSlice";
 
 function Hero() {
-   const isToggle = useSelector((state)=>state.model)
-    const dispatch = useDispatch()
-    console.log(isToggle.value)
+  const isToggle = useSelector((state) => state.model);
+  const dispatch = useDispatch();
+  console.log(isToggle.value);
   return (
-    <div className="pt-23">
+    <div className="pt-23 pb-5 md:pb-0">
       <HorizondalDashed />
       <section className="w-full py-6 md:pt-25 md:pb-16 max-w-360 2xl:mx-auto md:px-10 px-2.75">
         <div
@@ -51,7 +51,9 @@ function Hero() {
             </p>
             <div className={`${poppins.className} mt-6 md:mt-2 `}>
               <div className="flex gap-6 md:gap-12 items-center h-fit">
-                <PrimaryButton className={`${poppins.className} w-48 h-12.5 md:w-55 md:h-15 text-[14px] font-semibold`} />
+                <PrimaryButton
+                  className={`${poppins.className} w-48 h-12.5 md:w-55 md:h-15 text-[14px] font-semibold`}
+                />
                 <Image
                   src={arrow}
                   alt="loading...."
