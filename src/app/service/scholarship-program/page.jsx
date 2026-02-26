@@ -54,15 +54,15 @@ export default function ScholarshipPage() {
         <div className="min-h-screen pt-23">
             {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
             <HorizondalDashed />
-            <div className="w-full flex flex-col items-center">
+            <div className="px-7 w-full max-w-325 md:px-10 mx-auto">
 
                 {/* --- BREADCRUMB --- */}
-                <div className="w-full max-w-[1200px] mt-[38px] px-[28px] lg:px-0">
+                <div className="w-full max-w-300 mt-9.5 px-7 lg:px-0">
                     <BreadCrumd />
                 </div>
 
                 {/* --- HERO SECTION --- */}
-                <div className="w-full max-w-[1200px] px-[28px] lg:px-0 mt-[24px]">
+                <div className="w-full max-w-300 px-7 lg:px-0 mt-[24px]">
                     <div className="w-full max-w-[1300px] min-h-[502px] bg-[#ECECF2] border border-[#D9D9D9] rounded-[10px] relative overflow-hidden flex flex-col lg:flex-row">
 
                         {/* Content Container */}
