@@ -229,10 +229,9 @@ export default function crimeaUniversityPage() {
         <HorizondalDashed />
 
         {/* ================= YELLOW CTA SECTION ================= */}
-        <div className="px-full">
-          <YellowCTA />
-        </div>
       </div>
+
+      <YellowCTA />
     </>
   );
 }
