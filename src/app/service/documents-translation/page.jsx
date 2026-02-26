@@ -31,19 +31,21 @@ export default function DocumentTranslationPage() {
         <div className="min-h-screen pt-23">
             {isToggle.value && <InputCard onClose={()=> dispatch(toggleModel())}/> }
             <HorizondalDashed />
-            <div className="w-full flex flex-col items-center">
+              <div className="px-0 w-full max-w-325 md:px-10 mx-auto">
 
                 {/* --- BREADCRUMB --- */}
-                <div className="w-full max-w-[1200px] mt-[38px] px-[28px] lg:px-0">
+                <div className=" hidden md:block w-full max-w-[1200px] mt-[38px] px-[28px] lg:px-0">
                     <BreadCrumd />
                 </div>
-
+ <p className="text-[16px] font-medium mt-2.5  px-7 block md:hidden">
+          Scholarship Program
+        </p>
                 {/* --- HERO SECTION --- */}
-                <div className="w-full max-w-[1200px] px-[28px] lg:px-0 mt-[24px]">
+                <div className="w-full max-w-[1200px] px-[28px] lg:px-0 mt-[9px] md:mt-[24px]">
                     <div className="w-full min-h-[502px] bg-[#ECECF2] border border-[#D9D9D9] rounded-[10px] relative overflow-hidden flex flex-col lg:flex-row">
 
                         {/* Content Container */}
-                        <div className="px-6 lg:pl-[36px] lg:pr-4 py-10 lg:py-12 w-full lg:w-[600px] relative z-10">
+                        <div className="p-5 lg:pl-[36px] lg:pr-4 py-10 lg:py-12 w-full lg:w-[600px] relative z-10">
                             <h1
                                 className="text-[18px] lg:text-[36px] font-semibold text-[#1F1753] leading-[26px] lg:leading-[48px]"
                                 style={{ fontFamily: "Space Grotesk, sans-serif" }}
@@ -66,10 +68,10 @@ export default function DocumentTranslationPage() {
                             </div>
                             <div className="mt-6 lg:hidden">
                                 <SecondaryButton
-                                    text="Get Document Services"
-                                    size="medium"
-                                    className="w-full"
-                                />
+                                                 text="Check Your Eligibility"
+                                                 size="small"
+                                                 className={`xl:text-[16px] xl:h-15 xl:px-5 xl:py-4.5 md:w-55 w-37.5 h-10 text-[12px] ${poppins.className}`}
+                                               />
                             </div>
                         </div>
 
@@ -114,7 +116,7 @@ export default function DocumentTranslationPage() {
                 {/* --- HEAR FROM OUR STUDENTS SECTION --- */}
                 <div className="w-full max-w-[1200px] px-[28px] lg:px-0 mt-[80px] lg:mt-[120px] pb-20">
                     <h2
-                        className="text-center text-[#1F1753] text-[24px] lg:text-[36px] font-bold leading-normal mb-10 lg:mb-[56px]"
+                        className="text-center text-[#1F1753] text-[24px] lg:text-[36px] font-bold leading-normal mb-20 lg:mb-[56px]"
                         style={{ fontFamily: "Space Grotesk, sans-serif" }}
                     >
                         Hear From Our Students

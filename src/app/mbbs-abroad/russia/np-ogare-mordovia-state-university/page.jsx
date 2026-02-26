@@ -165,13 +165,13 @@ export default function NpUniversityPage() {
         </div>
 
         {/* ================= TESTIMONIAL SECTION ================= */}
-        <section className="w-full flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px]">
+        <section className="w-full flex justify-center pt-[60px] lg:pt-[90px] pb-[80px] lg:pb-[120px] ">
           <div className="w-full max-w-[1300px] px-4">
             <h2 className="text-center text-[20px] md:text-[24px] lg:text-[36px] font-semibold text-[#1F1753] leading-[28px] md:leading-[32px] lg:leading-[40px]">
               Hear From Our Students
             </h2>
 
-            <div className="mt-10 lg:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[24px] lg:gap-[32px] place-items-center sm:place-items-stretch">
+            <div className="md:mx-8 mt-10 lg:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[24px] lg:gap-[32px] place-items-center sm:place-items-stretch">
               {[1, 2, 3].map((num) => (
                 <div
                   key={num}

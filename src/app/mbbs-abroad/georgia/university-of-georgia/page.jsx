@@ -56,19 +56,19 @@ export default function UniversityOfGeorgiaPage() {
   }, []);
 
   return (
-    <div className="min-h-screen pt-23">
+    <div className="min-h-screen pt-23 ">
       {isToggle.value && <InputCard onClose={() => dispatch(toggleModel())} />}
       <HorizondalDashed />
 
       {/* BREADCRUMB - hidden on mobile */}
-      <div className="hidden md:block px-4 pt-[60px] max-w-325 md:px-[20px] mx-auto">
+      <div className="hidden md:block px-4 pt-[60px] max-w-325 md:px-[20px] mx-auto md:mx-27">
         <div className="max-w-330 mx-auto">
           <BreadCrumd />
         </div>
       </div>
 
       {/* ================= MAIN CONTENT ================= */}
-      <div className="px-4 max-w-325 md:px-[20px] mx-auto">
+      <div className="px-4 max-w-325 md:px-[20px] mx-auto md:mx-27">
         <div className="max-w-330 mx-auto pt-25 md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-4">
           {/* ================= LEFT SECTION ================= */}
           <div className="px-3 md:px-0" ref={leftColRef}>
@@ -171,7 +171,7 @@ export default function UniversityOfGeorgiaPage() {
             Hear From Our Students
           </h2>
 
-          <div className="mt-10 lg:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 place-items-center sm:place-items-stretch">
+          <div className="mt-10 md:mx-8 lg:mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 place-items-center sm:place-items-stretch">
             {[1, 2, 3].map((num) => (
               <div
                 key={num}
