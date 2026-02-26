@@ -111,7 +111,7 @@ const AsteriskSmallRed = () => (
 
 export default function ArtsCoursesPage() {
     return (
-        <div className="bg-white">
+        <div className="bg-white"> 
 
             {/* ================= TOP SECTION ================= */}
             <div className="pt-[140px] px-[28px] lg:px-0 flex justify-center">
@@ -295,3 +295,5 @@ export default function ArtsCoursesPage() {
         </div>
     );
 }
+
+//hello
