@@ -29,7 +29,7 @@ function page() {
         <div className="hidden md:block mt-6 mb-10 mx-4 md:mx-19.5">
           <BreadCrumd />
         </div>
-        <div className="mx-4 md:mx-19.5 mb-8 md:mb-20 h-149 md:h-125.5 bg-[#E7E7F0] rounded-[10px] flex flex-col md:flex-row justify-between p-10">
+        <div className="mx-4 md:mx-19.5 mb-8 md:mb-20 h-149 md:h-125.5 bg-[#E7E7F0] rounded-[10px] flex flex-col md:flex-row justify-between p-5">
           <div>
             <h1 className="text-[#1F1753] text-[18px] md:text-[36px] font-bold leading-[100%] max-w-md">
               Empowering Global Education Excellence

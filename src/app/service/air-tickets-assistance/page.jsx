@@ -63,7 +63,7 @@ export default function AirTicketsPage() {
           <BreadCrumd />
         </div>
         <p className="text-[16px] font-medium mt-2.5  px-7 block md:hidden">
-          Scholarship Program
+          Book Air Tickets
         </p>
         {/* --- HERO SECTION --- */}
         <div className="w-full max-w-[1200px] px-[28px] lg:px-0 mt-[9px] md:mt-[24px]">

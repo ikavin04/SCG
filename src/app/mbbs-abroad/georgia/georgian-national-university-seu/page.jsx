@@ -62,15 +62,15 @@ export default function SEUUniversityPage() {
       <HorizondalDashed />
 
       {/* BREADCRUMB - hidden on mobile */}
-      <div className="hidden md:block px-4 pt-[60px] max-w-325 md:px-[20px] mx-auto md:mx-27">
+      <div className="hidden md:block px-4 pt-[60px] max-w-325 md:px-[20px] mx-auto md:mx-27 2xl:mx-auto">
         <div className="max-w-330 mx-auto">
           <BreadCrumd />
         </div>
       </div>
 
       {/* ================= MAIN CONTENT ================= */}
-      <div className="px-4 max-w-325 md:px-[20px] mx-auto md:mx-27">
-        <div className="max-w-330 mx-auto pt-10 md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-4">
+      <div className="px-4 max-w-325 md:px-[20px] mx-auto md:mx-27 2xl:mx-auto">
+        <div className="max-w-330 mx-auto pt-5 md:pt-10 grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-4">
           {/* ================= LEFT SECTION ================= */}
           <div className="px-3 md:px-0" ref={leftColRef}>
             {/* RESPONSIVE IMAGE */}
