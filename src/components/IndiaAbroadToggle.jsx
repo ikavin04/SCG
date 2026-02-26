@@ -2,7 +2,12 @@
 
 import { useState } from "react";
 
-const IndiaAbroadToggle = ({ size = "medium", defaultValue = "india", onChange,value}) => {
+const IndiaAbroadToggle = ({
+  size = "medium",
+  defaultValue = "india",
+  onChange,
+  value,
+}) => {
   const [active, setActive] = useState(defaultValue);
 
   const sizeStyles = {
@@ -13,9 +18,9 @@ const IndiaAbroadToggle = ({ size = "medium", defaultValue = "india", onChange,v
       padding: "p-[4px]",
     },
     medium: {
-      container: "w-[340px] h-[50px]",
-      slider: "h-[42px]",
-      text: "text-[16px]",
+      container: "w-[215px] h-[40px] md:w-[340px] md:h-[50px]",
+      slider: "h-[32px] md:h-[42px]",
+      text: "text-[12px] md:text-[16px]",
       padding: "p-[4px]",
     },
     large: {
@@ -29,7 +34,7 @@ const IndiaAbroadToggle = ({ size = "medium", defaultValue = "india", onChange,v
   const styles = sizeStyles[size];
 
   return (
-    <div className="flex justify-center my-6">
+    <div className="flex justify-center my-6 ">
       <div
         className={`
           relative

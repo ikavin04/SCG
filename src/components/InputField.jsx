@@ -1,5 +1,6 @@
+"use client";
 import { poppins } from "@/app/font";
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 
 function InputField({
   label,
@@ -7,34 +8,45 @@ function InputField({
   id,
   placeholder = "",
   required = true,
+  forceValidate = false,
+  value,
+  onChange,
+  onBlur,
   ...props
 }) {
   const [error, setError] = useState("");
   const [touched, setTouched] = useState(false);
+  const isFirstRender = useRef(true);
 
-  const validate = (value) => {
-    if (required && !value.trim()) {
+  const validate = (val) => {
+    if (required && !String(val || "").trim()) {
       return `${label || "This field"} is required`;
     }
-    if (
-      type === "email" &&
-      value &&
-      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)
-    ) {
+    if (type === "email" && val && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
       return "Please enter a valid email address";
     }
     return "";
   };
 
+  useEffect(() => {
+    if (isFirstRender.current) {
+      isFirstRender.current = false;
+      return;
+    }
+    if (!forceValidate) return;
+    setTouched(true);
+    setError(validate(value || ""));
+  }, [forceValidate]);
+
   const handleBlur = (e) => {
     setTouched(true);
     setError(validate(e.target.value));
-    props.onBlur?.(e);
+    onBlur?.(e);
   };
 
   const handleChange = (e) => {
     if (touched) setError(validate(e.target.value));
-    props.onChange?.(e);
+    onChange?.(e);
   };
 
   return (
@@ -52,6 +64,7 @@ function InputField({
       <input
         type={type}
         id={id}
+        value={value}
         className={`border ${poppins.className} w-70 h-10 md:w-103 md:h-14 placeholder:text-[16px] placeholder:text-[#49454F] placeholder:font-light rounded px-3 focus:outline-none
           ${error ? "border-red-500" : "border-[#79747E]"}`}
         placeholder={placeholder}
