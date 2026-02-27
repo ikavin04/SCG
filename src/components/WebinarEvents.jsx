@@ -31,7 +31,15 @@ function WebinarEvents() {
     },
   ];
 
+  
   const [current, setCurrent] = useState(0);
+   useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrent((prev) => (prev >= arr.length - 1 ? 0 : prev + 1));
+    }, 5000);
+
+    return () => clearInterval(interval); // cleanup
+  }, [arr.length]);
   return (
     <section className="w-full py-6 md:pt-30 md:pb-16 max-w-360 2xl:mx-auto md:px-10 px-2.75">
       <div className="md:pb-0 pb-10">
