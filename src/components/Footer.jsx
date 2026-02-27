@@ -174,7 +174,7 @@ export default function Footer() {
                             {c.text}
                           </Link>
                         ) : (
-                          <p className="text-[18px] text-[#737373] leading-relaxed whitespace-pre-line">
+                          <p className="text-[16px] text-[#737373] leading-relaxed whitespace-pre-line">
                             {c.text}
                           </p>
                         )}
