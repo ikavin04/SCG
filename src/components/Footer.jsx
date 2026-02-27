@@ -73,7 +73,7 @@ export default function Footer() {
       <footer
         className={` bg-white border-t border-gray-100 ${poppins.className} mx-4 md:mx-20 max-w-360 2xl:mx-auto`}
       >
-        <div className="flex flex-col px-4 md:px-[40px] py-14 md:py-16">
+        <div className="flex flex-col px-4 md:px-[40px] pt-14 pb-8.25 md:py-16">
           {/* ── Desktop layout: 2-column (brand left, links right) ── */}
           {/* ── Mobile layout: single column stacked ── */}
           <div className="flex flex-col md:flex-row md:justify-between gap-12 md:gap-8">
@@ -87,7 +87,7 @@ export default function Footer() {
                 />
               </Link>
 
-              <p className="text-[18px] leading-relaxed md:w-[414px] text-[#737373]">
+              <p className="text-[16px] md:text-[18px] leading-relaxed md:w-[414px] text-[#737373]">
                 Students Choice Global empowers learners with end-to-end support
                 to pursue higher education opportunities around the world, from
                 shortlisting universities to securing admissions.
@@ -128,11 +128,27 @@ export default function Footer() {
                       <Link
                         key={link.label}
                         href={link.href}
-                        className="text-[18px] text-[#737373] hover:text-[#1F1753] transition-colors duration-200 hover:underline"
+                        className="text-[16px] md:text-[18px] text-[#737373] hover:text-[#1F1753] transition-colors duration-200 hover:underline"
                       >
                         {link.label}
                       </Link>
                     ))}
+                  </div>
+                </div>
+
+                <div className="flex md:hidden flex-col gap-4">
+                  <h4
+                    className={`text-[20px] font-bold text-[#1F1753] ${spaceGrotesk.className}`}
+                  >
+                    Branches
+                  </h4>
+                  <div className="flex flex-col gap-1.5">
+                    <p className="text-[16px] md:text-[18px] text-[#737373] leading-relaxed">
+                      {branches.slice(0, 3).join(" | ")}
+                    </p>
+                    <p className="text-[16px] md:text-[18px] text-[#737373] leading-relaxed">
+                      {branches.slice(3).join(" | ")}
+                    </p>
                   </div>
                 </div>
 
@@ -152,7 +168,7 @@ export default function Footer() {
                         {c.href ? (
                           <Link
                             href={c.href}
-                            className="text-[18px] text-[#737373] hover:text-[#1F1753] transition-colors
+                            className="text-[16px] md:text-[18px] text-[#737373] hover:text-[#1F1753] transition-colors
                            duration-200 leading-relaxed"
                           >
                             {c.text}
@@ -169,17 +185,17 @@ export default function Footer() {
               </div>
 
               {/* Row 2: Branches */}
-              <div className="flex flex-col gap-4">
+              <div className="hidden md:flex flex-col gap-4">
                 <h4
                   className={`text-[20px] font-bold text-[#1F1753] ${spaceGrotesk.className}`}
                 >
                   Branches
                 </h4>
                 <div className="flex flex-col gap-1.5">
-                  <p className="text-[18px] text-[#737373] leading-relaxed">
+                  <p className="text-[16px] md:text-[18px] text-[#737373] leading-relaxed">
                     {branches.slice(0, 3).join(" | ")}
                   </p>
-                  <p className="text-[18px] text-[#737373] leading-relaxed">
+                  <p className="text-[16px] md:text-[18px] text-[#737373] leading-relaxed">
                     {branches.slice(3).join(" | ")}
                   </p>
                 </div>
