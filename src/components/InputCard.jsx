@@ -1445,7 +1445,7 @@ function InputCard({ onClose }) {
             />
             <PrimaryButton
               text={btnContent}
-              className={`md:w-103 md:h-15 mt-5.75 w-70 h-16 text-[14px] md:mt-5 ${poppins.className} 
+              className={`md:w-103 md:h-15 mt-5.75 w-full h-16 text-[14px] md:mt-5 ${poppins.className} 
               font-medium`}
               onClick={handleSubmit}
             />
