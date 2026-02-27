@@ -827,6 +827,7 @@ function ContactUS() {
                 type="number"
                 id="mobile"
                 placeholder="Enter your number"
+                varient={"mobile"}
                 value={form.mobile}
                 onChange={(e) => setForm({ ...form, mobile: e.target.value })}
                 forceValidate={forceValidate}

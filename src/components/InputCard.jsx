@@ -840,6 +840,7 @@ function InputCard({ onClose }) {
               id="mobile"
               placeholder="Enter your number"
               value={form.mobile}
+              varient={"mobile"}
               onChange={(e) => setForm({ ...form, mobile: e.target.value })}
               forceValidate={forceValidate}
             />

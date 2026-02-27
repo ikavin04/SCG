@@ -12,6 +12,7 @@ function InputField({
   value,
   onChange,
   onBlur,
+  varient = null,
   ...props
 }) {
   const [error, setError] = useState("");
@@ -24,6 +25,13 @@ function InputField({
     }
     if (type === "email" && val && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
       return "Please enter a valid email address";
+    }
+    if (
+      varient === "mobile" &&
+      val &&
+      !/^(?:\+91|0)?[6-9][0-9]{9}$/.test(val)
+    ) {
+      return "Please enter a valid number";
     }
     return "";
   };
