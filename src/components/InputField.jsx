@@ -33,6 +33,13 @@ function InputField({
     ) {
       return "Please enter a valid number";
     }
+    if (
+      varient === "personName" &&
+      val &&
+      !/^(?=.{3,}$)[A-Za-z]+(?:\.?\s?[A-Za-z]+)*$/.test(val)
+    ) {
+      return "Please enter a valid name";
+    }
     return "";
   };
 
