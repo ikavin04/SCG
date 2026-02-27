@@ -63,7 +63,7 @@ function SelecteInputField({
   };
 
   return (
-    <div className="relative mt-5" ref={wrapperRef}>
+    <div className="relative mt-5 w-full box-border" ref={wrapperRef}>
       {label && (
         <label
           htmlFor={id}
@@ -76,7 +76,7 @@ function SelecteInputField({
       )}
       <div
         className={`border ${poppins.className} w-70 h-10 md:w-103 md:h-14 flex justify-between items-center rounded px-3 cursor-pointer
-          ${error ? "border-red-500" : "border-[#79747E]"}`}
+          ${error ? "border-red-500" : "border-[#79747E]"} w-full`}
         onClick={() => {
           setIsOpen(!isOpen);
           setTouched(true);
@@ -90,7 +90,7 @@ function SelecteInputField({
             onChange={(e) => setSearch(e.target.value)}
             onClick={(e) => e.stopPropagation()}
             placeholder={selected || placeholder}
-            className={`flex-1 outline-none text-[16px] text-[#49454F] font-light bg-transparent ${poppins.className}`}
+            className={`flex-1 outline-none text-[16px] text-[#49454F] font-light bg-transparent ${poppins.className} w-full w-full box-border`}
           />
         ) : (
           <span

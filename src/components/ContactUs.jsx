@@ -1411,7 +1411,7 @@ function ContactUS() {
               />
               <PrimaryButton
                 text={btnContent}
-                className={`md:w-103 md:h-15 mt-5.75 w-70 h-16 text-[18px] md:mt-7 ${poppins.className} font-medium md:text-[14px]`}
+                className={`md:w-103 md:h-15 mt-5.75 w-full h-16 md:mt-7 ${poppins.className} font-medium text-[14px]`}
                 onClick={handleSubmit}
               />
             </div>

@@ -1369,7 +1369,7 @@ function InputCard({ onClose }) {
               className="w-115 h-180.75 rounded-s-[10px]"
             />
           </div>
-          <div className="px-5 py-15 md:pt-14.25 md:pr-16 md:pl-4">
+          <div className="px-5 py-15 md:pt-14.25 md:pr-16 md:pl-4 w-full">
             <Image
               src={img2}
               alt="image..."
@@ -1445,8 +1445,8 @@ function InputCard({ onClose }) {
             />
             <PrimaryButton
               text={btnContent}
-              className={`md:w-103 md:h-15 mt-5.75 w-70 h-16 text-[18px] md:mt-5 ${poppins.className} 
-              font-medium md:text-[14px]`}
+              className={`md:w-103 md:h-15 mt-5.75 w-70 h-16 text-[14px] md:mt-5 ${poppins.className} 
+              font-medium`}
               onClick={handleSubmit}
             />
             <p
