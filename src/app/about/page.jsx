@@ -29,12 +29,13 @@ function page() {
         <div className="hidden md:block mt-6 mb-10 mx-4 md:mx-19.5">
           <BreadCrumd />
         </div>
-        <div className="mx-4 md:mx-19.5 mb-8 md:mb-20 h-149 md:h-125.5 bg-[#E7E7F0] rounded-[10px] flex flex-col md:flex-row justify-between p-5">
+        <p className="text-[16px] px-5 md:hidden -mt-5 mb-3">About us</p>
+        <div className="mx-4 md:mx-19.5 mb-8 md:mb-20 h-149 md:h-117.25 bg-[#E7E7F0] rounded-[10px] flex flex-col md:flex-row justify-between md:pl-10 p-5 md:pt-15 md:pr-19">
           <div>
-            <h1 className="text-[#1F1753] text-[18px] md:text-[36px] font-bold leading-[100%] max-w-md">
+            <h1 className="text-[#1F1753] text-[18px] md:text-[36px] font-bold md:leading-11 max-w-md">
               Empowering Global Education Excellence
             </h1>
-            <p className="text-[#1F1753] text-[16px] md:text-[20px]leading-[100%] mt-5 max-w-sm">
+            <p className="text-[#1F1753] text-[16px] md:text-[20px] leading-6 mt-5 max-w-md">
               Committed to leading in higher education support, with trusted
               services and tailored solutions for student success worldwide.
             </p>
@@ -53,14 +54,14 @@ function page() {
             <Image
               src={hero}
               alt="loading.. "
-              className=" w-72.25 h-94.5 md:w-123.75 md:h-162.5 object-contain"
+              className=" w-72.25 h-94.5 md:w-95.25 md:h-120 object-contain mt-3.75 md:mt-5"
             />
           </div>
         </div>
       </section>
 
       {/* vision section */}
-      <section className="w-full pb-20 max-w-360 2xl:mx-auto md:px-10 px-2.75 pt-30">
+      <section className="w-full pb-20 max-w-360 2xl:mx-auto md:px-10 px-2.75 pt-46 md:pt-20">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-y-5 md:gap-y-10 mx-4 md:mx-19.5 mb-8 md:mb-20">
           <div>
             <h2 className="text-[22px] md:text-[36px] font-bold  text-[#1F1753]">
@@ -73,7 +74,7 @@ function page() {
               and educational institutions.
             </p>
           </div>
-          <div>
+          <div >
             <h2 className="text-[22px] md:text-[36px]  text-[#1F1753] font-bold">
               Our Mission
             </h2>

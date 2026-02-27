@@ -27,59 +27,92 @@ function TimeLine() {
       dotsRef.current.push(el);
     }
   };
-  useEffect(() => {
-    // dotsRef.current = [];
+useEffect(() => {
+  const PROXIMITY_THRESHOLD = 120;
 
-    const ctx = gsap.context(() => {
-      const tl = gsap.timeline({
-        scrollTrigger: {
-          trigger: containerRef.current,
-          start: "top 70%",
-          end: () => `+=${containerRef.current.offsetHeight}`,
-          scrub: 1,
-          invalidateOnRefresh: true,
-        },
-      });
+  const checkPlaneNearDots = () => {
+    if (!planeRef.current) return;
 
-      tl.fromTo(
-        lineRef.current,
-        { scaleY: 0 },
-        {
-          scaleY: 1,
-          transformOrigin: "top center",
-          ease: "none",
-        },
-      );
+    const planeRect = planeRef.current.getBoundingClientRect();
+    const planeCenterY = planeRect.top + planeRect.height / 2;
 
-      tl.to(
-        planeRef.current,
-        {
-          y: () =>
-            lineWrapperRef.current.offsetHeight - planeRef.current.offsetHeight,
-          ease: "none",
-        },
-        0,
-      );
+    dotsRef.current.forEach((dot) => {
+      if (!dot) return;
+      const dotRect = dot.getBoundingClientRect();
+      const dotCenterY = dotRect.top + dotRect.height / 2;
+      const distance = Math.abs(planeCenterY - dotCenterY);
 
-      dotsRef.current.forEach((dot) => {
-        gsap.fromTo(
-          dot,
-          { scale: 0 },
-          {
+      const dotIsAboveOrAtPlane =
+        dotCenterY <= planeCenterY + PROXIMITY_THRESHOLD;
+
+      if (dotIsAboveOrAtPlane) {
+        if (distance < PROXIMITY_THRESHOLD) {
+          const progress = 1.5 - distance / PROXIMITY_THRESHOLD;
+          gsap.to(dot, {
+            scale: progress,
+            opacity: progress,
+            duration: 0.1,
+            overwrite: "auto",
+          });
+        } else {
+          gsap.to(dot, {
             scale: 1,
-            ease: "power2.out",
-            scrollTrigger: {
-              trigger: dot.parentElement,
-              start: "top 75%",
-              toggleActions: "play none none reverse",
-            },
-          },
-        );
-      });
-    }, containerRef);
+            opacity: 1,
+            duration: 0.1,
+            overwrite: "auto",
+          });
+        }
+      } else {
+        gsap.to(dot, {
+          scale: 0,
+          opacity: 0,
+          duration: 0.1,
+          overwrite: "auto",
+        });
+      }
+    });
+  };
 
-    return () => ctx.revert();
-  }, [location]);
+  const ctx = gsap.context(() => {
+    const tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: containerRef.current,
+        start: "top 70%",
+        end: () => `+=${containerRef.current.offsetHeight}`,
+        scrub: 1,
+        invalidateOnRefresh: true,
+        onUpdate: () => checkPlaneNearDots(),
+      },
+    });
+
+    tl.fromTo(
+      lineRef.current,
+      { scaleY: 0 },
+      {
+        scaleY: 1,
+        transformOrigin: "top center",
+        ease: "none",
+      },
+    );
+
+    tl.to(
+      planeRef.current,
+      {
+        y: () =>
+          lineWrapperRef.current.offsetHeight -
+          planeRef.current.offsetHeight / 2,
+        ease: "none",
+      },
+      0,
+    );
+
+    // ❌ REMOVED the individual dot fromTo scroll animations
+    // They were conflicting with checkPlaneNearDots causing the blink
+
+  }, containerRef);
+
+  return () => ctx.revert();
+}, [location]);
   const india = [
     {
       steps: "Discussion",
@@ -182,11 +215,11 @@ function TimeLine() {
               ref={planeRef}
               src={areoplane}
               alt="loading"
-              className="absolute -rotate-223 size-15 left-12 md:left-15.5 z-10 md:top-3"
+              className="absolute -rotate-223 size-7 md:size-15 left-11  md:left-15.5 z-10 md:top-3"
             />
             <div
               ref={lineWrapperRef}
-              className={`absolute md:left-22.5 top-3 left-19.25
+              className={`absolute md:left-22.5 top-3 left-14.25
   ${location === "india" ? "h-[77%]" : "h-[85%]"}
   md:top-2
   ${location === "india" ? "md:h-[82%]" : "md:h-[88.5%]"}
@@ -205,13 +238,13 @@ function TimeLine() {
               {newLocation.map((value, i) => (
                 <div key={i} className="flex items-start gap-5.5">
                   {/* Step label */}
-                  <div className="text-[16px] md:w-20 md:text-[20px] text-[#737373]">
+                  <div className="text-[10px] md:w-20 md:text-[20px] text-[#737373]">
                     Step {i + 1}
                   </div>
 
                   {/* Dot */}
                   <div
-                    className={`relative z-0 mt-2 w-2.5 h-2.5 md:h-4 md:w-4 md:-left-5 rounded-full bg-[#7899CF] ${i===0?"left-0.75":""}`}
+                    className={`relative z-0 mt-2 w-2.5 h-2.5 md:h-4 md:w-4 md:-left-5 rounded-full bg-[#7899CF] ${i === 0 ? "left-0.25" : ""}`}
                     ref={dotWrapperRef}
                   >
                     {/* Gray base Dot */}
