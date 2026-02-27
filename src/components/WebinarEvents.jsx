@@ -1,5 +1,5 @@
 "use client";
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import EventsCard from "./EventsCard";
 import img from "@/assets/events/evnt.png";
 import img2 from "@/assets/blog/blogImg.png";
@@ -31,22 +31,35 @@ function WebinarEvents() {
     },
   ];
 
-  
   const [current, setCurrent] = useState(0);
-   useEffect(() => {
-    const interval = setInterval(() => {
+
+  const intervalRef = useRef(null);
+
+  const startSlider = () => {
+    intervalRef.current = setInterval(() => {
       setCurrent((prev) => (prev >= arr.length - 1 ? 0 : prev + 1));
     }, 5000);
+  };
 
-    return () => clearInterval(interval); // cleanup
-  }, [arr.length]);
+  const stopSlider = () => {
+    clearInterval(intervalRef.current);
+  };
+
+  useEffect(() => {
+    startSlider();
+    return () => stopSlider(); // cleanup on unmount
+  }, []);
   return (
     <section className="w-full py-6 md:pt-30 md:pb-16 max-w-360 2xl:mx-auto md:px-10 px-2.75">
       <div className="md:pb-0 pb-10">
         <HeadingComponent text="Events" className="w-60 md:w-69.25" />
       </div>
       {/* VIEWPORT */}
-      <div className="relative overflow-hidden md:mx-20 mx-4">
+      <div
+        className="relative overflow-hidden md:mx-20 mx-4"
+        onMouseEnter={stopSlider}
+        onMouseLeave={startSlider}
+      >
         {/* SLIDER TRACK */}
         <div
           className="flex transition-transform duration-500 ease-in-out"
