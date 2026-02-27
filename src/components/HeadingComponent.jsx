@@ -14,9 +14,9 @@ const HeadingComponent = ({
           border-dashed
           border-gray-400
           rounded-full
-          px-8.75 
+          px-6.75 
           py-2
-          text-[16px]
+          text-[18px]
           md:h-14
           md:text-[20px]
           ${className}

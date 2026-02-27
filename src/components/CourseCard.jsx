@@ -89,7 +89,7 @@ export default function CourseInfoCard({
           <div className="mt-8 flex justify-center lg:justify-start">
             <SecondaryButton
               text={buttonText}
-              className="w-[270px] h-[60px]"
+              className="w-[270px] h-[60px] px-5"
             />
           </div>
         )}
